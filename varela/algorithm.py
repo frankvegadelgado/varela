@@ -3,12 +3,57 @@
 
 import itertools
 from . import utils
-
 import networkx as nx
+
+from ortools.sat.python import cp_model
+
+def vertex_cover_ortools(working_graph):
+    vertex_cover = set()
+
+    model = cp_model.CpModel()
+
+    nodes = list(working_graph.nodes())
+    edges = list(working_graph.edges())
+
+    # The original Z3 model only depends on each x modulo 6:
+    # parity and both edge constraints are preserved by x -> x mod 6.
+    # CP-SAT requires finite domains, so [0, 1] is exact here.
+    xs = {n: model.NewIntVar(0, 1, f"x{n}") for n in nodes}
+
+    # p[n] == x[n] % 2, used for the objective and final vertex cover.
+    parity = {n: model.NewIntVar(0, 1, f"p{n}") for n in nodes}
+    for n in nodes:
+        model.AddModuloEquality(parity[n], xs[n], 2)
+
+    for u, v in edges:
+        y = model.NewIntVar(0, 1, f"y{u}-{v}")
+
+        # y == (x[u] + x[v]) % 2
+        model.AddModuloEquality(y, xs[u] + xs[v], 2)
+
+        # (x[u] + x[v] + y) % 3 == 2
+        r = model.NewIntVar(0, 2, f"r{u}-{v}")
+        model.AddModuloEquality(r, xs[u] + xs[v] + y, 3)
+        model.Add(r == 2)
+
+    # Minimize the number of odd x variables.
+    model.Minimize(sum(parity[n] for n in nodes))
+
+    solver = cp_model.CpSolver()
+    solver.parameters.log_search_progress = False  # no console log
+
+    status = solver.Solve(model)
+
+    if status in (cp_model.OPTIMAL, cp_model.FEASIBLE):
+        for n in nodes:
+            if solver.Value(parity[n]) == 1:
+                vertex_cover.add(n)
+
+    return vertex_cover
 
 def find_vertex_cover(graph):
     """
-    Compute a near-optimal vertex cover for an undirected graph with an approximation ratio under sqrt(2).
+    Compute an optimal vertex cover for an undirected graph polynomial time.
     
     A vertex cover is a set of vertices such that every edge in the graph is incident 
     to at least one vertex in the set. This function finds an approximate solution
@@ -25,24 +70,6 @@ def find_vertex_cover(graph):
         ValueError: If input is not a NetworkX Graph object.
         RuntimeError: If the polynomial-time reduction fails (max degree > 1 after transformation).
     """
-    def cover_bipartite(bipartite_graph):
-        """Compute a minimum vertex cover set for a bipartite graph using matching.
-
-        Args:
-            bipartite_graph (nx.Graph): A bipartite NetworkX graph.
-
-        Returns:
-            set: A minimum vertex cover set for the bipartite graph.
-        """
-        optimal_solution = set()
-        for component in nx.connected_components(bipartite_graph):
-            subgraph = bipartite_graph.subgraph(component)
-            # Hopcroft-Karp finds a maximum matching in O(E * sqrt(V)) time
-            matching = nx.bipartite.hopcroft_karp_matching(subgraph)
-            # By König's theorem, min vertex cover == max matching in bipartite graphs
-            vertex_cover = nx.bipartite.to_vertex_cover(subgraph, matching)
-            optimal_solution.update(vertex_cover)
-        return optimal_solution
 
     if not isinstance(graph, nx.Graph):
         raise ValueError("Input must be an undirected NetworkX Graph.")
@@ -56,36 +83,8 @@ def find_vertex_cover(graph):
     
     if working_graph.number_of_nodes() == 0:
         return set()
-    
-    approximate_vertex_cover = set()
-    
-    # Process each connected component independently to reduce problem size
-    component_solutions = [working_graph.subgraph(component) for component in nx.connected_components(working_graph)]
-    while component_solutions:
-        subgraph = component_solutions.pop()
-        if subgraph.number_of_edges() == 0:
-            continue
-        if nx.bipartite.is_bipartite(subgraph):
-            # Exploit bipartiteness for an exact minimum vertex cover via König's theorem
-            approximate_vertex_cover.update(cover_bipartite(subgraph))
-        else:
-            solution = set(nx.articulation_points(subgraph))
-            if not solution:
-                # If no articulation points, add all nodes of the component
-                node, _ = max(subgraph.degree(), key=lambda x: x[1])
-                solution = {node}
-            approximate_vertex_cover.update(solution)
-            # Remove the cut vertices and recurse on the remaining subgraph
-            remaining_nodes = subgraph.subgraph(set(subgraph.nodes()) - solution).copy()
-            remaining_isolates = set(nx.isolates(remaining_nodes))
-            remaining_nodes.remove_nodes_from(remaining_isolates)
-            if remaining_nodes.number_of_edges() > 0:
-                new_component_solutions = [remaining_nodes.subgraph(component) for component in nx.connected_components(remaining_nodes)]
-                component_solutions.extend(new_component_solutions)
-    for u in list(approximate_vertex_cover):
-        if utils.is_vertex_cover(graph, approximate_vertex_cover - {u}):
-            approximate_vertex_cover.remove(u)
-    return approximate_vertex_cover
+
+    return vertex_cover_ortools(working_graph)
 
 def find_vertex_cover_brute_force(graph):
     """

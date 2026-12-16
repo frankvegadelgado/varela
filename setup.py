@@ -2,14 +2,15 @@ from pathlib import Path
 
 import setuptools
 
-VERSION = "0.3.2"
+VERSION = "0.3.3"
 
 NAME = "varela"
 
 INSTALL_REQUIRES = [
     "numpy>=2.2.1",
     "scipy>=1.15.0",
-    "networkx[default]>=3.4.2"
+    "networkx[default]>=3.7",
+    "ortools>=9.15.6755"
 ]
 
 setuptools.setup(

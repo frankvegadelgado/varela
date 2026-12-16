@@ -65,7 +65,7 @@ where the fields W and V specify the endpoints of the edge while the lower-case 
 
 _Example Solution:_
 
-Vertex Cover Found `1, 2, 3`: Nodes `1`, `2`, and `3` constitute an optimal solution.
+Vertex Cover Found `1, 3, 4`: Nodes `1`, `3`, and `4` constitute an optimal solution.
 
 ---
 
@@ -101,10 +101,10 @@ pip install varela
    **Example Output:**
 
    ```
-   testMatrix1: Vertex Cover Found 1, 2, 3
+   testMatrix1: Vertex Cover Found 1, 3, 4
    ```
 
-   This indicates nodes `1, 2, 3` form a vertex cover.
+   This indicates nodes `1, 3, 4` form a vertex cover.
 
 ---
 
@@ -221,3 +221,19 @@ options:
 # License
 
 - MIT License.
+
+---
+
+## Lean / Palomar formalization
+
+The nested [`formalization`](formalization/) project follows the Palomar
+Challenge/Solution layout. It kernel-checks the arithmetic consequences of the
+component-saving certificate $|C|+r\le 2\tau$, including its instance-dependent
+$2-r/\tau$ ratio and the fixed $1.999999999$ corollary under
+$\tau\le10^9r$. From the repository root, run:
+
+```bash
+cd formalization
+lake build
+lake comparator --config comparator.json
+```
