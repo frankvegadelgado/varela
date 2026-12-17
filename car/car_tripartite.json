@@ -34,31 +34,31 @@
       "best_by_strategy": {
         "c0": 2
       },
-      "ilp_seconds": 1.8735327000031248,
-      "seconds": 0.6130066999903647
+      "ilp_seconds": 1.783502199992654,
+      "seconds": 0.2637290999991819
     },
     "Latin-square edge-disjoint triangles": {
       "instances": 18,
       "proven": 18,
-      "matches_best": 12,
-      "optimal": 12,
-      "matches_best_rate": 0.6666666666666666,
-      "max_ratio_lb": 1.0714285714285714,
-      "max_ratio_ub": 1.0714285714285714,
-      "mean_ratio_lb": 1.0136949516648766,
-      "mean_ratio_ub": 1.0136949516648766,
-      "total_excess_lb": 21,
-      "total_excess_ub": 21,
+      "matches_best": 17,
+      "optimal": 17,
+      "matches_best_rate": 0.9444444444444444,
+      "max_ratio_lb": 1.0204081632653061,
+      "max_ratio_ub": 1.0204081632653061,
+      "mean_ratio_lb": 1.0011337868480725,
+      "mean_ratio_ub": 1.0011337868480725,
+      "total_excess_lb": 2,
+      "total_excess_ub": 2,
       "total_tau_best": 1224,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 12
+        "c0": 17
       },
-      "ilp_seconds": 1.1817392999801086,
-      "seconds": 4.183075800014194
+      "ilp_seconds": 1.1656580999697326,
+      "seconds": 0.4248888000001898
     },
     "complete tripartite": {
       "instances": 2,
@@ -80,146 +80,146 @@
       "best_by_strategy": {
         "c0": 2
       },
-      "ilp_seconds": 0.14328490001207683,
-      "seconds": 0.3828446999978041
+      "ilp_seconds": 0.14619249998941086,
+      "seconds": 0.26552849999279715
     },
     "hidden triangle factor + random edges": {
       "instances": 12,
       "proven": 12,
-      "matches_best": 9,
-      "optimal": 9,
-      "matches_best_rate": 0.75,
-      "max_ratio_lb": 1.025,
-      "max_ratio_ub": 1.025,
-      "mean_ratio_lb": 1.0045833333333334,
-      "mean_ratio_ub": 1.0045833333333334,
-      "total_excess_lb": 4,
-      "total_excess_ub": 4,
+      "matches_best": 12,
+      "optimal": 12,
+      "matches_best_rate": 1.0,
+      "max_ratio_lb": 1.0,
+      "max_ratio_ub": 1.0,
+      "mean_ratio_lb": 1.0,
+      "mean_ratio_ub": 1.0,
+      "total_excess_lb": 0,
+      "total_excess_ub": 0,
       "total_tau_best": 840,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 9
+        "c0": 12
       },
-      "ilp_seconds": 0.35611820001213346,
-      "seconds": 1.714661600010004
+      "ilp_seconds": 0.36555489999591373,
+      "seconds": 0.25040889995580073
     },
     "planted independent set": {
       "instances": 6,
       "proven": 6,
-      "matches_best": 0,
-      "optimal": 0,
-      "matches_best_rate": 0.0,
-      "max_ratio_lb": 1.1294117647058823,
-      "max_ratio_ub": 1.1294117647058823,
-      "mean_ratio_lb": 1.0924286328951645,
-      "mean_ratio_ub": 1.0924286328951645,
-      "total_excess_lb": 35,
-      "total_excess_ub": 35,
+      "matches_best": 6,
+      "optimal": 6,
+      "matches_best_rate": 1.0,
+      "max_ratio_lb": 1.0,
+      "max_ratio_ub": 1.0,
+      "mean_ratio_lb": 1.0,
+      "mean_ratio_ub": 1.0,
+      "total_excess_lb": 0,
+      "total_excess_ub": 0,
       "total_tau_best": 357,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 0
+        "c0": 6
       },
-      "ilp_seconds": 1.9023289999895496,
-      "seconds": 0.33659479999914765
+      "ilp_seconds": 2.1042785000026925,
+      "seconds": 0.22957890000543557
     },
     "power-law tripartite": {
       "instances": 6,
       "proven": 6,
-      "matches_best": 0,
-      "optimal": 0,
-      "matches_best_rate": 0.0,
-      "max_ratio_lb": 1.2413793103448276,
-      "max_ratio_ub": 1.2413793103448276,
-      "mean_ratio_lb": 1.1337630936748633,
-      "mean_ratio_ub": 1.1337630936748633,
-      "total_excess_lb": 39,
-      "total_excess_ub": 39,
+      "matches_best": 6,
+      "optimal": 6,
+      "matches_best_rate": 1.0,
+      "max_ratio_lb": 1.0,
+      "max_ratio_ub": 1.0,
+      "mean_ratio_lb": 1.0,
+      "mean_ratio_ub": 1.0,
+      "total_excess_lb": 0,
+      "total_excess_ub": 0,
       "total_tau_best": 270,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 0
+        "c0": 6
       },
-      "ilp_seconds": 0.054145299989613704,
-      "seconds": 0.4599976999888895
+      "ilp_seconds": 0.06057060002058279,
+      "seconds": 0.16521610002382658
     },
     "random regular-like tripartite (k matchings per pair)": {
       "instances": 18,
-      "proven": 14,
-      "matches_best": 2,
-      "optimal": 2,
-      "matches_best_rate": 0.1111111111111111,
-      "max_ratio_lb": 1.1,
-      "max_ratio_ub": 1.10752688172043,
-      "mean_ratio_lb": 1.0385499175734596,
-      "mean_ratio_ub": 1.052756258366037,
-      "total_excess_lb": 47,
-      "total_excess_ub": 70,
-      "total_tau_best": 1207,
+      "proven": 13,
+      "matches_best": 15,
+      "optimal": 12,
+      "matches_best_rate": 0.8333333333333334,
+      "max_ratio_lb": 1.04,
+      "max_ratio_ub": 1.1111111111111112,
+      "mean_ratio_lb": 1.0047805104947962,
+      "mean_ratio_ub": 1.0221262561553517,
+      "total_excess_lb": 7,
+      "total_excess_ub": 35,
+      "total_tau_best": 1208,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 2
+        "c0": 15
       },
-      "ilp_seconds": 67.70539469999494,
-      "seconds": 1.5605994999787072
+      "ilp_seconds": 70.5773011000274,
+      "seconds": 0.5057041999971261
     },
     "random tripartite (1:2:3)": {
       "instances": 18,
       "proven": 18,
-      "matches_best": 11,
-      "optimal": 11,
-      "matches_best_rate": 0.6111111111111112,
-      "max_ratio_lb": 1.0606060606060606,
-      "max_ratio_ub": 1.0606060606060606,
-      "mean_ratio_lb": 1.0132786697445963,
-      "mean_ratio_ub": 1.0132786697445963,
-      "total_excess_lb": 15,
-      "total_excess_ub": 15,
+      "matches_best": 18,
+      "optimal": 18,
+      "matches_best_rate": 1.0,
+      "max_ratio_lb": 1.0,
+      "max_ratio_ub": 1.0,
+      "mean_ratio_lb": 1.0,
+      "mean_ratio_ub": 1.0,
+      "total_excess_lb": 0,
+      "total_excess_ub": 0,
       "total_tau_best": 903,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 11
+        "c0": 18
       },
-      "ilp_seconds": 0.18825570002081804,
-      "seconds": 1.1751737000158755
+      "ilp_seconds": 0.19962869999289978,
+      "seconds": 0.5079826000001049
     },
     "random tripartite (balanced)": {
       "instances": 18,
       "proven": 18,
-      "matches_best": 4,
-      "optimal": 4,
-      "matches_best_rate": 0.2222222222222222,
-      "max_ratio_lb": 1.1285714285714286,
-      "max_ratio_ub": 1.1285714285714286,
-      "mean_ratio_lb": 1.0586064012336907,
-      "mean_ratio_ub": 1.0586064012336907,
-      "total_excess_lb": 67,
-      "total_excess_ub": 67,
+      "matches_best": 18,
+      "optimal": 18,
+      "matches_best_rate": 1.0,
+      "max_ratio_lb": 1.0,
+      "max_ratio_ub": 1.0,
+      "mean_ratio_lb": 1.0,
+      "mean_ratio_ub": 1.0,
+      "total_excess_lb": 0,
+      "total_excess_ub": 0,
       "total_tau_best": 1041,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 4
+        "c0": 18
       },
-      "ilp_seconds": 16.65541059996758,
-      "seconds": 1.3152835000073537
+      "ilp_seconds": 18.194864799981588,
+      "seconds": 0.501251899971976
     },
     "sparse odd-cycle blow-up": {
       "instances": 15,
@@ -241,77 +241,77 @@
       "best_by_strategy": {
         "c0": 15
       },
-      "ilp_seconds": 17.22534709997126,
-      "seconds": 0.5168914999958361
+      "ilp_seconds": 20.818890500013367,
+      "seconds": 0.41881169997213874
     },
     "triangular lattice": {
       "instances": 2,
       "proven": 2,
-      "matches_best": 1,
-      "optimal": 1,
-      "matches_best_rate": 0.5,
-      "max_ratio_lb": 1.03125,
-      "max_ratio_ub": 1.03125,
-      "mean_ratio_lb": 1.015625,
-      "mean_ratio_ub": 1.015625,
-      "total_excess_lb": 1,
-      "total_excess_ub": 1,
+      "matches_best": 2,
+      "optimal": 2,
+      "matches_best_rate": 1.0,
+      "max_ratio_lb": 1.0,
+      "max_ratio_ub": 1.0,
+      "mean_ratio_lb": 1.0,
+      "mean_ratio_ub": 1.0,
+      "total_excess_lb": 0,
+      "total_excess_ub": 0,
       "total_tau_best": 128,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 1
+        "c0": 2
       },
-      "ilp_seconds": 0.11825970000063535,
-      "seconds": 0.2867973000102211
+      "ilp_seconds": 0.11485559999709949,
+      "seconds": 0.040033600002061576
     },
     "triangular lattice, 80% edges kept": {
       "instances": 6,
       "proven": 6,
-      "matches_best": 0,
-      "optimal": 0,
-      "matches_best_rate": 0.0,
-      "max_ratio_lb": 1.0714285714285714,
-      "max_ratio_ub": 1.0714285714285714,
-      "mean_ratio_lb": 1.048172863549768,
-      "mean_ratio_ub": 1.048172863549768,
-      "total_excess_lb": 17,
-      "total_excess_ub": 17,
+      "matches_best": 6,
+      "optimal": 6,
+      "matches_best_rate": 1.0,
+      "max_ratio_lb": 1.0,
+      "max_ratio_ub": 1.0,
+      "mean_ratio_lb": 1.0,
+      "mean_ratio_ub": 1.0,
+      "total_excess_lb": 0,
+      "total_excess_ub": 0,
       "total_tau_best": 349,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 0
+        "c0": 6
       },
-      "ilp_seconds": 0.3060924999881536,
-      "seconds": 1.400721700003487
+      "ilp_seconds": 0.34190439998928923,
+      "seconds": 0.1432697999989614
     },
     "ALL": {
       "instances": 123,
-      "proven": 119,
-      "matches_best": 58,
-      "optimal": 58,
-      "matches_best_rate": 0.4715447154471545,
-      "max_ratio_lb": 1.2413793103448276,
-      "max_ratio_ub": 1.2413793103448276,
-      "mean_ratio_lb": 1.0322502151594959,
-      "mean_ratio_ub": 1.0343291918608488,
-      "total_excess_lb": 246,
-      "total_excess_ub": 269,
-      "total_tau_best": 7500,
+      "proven": 118,
+      "matches_best": 119,
+      "optimal": 116,
+      "matches_best_rate": 0.967479674796748,
+      "max_ratio_lb": 1.04,
+      "max_ratio_ub": 1.1111111111111112,
+      "mean_ratio_lb": 1.0008655069282246,
+      "mean_ratio_ub": 1.0034039087322084,
+      "total_excess_lb": 9,
+      "total_excess_ub": 37,
+      "total_tau_best": 7501,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 58
+        "c0": 119
       },
-      "ilp_seconds": 107.70990969993,
-      "seconds": 13.945648500011885
+      "ilp_seconds": 115.87320189997263,
+      "seconds": 3.7164040999196004
     }
   },
   "rows": [
@@ -326,107 +326,7 @@
       "tau_best": 29,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 1.4759946000122,
-      "sizes": {
-        "c0": 32
-      },
-      "final": 32,
-      "ratio_lb": 1.103448275862069,
-      "ratio_ub": 1.103448275862069,
-      "excess_lb": 3,
-      "excess_ub": 3,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.061400599995977245
-    },
-    {
-      "group": "random tripartite (1:2:3)",
-      "name": "gnp_tri_unbal_n60_d3_r0",
-      "n": 60,
-      "m": 90,
-      "bipartite": false,
-      "tau_lb": 27,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 27,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.00919189999694936,
-      "sizes": {
-        "c0": 27
-      },
-      "final": 27,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04118269999162294
-    },
-    {
-      "group": "random tripartite (balanced)",
-      "name": "gnp_tri_bal_n60_d4.5_r0",
-      "n": 60,
-      "m": 135,
-      "bipartite": false,
-      "tau_lb": 33,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 33,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.02910410000185948,
-      "sizes": {
-        "c0": 33
-      },
-      "final": 33,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.031399100000271574
-    },
-    {
-      "group": "random tripartite (1:2:3)",
-      "name": "gnp_tri_unbal_n60_d4.5_r0",
-      "n": 60,
-      "m": 135,
-      "bipartite": false,
-      "tau_lb": 29,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 29,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.007102799994754605,
+      "ilp_seconds": 0.2908432999975048,
       "sizes": {
         "c0": 29
       },
@@ -447,7 +347,109 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.021839499997440726
+      "elapsed_seconds": 0.011869599999045022
+    },
+    {
+      "group": "random tripartite (1:2:3)",
+      "name": "gnp_tri_unbal_n60_d3_r0",
+      "n": 60,
+      "m": 90,
+      "bipartite": false,
+      "tau_lb": 27,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 27,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.008727400010684505,
+      "sizes": {
+        "c0": 27
+      },
+      "final": 27,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.011460699999588542
+    },
+    {
+      "group": "random tripartite (balanced)",
+      "name": "gnp_tri_bal_n60_d4.5_r0",
+      "n": 60,
+      "m": 135,
+      "bipartite": false,
+      "tau_lb": 33,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 33,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.029398099999525584,
+      "sizes": {
+        "c0": 33
+      },
+      "final": 33,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.01302410000062082
+    },
+    {
+      "group": "random tripartite (1:2:3)",
+      "name": "gnp_tri_unbal_n60_d4.5_r0",
+      "n": 60,
+      "m": 135,
+      "bipartite": false,
+      "tau_lb": 29,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 29,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.008209699997678399,
+      "sizes": {
+        "c0": 29
+      },
+      "final": 29,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.01097509999817703
     },
     {
       "group": "random tripartite (balanced)",
@@ -460,7 +462,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.13231199998699594,
+      "ilp_seconds": 0.13517189999402035,
       "sizes": {
         "c0": 38
       },
@@ -481,7 +483,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.019918599995435216
+      "elapsed_seconds": 0.013454100000672042
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -494,7 +496,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.010065800001029857,
+      "ilp_seconds": 0.01168169999436941,
       "sizes": {
         "c0": 30
       },
@@ -515,7 +517,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.029629700002260506
+      "elapsed_seconds": 0.018264099999214523
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -528,273 +530,7 @@
       "tau_best": 36,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.09867629999644123,
-      "sizes": {
-        "c0": 37
-      },
-      "final": 37,
-      "ratio_lb": 1.0277777777777777,
-      "ratio_ub": 1.0277777777777777,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05179509999288712
-    },
-    {
-      "group": "random regular-like tripartite (k matchings per pair)",
-      "name": "reg_tri_n60_k3_r0",
-      "n": 60,
-      "m": 170,
-      "bipartite": false,
-      "tau_lb": 39,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 39,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.3422421999857761,
-      "sizes": {
-        "c0": 40
-      },
-      "final": 40,
-      "ratio_lb": 1.0256410256410255,
-      "ratio_ub": 1.0256410256410255,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04243099999439437
-    },
-    {
-      "group": "random regular-like tripartite (k matchings per pair)",
-      "name": "reg_tri_n60_k4_r0",
-      "n": 60,
-      "m": 219,
-      "bipartite": false,
-      "tau_lb": 40,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 40,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.17949109998880886,
-      "sizes": {
-        "c0": 44
-      },
-      "final": 44,
-      "ratio_lb": 1.1,
-      "ratio_ub": 1.1,
-      "excess_lb": 4,
-      "excess_ub": 4,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04043619999720249
-    },
-    {
-      "group": "hidden triangle factor + random edges",
-      "name": "hidden_triangles_n60_e1.0_r0",
-      "n": 60,
-      "m": 90,
-      "bipartite": false,
-      "tau_lb": 40,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 40,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.0073896000103559345,
-      "sizes": {
-        "c0": 40
-      },
-      "final": 40,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.02728390000993386
-    },
-    {
-      "group": "hidden triangle factor + random edges",
-      "name": "hidden_triangles_n60_e3.0_r0",
-      "n": 60,
-      "m": 150,
-      "bipartite": false,
-      "tau_lb": 40,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 40,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.017894299991894513,
-      "sizes": {
-        "c0": 40
-      },
-      "final": 40,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04415509999671485
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n60_t2_r0",
-      "n": 57,
-      "m": 114,
-      "bipartite": false,
-      "tau_lb": 38,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 38,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.01611850000335835,
-      "sizes": {
-        "c0": 38
-      },
-      "final": 38,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.044237199996132404
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n60_t3_r0",
-      "n": 57,
-      "m": 171,
-      "bipartite": false,
-      "tau_lb": 38,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 38,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.02346199999738019,
-      "sizes": {
-        "c0": 38
-      },
-      "final": 38,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.08356139999523293
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n60_t4_r0",
-      "n": 57,
-      "m": 228,
-      "bipartite": false,
-      "tau_lb": 38,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 38,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.04492000000027474,
-      "sizes": {
-        "c0": 38
-      },
-      "final": 38,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.129501600007643
-    },
-    {
-      "group": "sparse odd-cycle blow-up",
-      "name": "oddcycle_blowup_n60_k5_r0",
-      "n": 60,
-      "m": 161,
-      "bipartite": false,
-      "tau_lb": 36,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 36,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.146116300005815,
+      "ilp_seconds": 0.10146700000041164,
       "sizes": {
         "c0": 36
       },
@@ -815,7 +551,279 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.014114000005065463
+      "elapsed_seconds": 0.010101899999426678
+    },
+    {
+      "group": "random regular-like tripartite (k matchings per pair)",
+      "name": "reg_tri_n60_k3_r0",
+      "n": 60,
+      "m": 170,
+      "bipartite": false,
+      "tau_lb": 39,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 39,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.3458511000062572,
+      "sizes": {
+        "c0": 39
+      },
+      "final": 39,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.01035190001130104
+    },
+    {
+      "group": "random regular-like tripartite (k matchings per pair)",
+      "name": "reg_tri_n60_k4_r0",
+      "n": 60,
+      "m": 219,
+      "bipartite": false,
+      "tau_lb": 40,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 40,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.16556049999780953,
+      "sizes": {
+        "c0": 40
+      },
+      "final": 40,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.01379659998929128
+    },
+    {
+      "group": "hidden triangle factor + random edges",
+      "name": "hidden_triangles_n60_e1.0_r0",
+      "n": 60,
+      "m": 90,
+      "bipartite": false,
+      "tau_lb": 40,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 40,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.007998300003237091,
+      "sizes": {
+        "c0": 40
+      },
+      "final": 40,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.010434199997689575
+    },
+    {
+      "group": "hidden triangle factor + random edges",
+      "name": "hidden_triangles_n60_e3.0_r0",
+      "n": 60,
+      "m": 150,
+      "bipartite": false,
+      "tau_lb": 40,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 40,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.02000820000830572,
+      "sizes": {
+        "c0": 40
+      },
+      "final": 40,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.011756199994124472
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n60_t2_r0",
+      "n": 57,
+      "m": 114,
+      "bipartite": false,
+      "tau_lb": 38,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 38,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.018109499986167066,
+      "sizes": {
+        "c0": 38
+      },
+      "final": 38,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.009424899995792657
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n60_t3_r0",
+      "n": 57,
+      "m": 171,
+      "bipartite": false,
+      "tau_lb": 38,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 38,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.02549540001200512,
+      "sizes": {
+        "c0": 38
+      },
+      "final": 38,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.010970800009090453
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n60_t4_r0",
+      "n": 57,
+      "m": 228,
+      "bipartite": false,
+      "tau_lb": 38,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 38,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.0454881000041496,
+      "sizes": {
+        "c0": 38
+      },
+      "final": 38,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.01247519999742508
+    },
+    {
+      "group": "sparse odd-cycle blow-up",
+      "name": "oddcycle_blowup_n60_k5_r0",
+      "n": 60,
+      "m": 161,
+      "bipartite": false,
+      "tau_lb": 36,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 36,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.14595590000681113,
+      "sizes": {
+        "c0": 36
+      },
+      "final": 36,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.010421600003610365
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -828,7 +836,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.04879109999455977,
+      "ilp_seconds": 0.04833050000888761,
       "sizes": {
         "c0": 30
       },
@@ -849,7 +857,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010911399993347004
+      "elapsed_seconds": 0.009658900002250448
     },
     {
       "group": "planted independent set",
@@ -862,18 +870,20 @@
       "tau_best": 34,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.020749099989188835,
+      "ilp_seconds": 0.021674799994798377,
       "sizes": {
-        "c0": 38
+        "c0": 34
       },
-      "final": 38,
-      "ratio_lb": 1.1176470588235294,
-      "ratio_ub": 1.1176470588235294,
-      "excess_lb": 4,
-      "excess_ub": 4,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 34,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -881,7 +891,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.024501000007148832
+      "elapsed_seconds": 0.012497699994128197
     },
     {
       "group": "power-law tripartite",
@@ -894,18 +904,20 @@
       "tau_best": 28,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.007005000006756745,
+      "ilp_seconds": 0.007165500006522052,
       "sizes": {
-        "c0": 31
+        "c0": 28
       },
-      "final": 31,
-      "ratio_lb": 1.1071428571428572,
-      "ratio_ub": 1.1071428571428572,
-      "excess_lb": 3,
-      "excess_ub": 3,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 28,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -913,7 +925,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.030907499996828847
+      "elapsed_seconds": 0.01224039999942761
     },
     {
       "group": "triangular lattice, 80% edges kept",
@@ -926,18 +938,20 @@
       "tau_best": 28,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.009453199993004091,
+      "ilp_seconds": 0.01043109998863656,
       "sizes": {
-        "c0": 30
+        "c0": 28
       },
-      "final": 30,
-      "ratio_lb": 1.0714285714285714,
-      "ratio_ub": 1.0714285714285714,
-      "excess_lb": 2,
-      "excess_ub": 2,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 28,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -945,7 +959,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0801666000043042
+      "elapsed_seconds": 0.010581599999568425
     },
     {
       "group": "random tripartite (balanced)",
@@ -958,7 +972,7 @@
       "tau_best": 26,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.007343999997829087,
+      "ilp_seconds": 0.008290500001749024,
       "sizes": {
         "c0": 26
       },
@@ -979,7 +993,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.014152500007185154
+      "elapsed_seconds": 0.011396400004741736
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -992,635 +1006,7 @@
       "tau_best": 27,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008469599997624755,
-      "sizes": {
-        "c0": 28
-      },
-      "final": 28,
-      "ratio_lb": 1.037037037037037,
-      "ratio_ub": 1.037037037037037,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.026784800007590093
-    },
-    {
-      "group": "random tripartite (balanced)",
-      "name": "gnp_tri_bal_n60_d4.5_r1",
-      "n": 60,
-      "m": 135,
-      "bipartite": false,
-      "tau_lb": 34,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 34,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.08906809998734389,
-      "sizes": {
-        "c0": 35
-      },
-      "final": 35,
-      "ratio_lb": 1.0294117647058822,
-      "ratio_ub": 1.0294117647058822,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01667460000317078
-    },
-    {
-      "group": "random tripartite (1:2:3)",
-      "name": "gnp_tri_unbal_n60_d4.5_r1",
-      "n": 60,
-      "m": 135,
-      "bipartite": false,
-      "tau_lb": 29,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 29,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.006869500008178875,
-      "sizes": {
-        "c0": 29
-      },
-      "final": 29,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03233709999767598
-    },
-    {
-      "group": "random tripartite (balanced)",
-      "name": "gnp_tri_bal_n60_d7_r1",
-      "n": 60,
-      "m": 210,
-      "bipartite": false,
-      "tau_lb": 38,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 38,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.19515420000243466,
-      "sizes": {
-        "c0": 39
-      },
-      "final": 39,
-      "ratio_lb": 1.0263157894736843,
-      "ratio_ub": 1.0263157894736843,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.034780600006342866
-    },
-    {
-      "group": "random tripartite (1:2:3)",
-      "name": "gnp_tri_unbal_n60_d7_r1",
-      "n": 60,
-      "m": 210,
-      "bipartite": false,
-      "tau_lb": 30,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 30,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.009335599999758415,
-      "sizes": {
-        "c0": 30
-      },
-      "final": 30,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.019306400005007163
-    },
-    {
-      "group": "random regular-like tripartite (k matchings per pair)",
-      "name": "reg_tri_n60_k2_r1",
-      "n": 60,
-      "m": 118,
-      "bipartite": false,
-      "tau_lb": 35,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 35,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.0649935999972513,
-      "sizes": {
-        "c0": 36
-      },
-      "final": 36,
-      "ratio_lb": 1.0285714285714285,
-      "ratio_ub": 1.0285714285714285,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05500160000519827
-    },
-    {
-      "group": "random regular-like tripartite (k matchings per pair)",
-      "name": "reg_tri_n60_k3_r1",
-      "n": 60,
-      "m": 170,
-      "bipartite": false,
-      "tau_lb": 39,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 39,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.22813160000077914,
-      "sizes": {
-        "c0": 39
-      },
-      "final": 39,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03965609999431763
-    },
-    {
-      "group": "random regular-like tripartite (k matchings per pair)",
-      "name": "reg_tri_n60_k4_r1",
-      "n": 60,
-      "m": 220,
-      "bipartite": false,
-      "tau_lb": 40,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 40,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.11919750001106877,
-      "sizes": {
-        "c0": 43
-      },
-      "final": 43,
-      "ratio_lb": 1.075,
-      "ratio_ub": 1.075,
-      "excess_lb": 3,
-      "excess_ub": 3,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0335410999978194
-    },
-    {
-      "group": "hidden triangle factor + random edges",
-      "name": "hidden_triangles_n60_e1.0_r1",
-      "n": 60,
-      "m": 90,
-      "bipartite": false,
-      "tau_lb": 40,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 40,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.007411099999444559,
-      "sizes": {
-        "c0": 40
-      },
-      "final": 40,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.08160740000312217
-    },
-    {
-      "group": "hidden triangle factor + random edges",
-      "name": "hidden_triangles_n60_e3.0_r1",
-      "n": 60,
-      "m": 150,
-      "bipartite": false,
-      "tau_lb": 40,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 40,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.012297199995373376,
-      "sizes": {
-        "c0": 40
-      },
-      "final": 40,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.027654900011839345
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n60_t2_r1",
-      "n": 57,
-      "m": 114,
-      "bipartite": false,
-      "tau_lb": 38,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 38,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.014869199992972426,
-      "sizes": {
-        "c0": 38
-      },
-      "final": 38,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04620969999814406
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n60_t3_r1",
-      "n": 57,
-      "m": 171,
-      "bipartite": false,
-      "tau_lb": 38,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 38,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.036089600005652755,
-      "sizes": {
-        "c0": 38
-      },
-      "final": 38,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.197829400000046
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n60_t4_r1",
-      "n": 57,
-      "m": 228,
-      "bipartite": false,
-      "tau_lb": 38,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 38,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.043322799989255145,
-      "sizes": {
-        "c0": 38
-      },
-      "final": 38,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.08325850000255741
-    },
-    {
-      "group": "sparse odd-cycle blow-up",
-      "name": "oddcycle_blowup_n60_k5_r1",
-      "n": 60,
-      "m": 164,
-      "bipartite": false,
-      "tau_lb": 36,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 36,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.10569199999736156,
-      "sizes": {
-        "c0": 36
-      },
-      "final": 36,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011577500001294538
-    },
-    {
-      "group": "sparse odd-cycle blow-up",
-      "name": "oddcycle_blowup_n60_k11_r1",
-      "n": 55,
-      "m": 139,
-      "bipartite": false,
-      "tau_lb": 30,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 30,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.06540489998587873,
-      "sizes": {
-        "c0": 30
-      },
-      "final": 30,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011496100007207133
-    },
-    {
-      "group": "planted independent set",
-      "name": "planted_is_n60_r1",
-      "n": 60,
-      "m": 179,
-      "bipartite": false,
-      "tau_lb": 34,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 34,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.07510129999718629,
-      "sizes": {
-        "c0": 35
-      },
-      "final": 35,
-      "ratio_lb": 1.0294117647058822,
-      "ratio_ub": 1.0294117647058822,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.024880500001017936
-    },
-    {
-      "group": "power-law tripartite",
-      "name": "powerlaw_tri_n60_r1",
-      "n": 60,
-      "m": 120,
-      "bipartite": false,
-      "tau_lb": 28,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 28,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.008472399989841506,
-      "sizes": {
-        "c0": 32
-      },
-      "final": 32,
-      "ratio_lb": 1.1428571428571428,
-      "ratio_ub": 1.1428571428571428,
-      "excess_lb": 4,
-      "excess_ub": 4,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.06381029999465682
-    },
-    {
-      "group": "triangular lattice, 80% edges kept",
-      "name": "tri_lattice_thinned_7x7_r1",
-      "n": 49,
-      "m": 97,
-      "bipartite": false,
-      "tau_lb": 30,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 30,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.020170999996480532,
-      "sizes": {
-        "c0": 31
-      },
-      "final": 31,
-      "ratio_lb": 1.0333333333333334,
-      "ratio_ub": 1.0333333333333334,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.06518320000031963
-    },
-    {
-      "group": "random tripartite (balanced)",
-      "name": "gnp_tri_bal_n60_d3_r2",
-      "n": 60,
-      "m": 90,
-      "bipartite": false,
-      "tau_lb": 29,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 29,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.0076277999905869365,
-      "sizes": {
-        "c0": 31
-      },
-      "final": 31,
-      "ratio_lb": 1.0689655172413792,
-      "ratio_ub": 1.0689655172413792,
-      "excess_lb": 2,
-      "excess_ub": 2,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03538339999795426
-    },
-    {
-      "group": "random tripartite (1:2:3)",
-      "name": "gnp_tri_unbal_n60_d3_r2",
-      "n": 60,
-      "m": 90,
-      "bipartite": false,
-      "tau_lb": 27,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 27,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.011355700000422075,
+      "ilp_seconds": 0.009122400006162934,
       "sizes": {
         "c0": 27
       },
@@ -1641,11 +1027,11 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.07989149999048095
+      "elapsed_seconds": 0.011678299997583963
     },
     {
       "group": "random tripartite (balanced)",
-      "name": "gnp_tri_bal_n60_d4.5_r2",
+      "name": "gnp_tri_bal_n60_d4.5_r1",
       "n": 60,
       "m": 135,
       "bipartite": false,
@@ -1654,18 +1040,20 @@
       "tau_best": 34,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.04314939999312628,
+      "ilp_seconds": 0.08849870000267401,
       "sizes": {
-        "c0": 36
+        "c0": 34
       },
-      "final": 36,
-      "ratio_lb": 1.0588235294117647,
-      "ratio_ub": 1.0588235294117647,
-      "excess_lb": 2,
-      "excess_ub": 2,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 34,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -1673,11 +1061,11 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.020841300007305108
+      "elapsed_seconds": 0.010792899993248284
     },
     {
       "group": "random tripartite (1:2:3)",
-      "name": "gnp_tri_unbal_n60_d4.5_r2",
+      "name": "gnp_tri_unbal_n60_d4.5_r1",
       "n": 60,
       "m": 135,
       "bipartite": false,
@@ -1686,7 +1074,7 @@
       "tau_best": 29,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.007505200002924539,
+      "ilp_seconds": 0.0075262999889673665,
       "sizes": {
         "c0": 29
       },
@@ -1707,11 +1095,11 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.023530699996626936
+      "elapsed_seconds": 0.010915500010014512
     },
     {
       "group": "random tripartite (balanced)",
-      "name": "gnp_tri_bal_n60_d7_r2",
+      "name": "gnp_tri_bal_n60_d7_r1",
       "n": 60,
       "m": 210,
       "bipartite": false,
@@ -1720,18 +1108,20 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.11036350000358652,
+      "ilp_seconds": 0.196703499997966,
       "sizes": {
-        "c0": 40
+        "c0": 38
       },
-      "final": 40,
-      "ratio_lb": 1.0526315789473684,
-      "ratio_ub": 1.0526315789473684,
-      "excess_lb": 2,
-      "excess_ub": 2,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 38,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -1739,11 +1129,11 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.049496200008434244
+      "elapsed_seconds": 0.013282899992191233
     },
     {
       "group": "random tripartite (1:2:3)",
-      "name": "gnp_tri_unbal_n60_d7_r2",
+      "name": "gnp_tri_unbal_n60_d7_r1",
       "n": 60,
       "m": 210,
       "bipartite": false,
@@ -1752,7 +1142,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.02285449999908451,
+      "ilp_seconds": 0.011161899994476698,
       "sizes": {
         "c0": 30
       },
@@ -1773,20 +1163,292 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.02131589999771677
+      "elapsed_seconds": 0.013149299993528984
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
-      "name": "reg_tri_n60_k2_r2",
+      "name": "reg_tri_n60_k2_r1",
       "n": 60,
-      "m": 116,
+      "m": 118,
+      "bipartite": false,
+      "tau_lb": 35,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 35,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.06513709999853745,
+      "sizes": {
+        "c0": 35
+      },
+      "final": 35,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.01097779998963233
+    },
+    {
+      "group": "random regular-like tripartite (k matchings per pair)",
+      "name": "reg_tri_n60_k3_r1",
+      "n": 60,
+      "m": 170,
+      "bipartite": false,
+      "tau_lb": 39,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 39,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.2324539000110235,
+      "sizes": {
+        "c0": 39
+      },
+      "final": 39,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.011068099993281066
+    },
+    {
+      "group": "random regular-like tripartite (k matchings per pair)",
+      "name": "reg_tri_n60_k4_r1",
+      "n": 60,
+      "m": 220,
+      "bipartite": false,
+      "tau_lb": 40,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 40,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.12382019999495242,
+      "sizes": {
+        "c0": 40
+      },
+      "final": 40,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.0132175000035204
+    },
+    {
+      "group": "hidden triangle factor + random edges",
+      "name": "hidden_triangles_n60_e1.0_r1",
+      "n": 60,
+      "m": 90,
+      "bipartite": false,
+      "tau_lb": 40,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 40,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.008789300001808442,
+      "sizes": {
+        "c0": 40
+      },
+      "final": 40,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.010428800000227056
+    },
+    {
+      "group": "hidden triangle factor + random edges",
+      "name": "hidden_triangles_n60_e3.0_r1",
+      "n": 60,
+      "m": 150,
+      "bipartite": false,
+      "tau_lb": 40,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 40,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.013816699996823445,
+      "sizes": {
+        "c0": 40
+      },
+      "final": 40,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.00950679999368731
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n60_t2_r1",
+      "n": 57,
+      "m": 114,
+      "bipartite": false,
+      "tau_lb": 38,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 38,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.014711399999214336,
+      "sizes": {
+        "c0": 38
+      },
+      "final": 38,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.00966830000106711
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n60_t3_r1",
+      "n": 57,
+      "m": 171,
+      "bipartite": false,
+      "tau_lb": 38,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 38,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.03885330000775866,
+      "sizes": {
+        "c0": 38
+      },
+      "final": 38,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.011175599996931851
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n60_t4_r1",
+      "n": 57,
+      "m": 228,
+      "bipartite": false,
+      "tau_lb": 38,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 38,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.042618399995262735,
+      "sizes": {
+        "c0": 38
+      },
+      "final": 38,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.013238700004876591
+    },
+    {
+      "group": "sparse odd-cycle blow-up",
+      "name": "oddcycle_blowup_n60_k5_r1",
+      "n": 60,
+      "m": 164,
       "bipartite": false,
       "tau_lb": 36,
       "tau_lb_method": "ilp-dual-bound",
       "tau_best": 36,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.04442330000165384,
+      "ilp_seconds": 0.10585300000093412,
       "sizes": {
         "c0": 36
       },
@@ -1807,7 +1469,381 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03639639999892097
+      "elapsed_seconds": 0.010308699987945147
+    },
+    {
+      "group": "sparse odd-cycle blow-up",
+      "name": "oddcycle_blowup_n60_k11_r1",
+      "n": 55,
+      "m": 139,
+      "bipartite": false,
+      "tau_lb": 30,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 30,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.06949900000472553,
+      "sizes": {
+        "c0": 30
+      },
+      "final": 30,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.011543700005859137
+    },
+    {
+      "group": "planted independent set",
+      "name": "planted_is_n60_r1",
+      "n": 60,
+      "m": 179,
+      "bipartite": false,
+      "tau_lb": 34,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 34,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.07587390000117011,
+      "sizes": {
+        "c0": 34
+      },
+      "final": 34,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.012512000001152046
+    },
+    {
+      "group": "power-law tripartite",
+      "name": "powerlaw_tri_n60_r1",
+      "n": 60,
+      "m": 120,
+      "bipartite": false,
+      "tau_lb": 28,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 28,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.008833700005197898,
+      "sizes": {
+        "c0": 28
+      },
+      "final": 28,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.011478600004920736
+    },
+    {
+      "group": "triangular lattice, 80% edges kept",
+      "name": "tri_lattice_thinned_7x7_r1",
+      "n": 49,
+      "m": 97,
+      "bipartite": false,
+      "tau_lb": 30,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 30,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.022251000002142973,
+      "sizes": {
+        "c0": 30
+      },
+      "final": 30,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.009444399998756126
+    },
+    {
+      "group": "random tripartite (balanced)",
+      "name": "gnp_tri_bal_n60_d3_r2",
+      "n": 60,
+      "m": 90,
+      "bipartite": false,
+      "tau_lb": 29,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 29,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.008589899996877648,
+      "sizes": {
+        "c0": 29
+      },
+      "final": 29,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.010739999997895211
+    },
+    {
+      "group": "random tripartite (1:2:3)",
+      "name": "gnp_tri_unbal_n60_d3_r2",
+      "n": 60,
+      "m": 90,
+      "bipartite": false,
+      "tau_lb": 27,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 27,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.01094100000045728,
+      "sizes": {
+        "c0": 27
+      },
+      "final": 27,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.0113742999965325
+    },
+    {
+      "group": "random tripartite (balanced)",
+      "name": "gnp_tri_bal_n60_d4.5_r2",
+      "n": 60,
+      "m": 135,
+      "bipartite": false,
+      "tau_lb": 34,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 34,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.046416600001975894,
+      "sizes": {
+        "c0": 34
+      },
+      "final": 34,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.009955799992894754
+    },
+    {
+      "group": "random tripartite (1:2:3)",
+      "name": "gnp_tri_unbal_n60_d4.5_r2",
+      "n": 60,
+      "m": 135,
+      "bipartite": false,
+      "tau_lb": 29,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 29,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.00835170000209473,
+      "sizes": {
+        "c0": 29
+      },
+      "final": 29,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.011627999992924742
+    },
+    {
+      "group": "random tripartite (balanced)",
+      "name": "gnp_tri_bal_n60_d7_r2",
+      "n": 60,
+      "m": 210,
+      "bipartite": false,
+      "tau_lb": 38,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 38,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.11223299999255687,
+      "sizes": {
+        "c0": 38
+      },
+      "final": 38,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.01334849999693688
+    },
+    {
+      "group": "random tripartite (1:2:3)",
+      "name": "gnp_tri_unbal_n60_d7_r2",
+      "n": 60,
+      "m": 210,
+      "bipartite": false,
+      "tau_lb": 30,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 30,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.023914999997941777,
+      "sizes": {
+        "c0": 30
+      },
+      "final": 30,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.014101900000241585
+    },
+    {
+      "group": "random regular-like tripartite (k matchings per pair)",
+      "name": "reg_tri_n60_k2_r2",
+      "n": 60,
+      "m": 116,
+      "bipartite": false,
+      "tau_lb": 36,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 36,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.044070900010410696,
+      "sizes": {
+        "c0": 36
+      },
+      "final": 36,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.010186300001805648
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -1820,7 +1856,7 @@
       "tau_best": 39,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.34213619999354705,
+      "ilp_seconds": 0.3229443000018364,
       "sizes": {
         "c0": 40
       },
@@ -1839,7 +1875,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.018932400009362027
+      "elapsed_seconds": 0.012746899999910966
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -1852,18 +1888,20 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.10585570000694133,
+      "ilp_seconds": 0.1102307999972254,
       "sizes": {
-        "c0": 43
+        "c0": 40
       },
-      "final": 43,
-      "ratio_lb": 1.075,
-      "ratio_ub": 1.075,
-      "excess_lb": 3,
-      "excess_ub": 3,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 40,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -1871,7 +1909,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03739909999421798
+      "elapsed_seconds": 0.013281999999890104
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -1884,7 +1922,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.010222600001725368,
+      "ilp_seconds": 0.00901710000471212,
       "sizes": {
         "c0": 40
       },
@@ -1905,7 +1943,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05259329998807516
+      "elapsed_seconds": 0.010750799992820248
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -1918,18 +1956,20 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.04818630000227131,
+      "ilp_seconds": 0.05010789999505505,
       "sizes": {
-        "c0": 41
+        "c0": 40
       },
-      "final": 41,
-      "ratio_lb": 1.025,
-      "ratio_ub": 1.025,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 40,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -1937,7 +1977,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03739240000140853
+      "elapsed_seconds": 0.009959999995771796
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -1950,7 +1990,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.015686500002630055,
+      "ilp_seconds": 0.01587439999275375,
       "sizes": {
         "c0": 38
       },
@@ -1971,7 +2011,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04312950000166893
+      "elapsed_seconds": 0.009665900011896156
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -1984,39 +2024,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.030218300002161413,
-      "sizes": {
-        "c0": 40
-      },
-      "final": 40,
-      "ratio_lb": 1.0526315789473684,
-      "ratio_ub": 1.0526315789473684,
-      "excess_lb": 2,
-      "excess_ub": 2,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.09279579999565613
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n60_t4_r2",
-      "n": 57,
-      "m": 228,
-      "bipartite": false,
-      "tau_lb": 38,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 38,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.044533899999805726,
+      "ilp_seconds": 0.03298789999098517,
       "sizes": {
         "c0": 38
       },
@@ -2037,7 +2045,41 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1407121000083862
+      "elapsed_seconds": 0.01129429999855347
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n60_t4_r2",
+      "n": 57,
+      "m": 228,
+      "bipartite": false,
+      "tau_lb": 38,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 38,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.04717250000976492,
+      "sizes": {
+        "c0": 38
+      },
+      "final": 38,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.013425199998891912
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -2050,7 +2092,7 @@
       "tau_best": 36,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.17277659999672323,
+      "ilp_seconds": 0.1733799000066938,
       "sizes": {
         "c0": 36
       },
@@ -2071,7 +2113,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01661249999597203
+      "elapsed_seconds": 0.010566400000243448
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -2084,7 +2126,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.06007880000106525,
+      "ilp_seconds": 0.06080870000005234,
       "sizes": {
         "c0": 30
       },
@@ -2105,7 +2147,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01300249999621883
+      "elapsed_seconds": 0.009651399988797493
     },
     {
       "group": "planted independent set",
@@ -2118,18 +2160,20 @@
       "tau_best": 33,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.018450100003974512,
+      "ilp_seconds": 0.018295200003194623,
       "sizes": {
-        "c0": 36
+        "c0": 33
       },
-      "final": 36,
-      "ratio_lb": 1.0909090909090908,
-      "ratio_ub": 1.0909090909090908,
-      "excess_lb": 3,
-      "excess_ub": 3,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 33,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2137,7 +2181,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.019553799997083843
+      "elapsed_seconds": 0.025156899995636195
     },
     {
       "group": "power-law tripartite",
@@ -2150,18 +2194,20 @@
       "tau_best": 27,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.009210899996105582,
+      "ilp_seconds": 0.010256800000206567,
       "sizes": {
-        "c0": 28
+        "c0": 27
       },
-      "final": 28,
-      "ratio_lb": 1.037037037037037,
-      "ratio_ub": 1.037037037037037,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 27,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2169,7 +2215,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.023561800000607036
+      "elapsed_seconds": 0.011412300009396859
     },
     {
       "group": "triangular lattice, 80% edges kept",
@@ -2182,18 +2228,20 @@
       "tau_best": 28,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.010788800005684607,
+      "ilp_seconds": 0.010051699995528907,
       "sizes": {
-        "c0": 29
+        "c0": 28
       },
-      "final": 29,
-      "ratio_lb": 1.0357142857142858,
-      "ratio_ub": 1.0357142857142858,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 28,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2201,7 +2249,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1442218000011053
+      "elapsed_seconds": 0.01099640000029467
     },
     {
       "group": "triangular lattice",
@@ -2214,18 +2262,20 @@
       "tau_best": 32,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.01880429999437183,
+      "ilp_seconds": 0.019822799993562512,
       "sizes": {
-        "c0": 33
+        "c0": 32
       },
-      "final": 33,
-      "ratio_lb": 1.03125,
-      "ratio_ub": 1.03125,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 32,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2233,7 +2283,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.034224500006530434
+      "elapsed_seconds": 0.009151600010227412
     },
     {
       "group": "complete tripartite",
@@ -2246,7 +2296,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.03110430001106579,
+      "ilp_seconds": 0.03147579998767469,
       "sizes": {
         "c0": 30
       },
@@ -2267,7 +2317,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.045520800005760975
+      "elapsed_seconds": 0.03741689999878872
     },
     {
       "group": "K_{a,a,a} minus triangle factor",
@@ -2280,7 +2330,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.15312160000030417,
+      "ilp_seconds": 0.16276649999781512,
       "sizes": {
         "c0": 40
       },
@@ -2301,7 +2351,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04482569999527186
+      "elapsed_seconds": 0.034360100005869754
     },
     {
       "group": "random tripartite (balanced)",
@@ -2314,18 +2364,20 @@
       "tau_best": 72,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.00854520000575576,
+      "ilp_seconds": 0.008557299996027723,
       "sizes": {
-        "c0": 81
+        "c0": 72
       },
-      "final": 81,
-      "ratio_lb": 1.125,
-      "ratio_ub": 1.125,
-      "excess_lb": 9,
-      "excess_ub": 9,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 72,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2333,7 +2385,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1591960000077961
+      "elapsed_seconds": 0.027612300007604063
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -2346,18 +2398,20 @@
       "tau_best": 68,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.01635450001049321,
+      "ilp_seconds": 0.01583030000620056,
       "sizes": {
-        "c0": 71
+        "c0": 68
       },
-      "final": 71,
-      "ratio_lb": 1.0441176470588236,
-      "ratio_ub": 1.0441176470588236,
-      "excess_lb": 3,
-      "excess_ub": 3,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 68,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2365,7 +2419,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.14131120000092778
+      "elapsed_seconds": 0.02534880000166595
     },
     {
       "group": "random tripartite (balanced)",
@@ -2378,18 +2432,20 @@
       "tau_best": 83,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 1.6327234999916982,
+      "ilp_seconds": 1.5245002000010572,
       "sizes": {
-        "c0": 89
+        "c0": 83
       },
-      "final": 89,
-      "ratio_lb": 1.072289156626506,
-      "ratio_ub": 1.072289156626506,
-      "excess_lb": 6,
-      "excess_ub": 6,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 83,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2397,7 +2453,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.09747509998851456
+      "elapsed_seconds": 0.03488140000263229
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -2410,18 +2466,20 @@
       "tau_best": 73,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.009219900006428361,
+      "ilp_seconds": 0.007860199999413453,
       "sizes": {
-        "c0": 76
+        "c0": 73
       },
-      "final": 76,
-      "ratio_lb": 1.0410958904109588,
-      "ratio_ub": 1.0410958904109588,
-      "excess_lb": 3,
-      "excess_ub": 3,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 73,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2429,7 +2487,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05204290000256151
+      "elapsed_seconds": 0.031621200003428385
     },
     {
       "group": "random tripartite (balanced)",
@@ -2442,7 +2500,7 @@
       "tau_best": 94,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 4.343442299999879,
+      "ilp_seconds": 4.038590299998759,
       "sizes": {
         "c0": 94
       },
@@ -2463,7 +2521,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1161127000086708
+      "elapsed_seconds": 0.0403154999949038
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -2476,7 +2534,7 @@
       "tau_best": 75,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.012870499995187856,
+      "ilp_seconds": 0.009607200001482852,
       "sizes": {
         "c0": 75
       },
@@ -2497,7 +2555,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.07427750001079403
+      "elapsed_seconds": 0.043056299997260794
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -2510,18 +2568,20 @@
       "tau_best": 89,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 3.1550006000034045,
+      "ilp_seconds": 3.0713287999969907,
       "sizes": {
-        "c0": 90
+        "c0": 89
       },
-      "final": 90,
-      "ratio_lb": 1.0112359550561798,
-      "ratio_ub": 1.0112359550561798,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 89,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2529,7 +2589,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1719156000035582
+      "elapsed_seconds": 0.031722800005809404
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -2539,21 +2599,23 @@
       "bipartite": false,
       "tau_lb": 91,
       "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 99,
+      "tau_best": 98,
       "proven": false,
       "ilp_status": "time-limit",
-      "ilp_seconds": 10.00972339999862,
+      "ilp_seconds": 10.005683000010322,
       "sizes": {
-        "c0": 100
+        "c0": 98
       },
-      "final": 100,
-      "ratio_lb": 1.0101010101010102,
-      "ratio_ub": 1.098901098901099,
-      "excess_lb": 1,
-      "excess_ub": 9,
-      "matches_best": false,
+      "final": 98,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0769230769230769,
+      "excess_lb": 0,
+      "excess_ub": 7,
+      "matches_best": true,
       "optimal": false,
-      "optimal_strategies": [],
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2561,7 +2623,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1399513000069419
+      "elapsed_seconds": 0.03933759999927133
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -2574,18 +2636,20 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 4.144551400007913,
+      "ilp_seconds": 4.304548100000829,
       "sizes": {
-        "c0": 108
+        "c0": 100
       },
-      "final": 108,
-      "ratio_lb": 1.08,
-      "ratio_ub": 1.08,
-      "excess_lb": 8,
-      "excess_ub": 8,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 100,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2593,7 +2657,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.11332649999530986
+      "elapsed_seconds": 0.042342100001405925
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -2606,7 +2670,7 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008876100007910281,
+      "ilp_seconds": 0.010085799993248656,
       "sizes": {
         "c0": 100
       },
@@ -2627,7 +2691,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.3257825999899069
+      "elapsed_seconds": 0.02616429999761749
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -2640,18 +2704,20 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.12037380000401754,
+      "ilp_seconds": 0.12183799999183975,
       "sizes": {
-        "c0": 101
+        "c0": 100
       },
-      "final": 101,
-      "ratio_lb": 1.01,
-      "ratio_ub": 1.01,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 100,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2659,7 +2725,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.15794740000274032
+      "elapsed_seconds": 0.0359007999941241
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -2672,7 +2738,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.017295099998591468,
+      "ilp_seconds": 0.017813099999330007,
       "sizes": {
         "c0": 98
       },
@@ -2693,7 +2759,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1794997999968473
+      "elapsed_seconds": 0.027984400003333576
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -2706,7 +2772,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.11557120000361465,
+      "ilp_seconds": 0.11520929999824148,
       "sizes": {
         "c0": 98
       },
@@ -2727,7 +2793,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.48324489999504294
+      "elapsed_seconds": 0.037475099990842864
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -2740,7 +2806,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.14900019999186043,
+      "ilp_seconds": 0.14774949999991804,
       "sizes": {
         "c0": 98
       },
@@ -2761,7 +2827,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.5322304000001168
+      "elapsed_seconds": 0.04052219999721274
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -2774,7 +2840,7 @@
       "tau_best": 90,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 4.385463300000993,
+      "ilp_seconds": 4.417823900002986,
       "sizes": {
         "c0": 90
       },
@@ -2795,7 +2861,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.051793299993732944
+      "elapsed_seconds": 0.03575549999368377
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -2808,7 +2874,7 @@
       "tau_best": 78,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.42885010001191404,
+      "ilp_seconds": 0.4362925999885192,
       "sizes": {
         "c0": 78
       },
@@ -2829,7 +2895,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.028081500000553206
+      "elapsed_seconds": 0.03131069999653846
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -2842,7 +2908,7 @@
       "tau_best": 78,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.4791034999943804,
+      "ilp_seconds": 0.48884540000290144,
       "sizes": {
         "c0": 78
       },
@@ -2863,7 +2929,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.07374659999914002
+      "elapsed_seconds": 0.03272319999814499
     },
     {
       "group": "planted independent set",
@@ -2876,18 +2942,20 @@
       "tau_best": 87,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 1.2239623999921605,
+      "ilp_seconds": 1.276840300008189,
       "sizes": {
-        "c0": 95
+        "c0": 87
       },
-      "final": 95,
-      "ratio_lb": 1.0919540229885059,
-      "ratio_ub": 1.0919540229885059,
-      "excess_lb": 8,
-      "excess_ub": 8,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 87,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2895,7 +2963,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.07871299999533221
+      "elapsed_seconds": 0.041831100010313094
     },
     {
       "group": "power-law tripartite",
@@ -2908,18 +2976,20 @@
       "tau_best": 71,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.012572599996929057,
+      "ilp_seconds": 0.013475300002028234,
       "sizes": {
-        "c0": 77
+        "c0": 71
       },
-      "final": 77,
-      "ratio_lb": 1.0845070422535212,
-      "ratio_ub": 1.0845070422535212,
-      "excess_lb": 6,
-      "excess_ub": 6,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 71,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2927,7 +2997,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.12281780000193976
+      "elapsed_seconds": 0.030505500006256625
     },
     {
       "group": "triangular lattice, 80% edges kept",
@@ -2940,18 +3010,20 @@
       "tau_best": 87,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.041822699990007095,
+      "ilp_seconds": 0.043329599997377954,
       "sizes": {
-        "c0": 91
+        "c0": 87
       },
-      "final": 91,
-      "ratio_lb": 1.0459770114942528,
-      "ratio_ub": 1.0459770114942528,
-      "excess_lb": 4,
-      "excess_ub": 4,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 87,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2959,7 +3031,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.3845813999942038
+      "elapsed_seconds": 0.028413599997293204
     },
     {
       "group": "random tripartite (balanced)",
@@ -2972,18 +3044,20 @@
       "tau_best": 70,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.007962400006363168,
+      "ilp_seconds": 0.009049800006323494,
       "sizes": {
-        "c0": 79
+        "c0": 70
       },
-      "final": 79,
-      "ratio_lb": 1.1285714285714286,
-      "ratio_ub": 1.1285714285714286,
-      "excess_lb": 9,
-      "excess_ub": 9,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 70,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -2991,7 +3065,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.14937579999968875
+      "elapsed_seconds": 0.027329399992595427
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -3004,18 +3078,20 @@
       "tau_best": 69,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008043300011195242,
+      "ilp_seconds": 0.008797200003755279,
       "sizes": {
-        "c0": 70
+        "c0": 69
       },
-      "final": 70,
-      "ratio_lb": 1.0144927536231885,
-      "ratio_ub": 1.0144927536231885,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 69,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -3023,7 +3099,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.07549770000332501
+      "elapsed_seconds": 0.02702520000457298
     },
     {
       "group": "random tripartite (balanced)",
@@ -3036,18 +3112,20 @@
       "tau_best": 82,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.25052829999185633,
+      "ilp_seconds": 0.2544573999912245,
       "sizes": {
-        "c0": 92
+        "c0": 82
       },
-      "final": 92,
-      "ratio_lb": 1.1219512195121952,
-      "ratio_ub": 1.1219512195121952,
-      "excess_lb": 10,
-      "excess_ub": 10,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 82,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -3055,7 +3133,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0865015999879688
+      "elapsed_seconds": 0.0352736999921035
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -3068,18 +3146,20 @@
       "tau_best": 72,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.00802950000797864,
+      "ilp_seconds": 0.008365699992282316,
       "sizes": {
-        "c0": 73
+        "c0": 72
       },
-      "final": 73,
-      "ratio_lb": 1.0138888888888888,
-      "ratio_ub": 1.0138888888888888,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 72,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -3087,7 +3167,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.15648540000256617
+      "elapsed_seconds": 0.03471429999626707
     },
     {
       "group": "random tripartite (balanced)",
@@ -3100,18 +3180,20 @@
       "tau_best": 94,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 4.846784299996216,
+      "ilp_seconds": 4.833187399999588,
       "sizes": {
-        "c0": 97
+        "c0": 94
       },
-      "final": 97,
-      "ratio_lb": 1.0319148936170213,
-      "ratio_ub": 1.0319148936170213,
-      "excess_lb": 3,
-      "excess_ub": 3,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 94,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -3119,7 +3201,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.11626070000056643
+      "elapsed_seconds": 0.043420500005595386
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -3132,7 +3214,7 @@
       "tau_best": 75,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.017546300005051307,
+      "ilp_seconds": 0.014331800004583783,
       "sizes": {
         "c0": 75
       },
@@ -3153,7 +3235,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.09743110000272281
+      "elapsed_seconds": 0.042726700005005114
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -3166,18 +3248,20 @@
       "tau_best": 89,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 2.8179594999965047,
+      "ilp_seconds": 2.7041716999956407,
       "sizes": {
-        "c0": 90
+        "c0": 89
       },
-      "final": 90,
-      "ratio_lb": 1.0112359550561798,
-      "ratio_ub": 1.0112359550561798,
-      "excess_lb": 1,
-      "excess_ub": 1,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 89,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -3185,7 +3269,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.126201699997182
+      "elapsed_seconds": 0.03397709999990184
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -3198,15 +3282,15 @@
       "tau_best": 98,
       "proven": false,
       "ilp_status": "time-limit",
-      "ilp_seconds": 10.005463499997859,
+      "ilp_seconds": 10.004564800008666,
       "sizes": {
-        "c0": 103
+        "c0": 100
       },
-      "final": 103,
-      "ratio_lb": 1.0510204081632653,
-      "ratio_ub": 1.10752688172043,
-      "excess_lb": 5,
-      "excess_ub": 10,
+      "final": 100,
+      "ratio_lb": 1.0204081632653061,
+      "ratio_ub": 1.075268817204301,
+      "excess_lb": 2,
+      "excess_ub": 7,
       "matches_best": false,
       "optimal": false,
       "optimal_strategies": [],
@@ -3217,7 +3301,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1398644000000786
+      "elapsed_seconds": 0.05147289999877103
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -3230,18 +3314,20 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 8.875853499994264,
+      "ilp_seconds": 8.95219100000395,
       "sizes": {
-        "c0": 107
+        "c0": 100
       },
-      "final": 107,
-      "ratio_lb": 1.07,
-      "ratio_ub": 1.07,
-      "excess_lb": 7,
-      "excess_ub": 7,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 100,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -3249,7 +3335,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.11471540000638925
+      "elapsed_seconds": 0.042017600004328415
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -3262,7 +3348,7 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.010564800002612174,
+      "ilp_seconds": 0.009969999999157153,
       "sizes": {
         "c0": 100
       },
@@ -3283,7 +3369,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.37873559999570716
+      "elapsed_seconds": 0.025646199996117502
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -3296,18 +3382,20 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.02981259999796748,
+      "ilp_seconds": 0.034541200002422556,
       "sizes": {
-        "c0": 102
+        "c0": 100
       },
-      "final": 102,
-      "ratio_lb": 1.02,
-      "ratio_ub": 1.02,
-      "excess_lb": 2,
-      "excess_ub": 2,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 100,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -3315,7 +3403,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.12418360001174733
+      "elapsed_seconds": 0.03781449999951292
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -3328,723 +3416,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.021038999999291264,
-      "sizes": {
-        "c0": 100
-      },
-      "final": 100,
-      "ratio_lb": 1.0204081632653061,
-      "ratio_ub": 1.0204081632653061,
-      "excess_lb": 2,
-      "excess_ub": 2,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0318109999934677
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n150_t3_r1",
-      "n": 147,
-      "m": 441,
-      "bipartite": false,
-      "tau_lb": 98,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 98,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.2081159000081243,
-      "sizes": {
-        "c0": 102
-      },
-      "final": 102,
-      "ratio_lb": 1.0408163265306123,
-      "ratio_ub": 1.0408163265306123,
-      "excess_lb": 4,
-      "excess_ub": 4,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.5474408000009134
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n150_t4_r1",
-      "n": 147,
-      "m": 588,
-      "bipartite": false,
-      "tau_lb": 98,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 98,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.11412099999142811,
-      "sizes": {
-        "c0": 105
-      },
-      "final": 105,
-      "ratio_lb": 1.0714285714285714,
-      "ratio_ub": 1.0714285714285714,
-      "excess_lb": 7,
-      "excess_ub": 7,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.6256869000062579
-    },
-    {
-      "group": "sparse odd-cycle blow-up",
-      "name": "oddcycle_blowup_n150_k5_r1",
-      "n": 150,
-      "m": 433,
-      "bipartite": false,
-      "tau_lb": 90,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 90,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 4.113313099995139,
-      "sizes": {
-        "c0": 90
-      },
-      "final": 90,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0432588000112446
-    },
-    {
-      "group": "sparse odd-cycle blow-up",
-      "name": "oddcycle_blowup_n150_k11_r1",
-      "n": 143,
-      "m": 395,
-      "bipartite": false,
-      "tau_lb": 78,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 78,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 1.4905413999949815,
-      "sizes": {
-        "c0": 78
-      },
-      "final": 78,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.029196799994679168
-    },
-    {
-      "group": "sparse odd-cycle blow-up",
-      "name": "oddcycle_blowup_n150_k25_r1",
-      "n": 150,
-      "m": 364,
-      "bipartite": false,
-      "tau_lb": 78,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 78,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.3944284999888623,
-      "sizes": {
-        "c0": 78
-      },
-      "final": 78,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.07505729999684263
-    },
-    {
-      "group": "planted independent set",
-      "name": "planted_is_n150_r1",
-      "n": 150,
-      "m": 452,
-      "bipartite": false,
-      "tau_lb": 85,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 85,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.12100190001365263,
-      "sizes": {
-        "c0": 96
-      },
-      "final": 96,
-      "ratio_lb": 1.1294117647058823,
-      "ratio_ub": 1.1294117647058823,
-      "excess_lb": 11,
-      "excess_ub": 11,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.11746309998852666
-    },
-    {
-      "group": "power-law tripartite",
-      "name": "powerlaw_tri_n150_r1",
-      "n": 150,
-      "m": 300,
-      "bipartite": false,
-      "tau_lb": 58,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 58,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.007480399988708086,
-      "sizes": {
-        "c0": 72
-      },
-      "final": 72,
-      "ratio_lb": 1.2413793103448276,
-      "ratio_ub": 1.2413793103448276,
-      "excess_lb": 14,
-      "excess_ub": 14,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.10496369999600574
-    },
-    {
-      "group": "triangular lattice, 80% edges kept",
-      "name": "tri_lattice_thinned_12x12_r1",
-      "n": 144,
-      "m": 298,
-      "bipartite": false,
-      "tau_lb": 86,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 86,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.024481500004185364,
-      "sizes": {
-        "c0": 91
-      },
-      "final": 91,
-      "ratio_lb": 1.058139534883721,
-      "ratio_ub": 1.058139534883721,
-      "excess_lb": 5,
-      "excess_ub": 5,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.4099366000009468
-    },
-    {
-      "group": "random tripartite (balanced)",
-      "name": "gnp_tri_bal_n150_d3_r2",
-      "n": 150,
-      "m": 225,
-      "bipartite": false,
-      "tau_lb": 71,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 71,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.014479200006462634,
-      "sizes": {
-        "c0": 78
-      },
-      "final": 78,
-      "ratio_lb": 1.0985915492957747,
-      "ratio_ub": 1.0985915492957747,
-      "excess_lb": 7,
-      "excess_ub": 7,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.10280469999997877
-    },
-    {
-      "group": "random tripartite (1:2:3)",
-      "name": "gnp_tri_unbal_n150_d3_r2",
-      "n": 150,
-      "m": 225,
-      "bipartite": false,
-      "tau_lb": 66,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 66,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.006599599990295246,
-      "sizes": {
-        "c0": 70
-      },
-      "final": 70,
-      "ratio_lb": 1.0606060606060606,
-      "ratio_ub": 1.0606060606060606,
-      "excess_lb": 4,
-      "excess_ub": 4,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.08044009999139234
-    },
-    {
-      "group": "random tripartite (balanced)",
-      "name": "gnp_tri_bal_n150_d4.5_r2",
-      "n": 150,
-      "m": 337,
-      "bipartite": false,
-      "tau_lb": 82,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 82,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.5906944000016665,
-      "sizes": {
-        "c0": 88
-      },
-      "final": 88,
-      "ratio_lb": 1.0731707317073171,
-      "ratio_ub": 1.0731707317073171,
-      "excess_lb": 6,
-      "excess_ub": 6,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.099185099999886
-    },
-    {
-      "group": "random tripartite (1:2:3)",
-      "name": "gnp_tri_unbal_n150_d4.5_r2",
-      "n": 150,
-      "m": 337,
-      "bipartite": false,
-      "tau_lb": 72,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 72,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.0071041999908629805,
-      "sizes": {
-        "c0": 74
-      },
-      "final": 74,
-      "ratio_lb": 1.0277777777777777,
-      "ratio_ub": 1.0277777777777777,
-      "excess_lb": 2,
-      "excess_ub": 2,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.09789040000759996
-    },
-    {
-      "group": "random tripartite (balanced)",
-      "name": "gnp_tri_bal_n150_d7_r2",
-      "n": 150,
-      "m": 525,
-      "bipartite": false,
-      "tau_lb": 94,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 94,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 2.8701332999917213,
-      "sizes": {
-        "c0": 100
-      },
-      "final": 100,
-      "ratio_lb": 1.0638297872340425,
-      "ratio_ub": 1.0638297872340425,
-      "excess_lb": 6,
-      "excess_ub": 6,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.10432489999220707
-    },
-    {
-      "group": "random tripartite (1:2:3)",
-      "name": "gnp_tri_unbal_n150_d7_r2",
-      "n": 150,
-      "m": 525,
-      "bipartite": false,
-      "tau_lb": 75,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 75,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.009737300002598204,
-      "sizes": {
-        "c0": 75
-      },
-      "final": 75,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.10397910000756383
-    },
-    {
-      "group": "random regular-like tripartite (k matchings per pair)",
-      "name": "reg_tri_n150_k2_r2",
-      "n": 150,
-      "m": 296,
-      "bipartite": false,
-      "tau_lb": 89,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 89,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 7.161954100010917,
-      "sizes": {
-        "c0": 91
-      },
-      "final": 91,
-      "ratio_lb": 1.0224719101123596,
-      "ratio_ub": 1.0224719101123596,
-      "excess_lb": 2,
-      "excess_ub": 2,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1534590999945067
-    },
-    {
-      "group": "random regular-like tripartite (k matchings per pair)",
-      "name": "reg_tri_n150_k3_r2",
-      "n": 150,
-      "m": 444,
-      "bipartite": false,
-      "tau_lb": 92,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 99,
-      "proven": false,
-      "ilp_status": "time-limit",
-      "ilp_seconds": 10.004672099996242,
-      "sizes": {
-        "c0": 101
-      },
-      "final": 101,
-      "ratio_lb": 1.02020202020202,
-      "ratio_ub": 1.0978260869565217,
-      "excess_lb": 2,
-      "excess_ub": 9,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.10758219999843277
-    },
-    {
-      "group": "random regular-like tripartite (k matchings per pair)",
-      "name": "reg_tri_n150_k4_r2",
-      "n": 150,
-      "m": 584,
-      "bipartite": false,
-      "tau_lb": 97,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 100,
-      "proven": false,
-      "ilp_status": "time-limit",
-      "ilp_seconds": 10.00506910000695,
-      "sizes": {
-        "c0": 106
-      },
-      "final": 106,
-      "ratio_lb": 1.06,
-      "ratio_ub": 1.092783505154639,
-      "excess_lb": 6,
-      "excess_ub": 9,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.13799429999198765
-    },
-    {
-      "group": "hidden triangle factor + random edges",
-      "name": "hidden_triangles_n150_e1.0_r2",
-      "n": 150,
-      "m": 225,
-      "bipartite": false,
-      "tau_lb": 100,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 100,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.011492400008137338,
-      "sizes": {
-        "c0": 100
-      },
-      "final": 100,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.3217176999896765
-    },
-    {
-      "group": "hidden triangle factor + random edges",
-      "name": "hidden_triangles_n150_e3.0_r2",
-      "n": 150,
-      "m": 375,
-      "bipartite": false,
-      "tau_lb": 100,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 100,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.07159739999042358,
-      "sizes": {
-        "c0": 100
-      },
-      "final": 100,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
-      "excess_lb": 0,
-      "excess_ub": 0,
-      "matches_best": true,
-      "optimal": true,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1356077000091318
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n150_t2_r2",
-      "n": 147,
-      "m": 294,
-      "bipartite": false,
-      "tau_lb": 98,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 98,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.019974199996795505,
-      "sizes": {
-        "c0": 100
-      },
-      "final": 100,
-      "ratio_lb": 1.0204081632653061,
-      "ratio_ub": 1.0204081632653061,
-      "excess_lb": 2,
-      "excess_ub": 2,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0323637000110466
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n150_t3_r2",
-      "n": 147,
-      "m": 441,
-      "bipartite": false,
-      "tau_lb": 98,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 98,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.11685180000495166,
-      "sizes": {
-        "c0": 102
-      },
-      "final": 102,
-      "ratio_lb": 1.0408163265306123,
-      "ratio_ub": 1.0408163265306123,
-      "excess_lb": 4,
-      "excess_ub": 4,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.5675938000058522
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n150_t4_r2",
-      "n": 147,
-      "m": 588,
-      "bipartite": false,
-      "tau_lb": 98,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 98,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.15055009999196045,
+      "ilp_seconds": 0.02257909999752883,
       "sizes": {
         "c0": 98
       },
@@ -4065,20 +3437,86 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.3219692999991821
+      "elapsed_seconds": 0.03227779999724589
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n150_t3_r1",
+      "n": 147,
+      "m": 441,
+      "bipartite": false,
+      "tau_lb": 98,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 98,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.21479459998954553,
+      "sizes": {
+        "c0": 100
+      },
+      "final": 100,
+      "ratio_lb": 1.0204081632653061,
+      "ratio_ub": 1.0204081632653061,
+      "excess_lb": 2,
+      "excess_ub": 2,
+      "matches_best": false,
+      "optimal": false,
+      "optimal_strategies": [],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.03654790000291541
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n150_t4_r1",
+      "n": 147,
+      "m": 588,
+      "bipartite": false,
+      "tau_lb": 98,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 98,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.10925359999237116,
+      "sizes": {
+        "c0": 98
+      },
+      "final": 98,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.04275900000357069
     },
     {
       "group": "sparse odd-cycle blow-up",
-      "name": "oddcycle_blowup_n150_k5_r2",
+      "name": "oddcycle_blowup_n150_k5_r1",
       "n": 150,
-      "m": 437,
+      "m": 433,
       "bipartite": false,
       "tau_lb": 90,
       "tau_lb_method": "ilp-dual-bound",
       "tau_best": 90,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 4.366328299991437,
+      "ilp_seconds": 6.0734405999974115,
       "sizes": {
         "c0": 90
       },
@@ -4099,20 +3537,20 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04013539999141358
+      "elapsed_seconds": 0.04745830000319984
     },
     {
       "group": "sparse odd-cycle blow-up",
-      "name": "oddcycle_blowup_n150_k11_r2",
+      "name": "oddcycle_blowup_n150_k11_r1",
       "n": 143,
-      "m": 397,
+      "m": 395,
       "bipartite": false,
       "tau_lb": 78,
       "tau_lb_method": "ilp-dual-bound",
       "tau_best": 78,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.4685609000007389,
+      "ilp_seconds": 2.749964099988574,
       "sizes": {
         "c0": 78
       },
@@ -4133,20 +3571,20 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0291402000002563
+      "elapsed_seconds": 0.05404449999332428
     },
     {
       "group": "sparse odd-cycle blow-up",
-      "name": "oddcycle_blowup_n150_k25_r2",
+      "name": "oddcycle_blowup_n150_k25_r1",
       "n": 150,
-      "m": 379,
+      "m": 364,
       "bipartite": false,
       "tau_lb": 78,
       "tau_lb_method": "ilp-dual-bound",
       "tau_best": 78,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.49989830001140945,
+      "ilp_seconds": 0.8400235000008252,
       "sizes": {
         "c0": 78
       },
@@ -4167,31 +3605,33 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.06876760000886861
+      "elapsed_seconds": 0.054628400001092814
     },
     {
       "group": "planted independent set",
-      "name": "planted_is_n150_r2",
+      "name": "planted_is_n150_r1",
       "n": 150,
-      "m": 454,
+      "m": 452,
       "bipartite": false,
-      "tau_lb": 84,
+      "tau_lb": 85,
       "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 84,
+      "tau_best": 85,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.44306419999338686,
+      "ilp_seconds": 0.28149959999427665,
       "sizes": {
-        "c0": 92
+        "c0": 85
       },
-      "final": 92,
-      "ratio_lb": 1.0952380952380953,
-      "ratio_ub": 1.0952380952380953,
-      "excess_lb": 8,
-      "excess_ub": 8,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
+      "final": 85,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "c6_certified_ratio": 0.0,
@@ -4199,11 +3639,11 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.07148340001003817
+      "elapsed_seconds": 0.0964051000046311
     },
     {
       "group": "power-law tripartite",
-      "name": "powerlaw_tri_n150_r2",
+      "name": "powerlaw_tri_n150_r1",
       "n": 150,
       "m": 300,
       "bipartite": false,
@@ -4212,75 +3652,11 @@
       "tau_best": 58,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.009404000011272728,
+      "ilp_seconds": 0.012888800003565848,
       "sizes": {
-        "c0": 69
+        "c0": 58
       },
-      "final": 69,
-      "ratio_lb": 1.1896551724137931,
-      "ratio_ub": 1.1896551724137931,
-      "excess_lb": 11,
-      "excess_ub": 11,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1139365999988513
-    },
-    {
-      "group": "triangular lattice, 80% edges kept",
-      "name": "tri_lattice_thinned_12x12_r2",
-      "n": 144,
-      "m": 316,
-      "bipartite": false,
-      "tau_lb": 90,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 90,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.1993752999987919,
-      "sizes": {
-        "c0": 94
-      },
-      "final": 94,
-      "ratio_lb": 1.0444444444444445,
-      "ratio_ub": 1.0444444444444445,
-      "excess_lb": 4,
-      "excess_ub": 4,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.31663210000260733
-    },
-    {
-      "group": "triangular lattice",
-      "name": "tri_lattice_12x12",
-      "n": 144,
-      "m": 385,
-      "bipartite": false,
-      "tau_lb": 96,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 96,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.09945540000626352,
-      "sizes": {
-        "c0": 96
-      },
-      "final": 96,
+      "final": 58,
       "ratio_lb": 1.0,
       "ratio_ub": 1.0,
       "excess_lb": 0,
@@ -4297,20 +3673,224 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.25257280000369065
+      "elapsed_seconds": 0.0617430999991484
     },
     {
-      "group": "complete tripartite",
-      "name": "K_25_50_75",
+      "group": "triangular lattice, 80% edges kept",
+      "name": "tri_lattice_thinned_12x12_r1",
+      "n": 144,
+      "m": 298,
+      "bipartite": false,
+      "tau_lb": 86,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 86,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.06523940000624862,
+      "sizes": {
+        "c0": 86
+      },
+      "final": 86,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.05535819999931846
+    },
+    {
+      "group": "random tripartite (balanced)",
+      "name": "gnp_tri_bal_n150_d3_r2",
       "n": 150,
-      "m": 6875,
+      "m": 225,
+      "bipartite": false,
+      "tau_lb": 71,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 71,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.01832760000252165,
+      "sizes": {
+        "c0": 71
+      },
+      "final": 71,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.061405200001900084
+    },
+    {
+      "group": "random tripartite (1:2:3)",
+      "name": "gnp_tri_unbal_n150_d3_r2",
+      "n": 150,
+      "m": 225,
+      "bipartite": false,
+      "tau_lb": 66,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 66,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.011176799991517328,
+      "sizes": {
+        "c0": 66
+      },
+      "final": 66,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.03444030000537168
+    },
+    {
+      "group": "random tripartite (balanced)",
+      "name": "gnp_tri_bal_n150_d4.5_r2",
+      "n": 150,
+      "m": 337,
+      "bipartite": false,
+      "tau_lb": 82,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 82,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 1.152251499996055,
+      "sizes": {
+        "c0": 82
+      },
+      "final": 82,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.07104830000025686
+    },
+    {
+      "group": "random tripartite (1:2:3)",
+      "name": "gnp_tri_unbal_n150_d4.5_r2",
+      "n": 150,
+      "m": 337,
+      "bipartite": false,
+      "tau_lb": 72,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 72,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.011967099999310449,
+      "sizes": {
+        "c0": 72
+      },
+      "final": 72,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.05133159999968484
+    },
+    {
+      "group": "random tripartite (balanced)",
+      "name": "gnp_tri_bal_n150_d7_r2",
+      "n": 150,
+      "m": 525,
+      "bipartite": false,
+      "tau_lb": 94,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 94,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 5.439797800005181,
+      "sizes": {
+        "c0": 94
+      },
+      "final": 94,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.05210129999613855
+    },
+    {
+      "group": "random tripartite (1:2:3)",
+      "name": "gnp_tri_unbal_n150_d7_r2",
+      "n": 150,
+      "m": 525,
       "bipartite": false,
       "tau_lb": 75,
       "tau_lb_method": "ilp-dual-bound",
       "tau_best": 75,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.11218060000101104,
+      "ilp_seconds": 0.012055300001520663,
       "sizes": {
         "c0": 75
       },
@@ -4331,20 +3911,120 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.33732389999204315
+      "elapsed_seconds": 0.10417099999904167
     },
     {
-      "group": "K_{a,a,a} minus triangle factor",
-      "name": "K3_minus_triangles_50",
+      "group": "random regular-like tripartite (k matchings per pair)",
+      "name": "reg_tri_n150_k2_r2",
       "n": 150,
-      "m": 7350,
+      "m": 296,
+      "bipartite": false,
+      "tau_lb": 85,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 90,
+      "proven": false,
+      "ilp_status": "time-limit",
+      "ilp_seconds": 10.011225599999307,
+      "sizes": {
+        "c0": 90
+      },
+      "final": 90,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0588235294117647,
+      "excess_lb": 0,
+      "excess_ub": 5,
+      "matches_best": true,
+      "optimal": false,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.07470509999257047
+    },
+    {
+      "group": "random regular-like tripartite (k matchings per pair)",
+      "name": "reg_tri_n150_k3_r2",
+      "n": 150,
+      "m": 444,
+      "bipartite": false,
+      "tau_lb": 90,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 100,
+      "proven": false,
+      "ilp_status": "time-limit",
+      "ilp_seconds": 10.006930299990927,
+      "sizes": {
+        "c0": 100
+      },
+      "final": 100,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.1111111111111112,
+      "excess_lb": 0,
+      "excess_ub": 10,
+      "matches_best": true,
+      "optimal": false,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.04111580000608228
+    },
+    {
+      "group": "random regular-like tripartite (k matchings per pair)",
+      "name": "reg_tri_n150_k4_r2",
+      "n": 150,
+      "m": 584,
+      "bipartite": false,
+      "tau_lb": 99,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 100,
+      "proven": false,
+      "ilp_status": "time-limit",
+      "ilp_seconds": 10.005122000002302,
+      "sizes": {
+        "c0": 104
+      },
+      "final": 104,
+      "ratio_lb": 1.04,
+      "ratio_ub": 1.0505050505050506,
+      "excess_lb": 4,
+      "excess_ub": 5,
+      "matches_best": false,
+      "optimal": false,
+      "optimal_strategies": [],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.04328420000092592
+    },
+    {
+      "group": "hidden triangle factor + random edges",
+      "name": "hidden_triangles_n150_e1.0_r2",
+      "n": 150,
+      "m": 225,
       "bipartite": false,
       "tau_lb": 100,
       "tau_lb_method": "ilp-dual-bound",
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 1.7204111000028206,
+      "ilp_seconds": 0.010126900000614114,
       "sizes": {
         "c0": 100
       },
@@ -4365,8 +4045,450 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.5681809999950929
+      "elapsed_seconds": 0.026389199992991053
+    },
+    {
+      "group": "hidden triangle factor + random edges",
+      "name": "hidden_triangles_n150_e3.0_r2",
+      "n": 150,
+      "m": 375,
+      "bipartite": false,
+      "tau_lb": 100,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 100,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.06925549999868963,
+      "sizes": {
+        "c0": 100
+      },
+      "final": 100,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.035657100001117215
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n150_t2_r2",
+      "n": 147,
+      "m": 294,
+      "bipartite": false,
+      "tau_lb": 98,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 98,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.021341699990443885,
+      "sizes": {
+        "c0": 98
+      },
+      "final": 98,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.02690949999669101
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n150_t3_r2",
+      "n": 147,
+      "m": 441,
+      "bipartite": false,
+      "tau_lb": 98,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 98,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.1124781999969855,
+      "sizes": {
+        "c0": 98
+      },
+      "final": 98,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.0378093000035733
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n150_t4_r2",
+      "n": 147,
+      "m": 588,
+      "bipartite": false,
+      "tau_lb": 98,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 98,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.12312810000730678,
+      "sizes": {
+        "c0": 98
+      },
+      "final": 98,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.04126469999027904
+    },
+    {
+      "group": "sparse odd-cycle blow-up",
+      "name": "oddcycle_blowup_n150_k5_r2",
+      "n": 150,
+      "m": 437,
+      "bipartite": false,
+      "tau_lb": 90,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 90,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 4.260653300007107,
+      "sizes": {
+        "c0": 90
+      },
+      "final": 90,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.03301780000037979
+    },
+    {
+      "group": "sparse odd-cycle blow-up",
+      "name": "oddcycle_blowup_n150_k11_r2",
+      "n": 143,
+      "m": 397,
+      "bipartite": false,
+      "tau_lb": 78,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 78,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.45610799999849405,
+      "sizes": {
+        "c0": 78
+      },
+      "final": 78,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.03289289999520406
+    },
+    {
+      "group": "sparse odd-cycle blow-up",
+      "name": "oddcycle_blowup_n150_k25_r2",
+      "n": 150,
+      "m": 379,
+      "bipartite": false,
+      "tau_lb": 78,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 78,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.4919120999984443,
+      "sizes": {
+        "c0": 78
+      },
+      "final": 78,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.034829700001864694
+    },
+    {
+      "group": "planted independent set",
+      "name": "planted_is_n150_r2",
+      "n": 150,
+      "m": 454,
+      "bipartite": false,
+      "tau_lb": 84,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 84,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.43009470000106376,
+      "sizes": {
+        "c0": 84
+      },
+      "final": 84,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.041176099999574944
+    },
+    {
+      "group": "power-law tripartite",
+      "name": "powerlaw_tri_n150_r2",
+      "n": 150,
+      "m": 300,
+      "bipartite": false,
+      "tau_lb": 58,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 58,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.007950500003062189,
+      "sizes": {
+        "c0": 58
+      },
+      "final": 58,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.03783620000467636
+    },
+    {
+      "group": "triangular lattice, 80% edges kept",
+      "name": "tri_lattice_thinned_12x12_r2",
+      "n": 144,
+      "m": 316,
+      "bipartite": false,
+      "tau_lb": 90,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 90,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.19060159999935422,
+      "sizes": {
+        "c0": 90
+      },
+      "final": 90,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.028475600003730506
+    },
+    {
+      "group": "triangular lattice",
+      "name": "tri_lattice_12x12",
+      "n": 144,
+      "m": 385,
+      "bipartite": false,
+      "tau_lb": 96,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 96,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.09503280000353698,
+      "sizes": {
+        "c0": 96
+      },
+      "final": 96,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.030881999991834164
+    },
+    {
+      "group": "complete tripartite",
+      "name": "K_25_50_75",
+      "n": 150,
+      "m": 6875,
+      "bipartite": false,
+      "tau_lb": 75,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 75,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.11471670000173617,
+      "sizes": {
+        "c0": 75
+      },
+      "final": 75,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.22811159999400843
+    },
+    {
+      "group": "K_{a,a,a} minus triangle factor",
+      "name": "K3_minus_triangles_50",
+      "n": 150,
+      "m": 7350,
+      "bipartite": false,
+      "tau_lb": 100,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 100,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 1.6207356999948388,
+      "sizes": {
+        "c0": 100
+      },
+      "final": 100,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.22936899999331217
     }
   ],
-  "elapsed_seconds": 123.51505851745605
+  "elapsed_seconds": 121.64935541152954
 }

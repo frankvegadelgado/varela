@@ -1,26 +1,26 @@
 group,name,n,m,tau,c0,final,ratio,optimal,c0_gain,two_minus_epsilon_certified,epsilon_n,ratio_bound_n,lower_bound,ratio_upper_bound,elapsed_seconds
-"paths","path_50",50,49,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.15841370000271127
-"even cycles","cycle_50",50,50,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.0842617999878712
-"grids","grid_7x7",49,84,24,24,24,1.0,True,0,False,0.0,2.0,24,1.0,0.015780500005348586
-"complete bipartite","complete_bipartite_25",50,625,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.002693600006750785
-"crown graphs","crown_25",50,600,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.0034296999947400764
-"random sparse bipartite","random_sparse_50_0",50,75,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.011410400009481236
-"random dense bipartite","random_dense_50_0",50,146,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.005406100011896342
-"paths","path_100",100,99,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.3326750999985961
-"even cycles","cycle_100",100,100,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.32822480000322685
-"grids","grid_10x10",100,180,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.060369400001945905
-"complete bipartite","complete_bipartite_50",100,2500,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.008372099997359328
-"crown graphs","crown_50",100,2450,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.008279800007585436
-"random sparse bipartite","random_sparse_100_0",97,153,46,48,48,1.0434782608695652,False,0,False,0.0,2.0,46,1.0,0.024519499987945892
-"random dense bipartite","random_dense_100_0",100,648,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.008311800003866665
-"paths","path_200",200,199,100,100,100,1.0,True,0,False,0.0,2.0,100,1.0,0.667029399992316
-"even cycles","cycle_200",200,200,100,100,100,1.0,True,0,False,0.0,2.0,100,1.0,0.665248800010886
-"grids","grid_14x14",196,364,98,98,98,1.0,True,0,False,0.0,2.0,98,1.0,0.21014900000591297
-"complete bipartite","complete_bipartite_100",200,10000,100,100,100,1.0,True,0,False,0.0,2.0,100,1.0,0.026289999994332902
-"crown graphs","crown_100",200,9900,100,100,100,1.0,True,0,False,0.0,2.0,100,1.0,0.02899779999279417
-"random sparse bipartite","random_sparse_200_0",190,304,94,95,95,1.0106382978723405,False,0,False,0.0,2.0,94,1.0,0.04483290000644047
-"hypercubes","hypercube_3",8,12,4,4,4,1.0,True,0,False,0.0,2.0,4,1.0,0.0013697000104002655
-"hypercubes","hypercube_4",16,32,8,8,8,1.0,True,0,False,0.0,2.0,8,1.0,0.001414899990777485
-"hypercubes","hypercube_5",32,80,16,16,16,1.0,True,0,False,0.0,2.0,16,1.0,0.0028202000103192404
-"hypercubes","hypercube_6",64,192,32,32,32,1.0,True,0,False,0.0,2.0,32,1.0,0.006369700000504963
-"hypercubes","hypercube_7",128,448,64,64,64,1.0,True,0,False,0.0,2.0,64,1.0,0.015257800012477674
+"paths","path_50",50,49,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.011505100002977997
+"even cycles","cycle_50",50,50,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.011410299994167872
+"grids","grid_7x7",49,84,24,24,24,1.0,True,0,False,0.0,2.0,24,1.0,0.011844099994050339
+"complete bipartite","complete_bipartite_25",50,625,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.019742499993299134
+"crown graphs","crown_25",50,600,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.019567499999538995
+"random sparse bipartite","random_sparse_50_0",50,75,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.010811200001626275
+"random dense bipartite","random_dense_50_0",50,146,25,25,25,1.0,True,0,False,0.0,2.0,25,1.0,0.008925800008000806
+"paths","path_100",100,99,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.012456500000553206
+"even cycles","cycle_100",100,100,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.012559300012071617
+"grids","grid_10x10",100,180,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.015086100000189617
+"complete bipartite","complete_bipartite_50",100,2500,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.07001710000622552
+"crown graphs","crown_50",100,2450,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.07361659999878611
+"random sparse bipartite","random_sparse_100_0",97,153,46,46,46,1.0,True,0,False,0.0,2.0,46,1.0,0.013533899997128174
+"random dense bipartite","random_dense_100_0",100,648,50,50,50,1.0,True,0,False,0.0,2.0,50,1.0,0.026547999994363636
+"paths","path_200",200,199,100,100,100,1.0,True,0,False,0.0,2.0,100,1.0,0.029336099993088283
+"even cycles","cycle_200",200,200,100,100,100,1.0,True,0,False,0.0,2.0,100,1.0,0.030305399995995685
+"grids","grid_14x14",196,364,98,98,98,1.0,True,0,False,0.0,2.0,98,1.0,0.04086559999268502
+"complete bipartite","complete_bipartite_100",200,10000,100,100,100,1.0,True,0,False,0.0,2.0,100,1.0,0.30933980000554584
+"crown graphs","crown_100",200,9900,100,100,100,1.0,True,0,False,0.0,2.0,100,1.0,0.30961630000092555
+"random sparse bipartite","random_sparse_200_0",190,304,94,94,94,1.0,True,0,False,0.0,2.0,94,1.0,0.03416780001134612
+"hypercubes","hypercube_3",8,12,4,4,4,1.0,True,0,False,0.0,2.0,4,1.0,0.0106511999911163
+"hypercubes","hypercube_4",16,32,8,8,8,1.0,True,0,False,0.0,2.0,8,1.0,0.010494100002688356
+"hypercubes","hypercube_5",32,80,16,16,16,1.0,True,0,False,0.0,2.0,16,1.0,0.010104100001626648
+"hypercubes","hypercube_6",64,192,32,32,32,1.0,True,0,False,0.0,2.0,32,1.0,0.013339600001927465
+"hypercubes","hypercube_7",128,448,64,64,64,1.0,True,0,False,0.0,2.0,64,1.0,0.034222200003569014

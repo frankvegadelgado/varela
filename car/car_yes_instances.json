@@ -27,133 +27,133 @@
       "best_by_strategy": {
         "c0": 2
       },
-      "seconds": 0.24173149999114685
+      "seconds": 0.2758098000049358
     },
     "KR bias p=0.49": {
       "instances": 2,
-      "matches_or_beats_planted": 0,
-      "max_ratio_vs_planted": 1.2784810126582278,
-      "mean_ratio_vs_planted": 1.1871857118085658,
+      "matches_or_beats_planted": 2,
+      "max_ratio_vs_planted": 0.9746835443037974,
+      "mean_ratio_vs_planted": 0.9667938269464192,
       "tau_known": 0,
       "optimal": 0,
       "max_ratio_vs_tau": null,
-      "max_ratio_upper_bound": 1.3116883116883118,
+      "max_ratio_upper_bound": 1.0,
       "best_by_strategy": {
         "c0": 2
       },
-      "seconds": 0.11539530001755338
+      "seconds": 0.1660767000139458
     },
     "KR constraint degree d=8": {
       "instances": 2,
-      "matches_or_beats_planted": 2,
-      "max_ratio_vs_planted": 1.0,
-      "mean_ratio_vs_planted": 1.0,
+      "matches_or_beats_planted": 0,
+      "max_ratio_vs_planted": 1.1149425287356323,
+      "mean_ratio_vs_planted": 1.0785238959467636,
       "tau_known": 0,
       "optimal": 0,
       "max_ratio_vs_tau": null,
-      "max_ratio_upper_bound": 1.1875,
+      "max_ratio_upper_bound": 1.2375,
       "best_by_strategy": {
         "c0": 2
       },
-      "seconds": 0.41623230000550393
+      "seconds": 0.3395136999897659
     },
     "KR label size k=3": {
       "instances": 2,
-      "matches_or_beats_planted": 0,
-      "max_ratio_vs_planted": 1.25,
-      "mean_ratio_vs_planted": 1.25,
+      "matches_or_beats_planted": 1,
+      "max_ratio_vs_planted": 1.0833333333333333,
+      "mean_ratio_vs_planted": 1.018939393939394,
       "tau_known": 0,
       "optimal": 0,
       "max_ratio_vs_tau": null,
-      "max_ratio_upper_bound": 1.375,
+      "max_ratio_upper_bound": 1.1375,
       "best_by_strategy": {
         "c0": 2
       },
-      "seconds": 0.2258298999950057
+      "seconds": 0.2434847999975318
     },
     "KR label size k=6": {
       "instances": 2,
-      "matches_or_beats_planted": 1,
-      "max_ratio_vs_planted": 1.0229885057471264,
-      "mean_ratio_vs_planted": 1.000383141762452,
+      "matches_or_beats_planted": 2,
+      "max_ratio_vs_planted": 0.9444444444444444,
+      "mean_ratio_vs_planted": 0.9204980842911877,
       "tau_known": 0,
       "optimal": 0,
       "max_ratio_vs_tau": null,
-      "max_ratio_upper_bound": 1.155844155844156,
+      "max_ratio_upper_bound": 1.0625,
       "best_by_strategy": {
         "c0": 2
       },
-      "seconds": 0.11346530000446364
+      "seconds": 0.16159699999843724
     },
     "KR linear UG Max-2-Lin(Z_k)": {
       "instances": 2,
-      "matches_or_beats_planted": 1,
-      "max_ratio_vs_planted": 1.010752688172043,
-      "mean_ratio_vs_planted": 1.0053763440860215,
+      "matches_or_beats_planted": 2,
+      "max_ratio_vs_planted": 0.8494623655913979,
+      "mean_ratio_vs_planted": 0.8257728494623656,
       "tau_known": 0,
       "optimal": 0,
       "max_ratio_vs_tau": null,
-      "max_ratio_upper_bound": 1.2467532467532467,
+      "max_ratio_upper_bound": 1.0128205128205128,
       "best_by_strategy": {
         "c0": 2
       },
-      "seconds": 0.19232770000235178
+      "seconds": 0.18897619997733273
     },
     "KR noise eta=0.02": {
       "instances": 2,
-      "matches_or_beats_planted": 1,
-      "max_ratio_vs_planted": 1.1931818181818181,
-      "mean_ratio_vs_planted": 1.0573752228163993,
+      "matches_or_beats_planted": 2,
+      "max_ratio_vs_planted": 1.0,
+      "mean_ratio_vs_planted": 0.9117647058823529,
       "tau_known": 0,
       "optimal": 0,
       "max_ratio_vs_tau": null,
-      "max_ratio_upper_bound": 1.3125,
+      "max_ratio_upper_bound": 1.1,
       "best_by_strategy": {
         "c0": 2
       },
-      "seconds": 0.1308510000089882
+      "seconds": 0.2093598000064958
     },
     "KR noise eta=0.1": {
       "instances": 2,
-      "matches_or_beats_planted": 1,
-      "max_ratio_vs_planted": 1.0434782608695652,
-      "mean_ratio_vs_planted": 1.016637089618456,
+      "matches_or_beats_planted": 2,
+      "max_ratio_vs_planted": 0.9456521739130435,
+      "mean_ratio_vs_planted": 0.9064995563442768,
       "tau_known": 0,
       "optimal": 0,
       "max_ratio_vs_tau": null,
-      "max_ratio_upper_bound": 1.2125,
+      "max_ratio_upper_bound": 1.0875,
       "best_by_strategy": {
         "c0": 2
       },
-      "seconds": 0.13860900000145193
+      "seconds": 0.20004369999514893
     },
     "KR permutation UG (k=4, p=0.45, eta=0)": {
       "instances": 2,
-      "matches_or_beats_planted": 0,
-      "max_ratio_vs_planted": 1.1728395061728396,
-      "mean_ratio_vs_planted": 1.1025487853444842,
+      "matches_or_beats_planted": 2,
+      "max_ratio_vs_planted": 0.9876543209876543,
+      "mean_ratio_vs_planted": 0.9669454400637196,
       "tau_known": 0,
       "optimal": 0,
       "max_ratio_vs_tau": null,
-      "max_ratio_upper_bound": 1.2,
+      "max_ratio_upper_bound": 1.1,
       "best_by_strategy": {
         "c0": 2
       },
-      "seconds": 0.1640303999884054
+      "seconds": 0.20406970000476576
     },
     "ALL": {
       "instances": 18,
-      "matches_or_beats_planted": 8,
-      "max_ratio_vs_planted": 1.2784810126582278,
-      "mean_ratio_vs_planted": 1.063550427542659,
+      "matches_or_beats_planted": 15,
+      "max_ratio_vs_planted": 1.1149425287356323,
+      "mean_ratio_vs_planted": 0.9497983672582256,
       "tau_known": 0,
       "optimal": 0,
       "max_ratio_vs_tau": null,
-      "max_ratio_upper_bound": 1.375,
+      "max_ratio_upper_bound": 1.35,
       "best_by_strategy": {
         "c0": 18
       },
-      "seconds": 1.7384724000148708
+      "seconds": 1.9889313999883598
     }
   },
   "rows": [
@@ -176,14 +176,14 @@
       "tau": null,
       "tau_upper": 81,
       "sizes": {
-        "c0": 95
+        "c0": 80
       },
-      "final": 95,
-      "ratio_vs_planted": 1.1728395061728396,
+      "final": 80,
+      "ratio_vs_planted": 0.9876543209876543,
       "ratio_vs_tau": null,
       "lower_bound": 80,
-      "ratio_upper_bound": 1.1875,
-      "beats_or_matches_planted": false,
+      "ratio_upper_bound": 1.0,
+      "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -192,7 +192,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.06489049999800045
+      "elapsed_seconds": 0.08232030000363011
     },
     {
       "group": "KR label size k=3",
@@ -213,13 +213,13 @@
       "tau": null,
       "tau_upper": 84,
       "sizes": {
-        "c0": 105
+        "c0": 91
       },
-      "final": 105,
-      "ratio_vs_planted": 1.25,
+      "final": 91,
+      "ratio_vs_planted": 1.0833333333333333,
       "ratio_vs_tau": null,
       "lower_bound": 80,
-      "ratio_upper_bound": 1.3125,
+      "ratio_upper_bound": 1.1375,
       "beats_or_matches_planted": false,
       "optimal": false,
       "c5_search_gain": 0,
@@ -229,7 +229,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.13211730000330135
+      "elapsed_seconds": 0.1166837999917334
     },
     {
       "group": "KR label size k=6",
@@ -250,13 +250,13 @@
       "tau": null,
       "tau_upper": 90,
       "sizes": {
-        "c0": 88
+        "c0": 85
       },
-      "final": 88,
-      "ratio_vs_planted": 0.9777777777777777,
+      "final": 85,
+      "ratio_vs_planted": 0.9444444444444444,
       "ratio_vs_tau": null,
       "lower_bound": 80,
-      "ratio_upper_bound": 1.1,
+      "ratio_upper_bound": 1.0625,
       "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
@@ -266,7 +266,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05380219999642577
+      "elapsed_seconds": 0.08396400000492577
     },
     {
       "group": "KR bias p=0.35",
@@ -303,7 +303,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.16791489999741316
+      "elapsed_seconds": 0.15057959999830928
     },
     {
       "group": "KR bias p=0.49",
@@ -324,14 +324,14 @@
       "tau": null,
       "tau_upper": 73,
       "sizes": {
-        "c0": 80
+        "c0": 70
       },
-      "final": 80,
-      "ratio_vs_planted": 1.095890410958904,
+      "final": 70,
+      "ratio_vs_planted": 0.958904109589041,
       "ratio_vs_tau": null,
       "lower_bound": 70,
-      "ratio_upper_bound": 1.1428571428571428,
-      "beats_or_matches_planted": false,
+      "ratio_upper_bound": 1.0,
+      "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -340,7 +340,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05752820000634529
+      "elapsed_seconds": 0.08648290000564884
     },
     {
       "group": "KR noise eta=0.02",
@@ -361,14 +361,14 @@
       "tau": null,
       "tau_upper": 88,
       "sizes": {
-        "c0": 105
+        "c0": 88
       },
-      "final": 105,
-      "ratio_vs_planted": 1.1931818181818181,
+      "final": 88,
+      "ratio_vs_planted": 1.0,
       "ratio_vs_tau": null,
       "lower_bound": 80,
-      "ratio_upper_bound": 1.3125,
-      "beats_or_matches_planted": false,
+      "ratio_upper_bound": 1.1,
+      "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -377,7 +377,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.06997419999970589
+      "elapsed_seconds": 0.11086440000508446
     },
     {
       "group": "KR noise eta=0.1",
@@ -398,14 +398,14 @@
       "tau": null,
       "tau_upper": 92,
       "sizes": {
-        "c0": 96
+        "c0": 87
       },
-      "final": 96,
-      "ratio_vs_planted": 1.0434782608695652,
+      "final": 87,
+      "ratio_vs_planted": 0.9456521739130435,
       "ratio_vs_tau": null,
       "lower_bound": 80,
-      "ratio_upper_bound": 1.2,
-      "beats_or_matches_planted": false,
+      "ratio_upper_bound": 1.0875,
+      "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -414,7 +414,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05798040000081528
+      "elapsed_seconds": 0.11280119999719318
     },
     {
       "group": "KR constraint degree d=8",
@@ -435,14 +435,14 @@
       "tau": null,
       "tau_upper": 95,
       "sizes": {
-        "c0": 95
+        "c0": 99
       },
-      "final": 95,
-      "ratio_vs_planted": 1.0,
+      "final": 99,
+      "ratio_vs_planted": 1.0421052631578946,
       "ratio_vs_tau": null,
       "lower_bound": 80,
-      "ratio_upper_bound": 1.1875,
-      "beats_or_matches_planted": true,
+      "ratio_upper_bound": 1.2375,
+      "beats_or_matches_planted": false,
       "optimal": false,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -451,7 +451,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.23583900000085123
+      "elapsed_seconds": 0.1572503999923356
     },
     {
       "group": "KR linear UG Max-2-Lin(Z_k)",
@@ -472,13 +472,13 @@
       "tau": null,
       "tau_upper": 96,
       "sizes": {
-        "c0": 96
+        "c0": 77
       },
-      "final": 96,
-      "ratio_vs_planted": 1.0,
+      "final": 77,
+      "ratio_vs_planted": 0.8020833333333334,
       "ratio_vs_tau": null,
       "lower_bound": 77,
-      "ratio_upper_bound": 1.2467532467532467,
+      "ratio_upper_bound": 1.0,
       "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
@@ -488,7 +488,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.10922569999820553
+      "elapsed_seconds": 0.08958209998672828
     },
     {
       "group": "KR permutation UG (k=4, p=0.45, eta=0)",
@@ -509,14 +509,14 @@
       "tau": null,
       "tau_upper": 93,
       "sizes": {
-        "c0": 96
+        "c0": 88
       },
-      "final": 96,
-      "ratio_vs_planted": 1.032258064516129,
+      "final": 88,
+      "ratio_vs_planted": 0.946236559139785,
       "ratio_vs_tau": null,
       "lower_bound": 80,
-      "ratio_upper_bound": 1.2,
-      "beats_or_matches_planted": false,
+      "ratio_upper_bound": 1.1,
+      "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -525,7 +525,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.09913989999040496
+      "elapsed_seconds": 0.12174940000113565
     },
     {
       "group": "KR label size k=3",
@@ -546,14 +546,14 @@
       "tau": null,
       "tau_upper": 88,
       "sizes": {
-        "c0": 110
+        "c0": 84
       },
-      "final": 110,
-      "ratio_vs_planted": 1.25,
+      "final": 84,
+      "ratio_vs_planted": 0.9545454545454546,
       "ratio_vs_tau": null,
       "lower_bound": 80,
-      "ratio_upper_bound": 1.375,
-      "beats_or_matches_planted": false,
+      "ratio_upper_bound": 1.05,
+      "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -562,7 +562,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.09371259999170434
+      "elapsed_seconds": 0.12680100000579841
     },
     {
       "group": "KR label size k=6",
@@ -583,14 +583,14 @@
       "tau": null,
       "tau_upper": 87,
       "sizes": {
-        "c0": 89
+        "c0": 78
       },
-      "final": 89,
-      "ratio_vs_planted": 1.0229885057471264,
+      "final": 78,
+      "ratio_vs_planted": 0.896551724137931,
       "ratio_vs_tau": null,
       "lower_bound": 77,
-      "ratio_upper_bound": 1.155844155844156,
-      "beats_or_matches_planted": false,
+      "ratio_upper_bound": 1.0129870129870129,
+      "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -599,7 +599,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05966310000803787
+      "elapsed_seconds": 0.07763299999351148
     },
     {
       "group": "KR bias p=0.35",
@@ -636,7 +636,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.07381659999373369
+      "elapsed_seconds": 0.12523020000662655
     },
     {
       "group": "KR bias p=0.49",
@@ -657,14 +657,14 @@
       "tau": null,
       "tau_upper": 79,
       "sizes": {
-        "c0": 101
+        "c0": 77
       },
-      "final": 101,
-      "ratio_vs_planted": 1.2784810126582278,
+      "final": 77,
+      "ratio_vs_planted": 0.9746835443037974,
       "ratio_vs_tau": null,
       "lower_bound": 77,
-      "ratio_upper_bound": 1.3116883116883118,
-      "beats_or_matches_planted": false,
+      "ratio_upper_bound": 1.0,
+      "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -673,7 +673,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.057867100011208095
+      "elapsed_seconds": 0.07959380000829697
     },
     {
       "group": "KR noise eta=0.02",
@@ -694,13 +694,13 @@
       "tau": null,
       "tau_upper": 102,
       "sizes": {
-        "c0": 94
+        "c0": 84
       },
-      "final": 94,
-      "ratio_vs_planted": 0.9215686274509803,
+      "final": 84,
+      "ratio_vs_planted": 0.8235294117647058,
       "ratio_vs_tau": null,
       "lower_bound": 80,
-      "ratio_upper_bound": 1.175,
+      "ratio_upper_bound": 1.05,
       "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
@@ -710,7 +710,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.060876800009282306
+      "elapsed_seconds": 0.09849540000141133
     },
     {
       "group": "KR noise eta=0.1",
@@ -731,13 +731,13 @@
       "tau": null,
       "tau_upper": 98,
       "sizes": {
-        "c0": 97
+        "c0": 85
       },
-      "final": 97,
-      "ratio_vs_planted": 0.9897959183673469,
+      "final": 85,
+      "ratio_vs_planted": 0.8673469387755102,
       "ratio_vs_tau": null,
       "lower_bound": 80,
-      "ratio_upper_bound": 1.2125,
+      "ratio_upper_bound": 1.0625,
       "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
@@ -747,7 +747,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.08062860000063665
+      "elapsed_seconds": 0.08724249999795575
     },
     {
       "group": "KR constraint degree d=8",
@@ -768,14 +768,14 @@
       "tau": null,
       "tau_upper": 87,
       "sizes": {
-        "c0": 87
+        "c0": 97
       },
-      "final": 87,
-      "ratio_vs_planted": 1.0,
+      "final": 97,
+      "ratio_vs_planted": 1.1149425287356323,
       "ratio_vs_tau": null,
       "lower_bound": 80,
-      "ratio_upper_bound": 1.0875,
-      "beats_or_matches_planted": true,
+      "ratio_upper_bound": 1.2125,
+      "beats_or_matches_planted": false,
       "optimal": false,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -784,7 +784,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1803933000046527
+      "elapsed_seconds": 0.1822632999974303
     },
     {
       "group": "KR linear UG Max-2-Lin(Z_k)",
@@ -805,14 +805,14 @@
       "tau": null,
       "tau_upper": 93,
       "sizes": {
-        "c0": 94
+        "c0": 79
       },
-      "final": 94,
-      "ratio_vs_planted": 1.010752688172043,
+      "final": 79,
+      "ratio_vs_planted": 0.8494623655913979,
       "ratio_vs_tau": null,
       "lower_bound": 78,
-      "ratio_upper_bound": 1.205128205128205,
-      "beats_or_matches_planted": false,
+      "ratio_upper_bound": 1.0128205128205128,
+      "beats_or_matches_planted": true,
       "optimal": false,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -821,8 +821,8 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.08310200000414625
+      "elapsed_seconds": 0.09939409999060445
     }
   ],
-  "elapsed_seconds": 2.7900564670562744
+  "elapsed_seconds": 3.094163656234741
 }

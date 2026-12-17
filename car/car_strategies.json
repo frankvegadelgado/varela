@@ -337,7 +337,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0015629999979864806
+      "elapsed_seconds": 0.011829600000055507
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -371,7 +371,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007697999972151592
+      "elapsed_seconds": 0.012742899998556823
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -405,7 +405,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007101999945007265
+      "elapsed_seconds": 0.013315599993802607
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -439,7 +439,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008010000019567087
+      "elapsed_seconds": 0.01242169999750331
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -473,7 +473,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007815999997546896
+      "elapsed_seconds": 0.013829100003931671
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -507,7 +507,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006541000038851053
+      "elapsed_seconds": 0.013791600009426475
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -541,7 +541,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007261999999172986
+      "elapsed_seconds": 0.012573099986184388
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -575,7 +575,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007080000068526715
+      "elapsed_seconds": 0.013046100008068606
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -609,7 +609,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007250000053318217
+      "elapsed_seconds": 0.01236320000316482
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -643,7 +643,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006508999940706417
+      "elapsed_seconds": 0.013466199990944006
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -677,7 +677,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008541999995941296
+      "elapsed_seconds": 0.013404299999820068
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -711,7 +711,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001413899997714907
+      "elapsed_seconds": 0.012886700002127327
     },
     {
       "group": "Relabel / order stress (exact)",
@@ -745,7 +745,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008824999968055636
+      "elapsed_seconds": 0.01183050000690855
     },
     {
       "group": "Random bipartite (exact)",
@@ -779,7 +779,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008190000080503523
+      "elapsed_seconds": 0.012344999995548278
     },
     {
       "group": "Random bipartite (exact)",
@@ -813,7 +813,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0012418999976944178
+      "elapsed_seconds": 0.013083400001050904
     },
     {
       "group": "Random bipartite (exact)",
@@ -847,7 +847,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0004528999998001382
+      "elapsed_seconds": 0.018914400003268383
     },
     {
       "group": "Random bipartite (exact)",
@@ -881,7 +881,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0012352999910945073
+      "elapsed_seconds": 0.013072800007648766
     },
     {
       "group": "Random bipartite (exact)",
@@ -915,7 +915,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008154000097420067
+      "elapsed_seconds": 0.014282799995271489
     },
     {
       "group": "Random bipartite (exact)",
@@ -949,7 +949,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00044380000326782465
+      "elapsed_seconds": 0.024234900003648363
     },
     {
       "group": "Random bipartite (exact)",
@@ -983,7 +983,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0004388000088511035
+      "elapsed_seconds": 0.011007299995981157
     },
     {
       "group": "Random bipartite (exact)",
@@ -1017,7 +1017,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007755999977234751
+      "elapsed_seconds": 0.014497700001811609
     },
     {
       "group": "Random bipartite (exact)",
@@ -1051,7 +1051,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009769000025698915
+      "elapsed_seconds": 0.013228299998445436
     },
     {
       "group": "Random bipartite (exact)",
@@ -1059,17 +1059,17 @@
       "n": 12,
       "m": 12,
       "sizes": {
-        "c0": 6
+        "c0": 5
       },
       "refined_sizes": {
-        "c0": 6
+        "c0": 5
       },
-      "best_base": 6,
+      "best_base": 5,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 6,
+      "final": 5,
       "gains": {},
       "final_from": [
         "c0"
@@ -1085,7 +1085,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0015484999894397333
+      "elapsed_seconds": 0.013744700001552701
     },
     {
       "group": "Random bipartite (exact)",
@@ -1119,7 +1119,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000992799992673099
+      "elapsed_seconds": 0.012927500007208437
     },
     {
       "group": "Random bipartite (exact)",
@@ -1153,7 +1153,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010538000060478225
+      "elapsed_seconds": 0.01046090001182165
     },
     {
       "group": "Random bipartite (exact)",
@@ -1187,7 +1187,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0015942999889375642
+      "elapsed_seconds": 0.010439699995913543
     },
     {
       "group": "Random bipartite (exact)",
@@ -1221,7 +1221,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006855000101495534
+      "elapsed_seconds": 0.016738200007239357
     },
     {
       "group": "Random bipartite (exact)",
@@ -1255,7 +1255,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000781700000516139
+      "elapsed_seconds": 0.013666500002727844
     },
     {
       "group": "Random bipartite (exact)",
@@ -1289,7 +1289,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000970599998254329
+      "elapsed_seconds": 0.013287499998114072
     },
     {
       "group": "Random bipartite (exact)",
@@ -1323,7 +1323,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011126000026706606
+      "elapsed_seconds": 0.01494049999746494
     },
     {
       "group": "Random bipartite (exact)",
@@ -1357,7 +1357,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000956199990469031
+      "elapsed_seconds": 0.014766599997528829
     },
     {
       "group": "Random bipartite (exact)",
@@ -1391,7 +1391,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0004317999992053956
+      "elapsed_seconds": 0.022086199998739175
     },
     {
       "group": "Random bipartite (exact)",
@@ -1425,7 +1425,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.003051799998502247
+      "elapsed_seconds": 0.013959499992779456
     },
     {
       "group": "Random bipartite (exact)",
@@ -1459,7 +1459,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001105600007576868
+      "elapsed_seconds": 0.013945399987278506
     },
     {
       "group": "Random bipartite (exact)",
@@ -1493,7 +1493,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006766000005882233
+      "elapsed_seconds": 0.012003399999230169
     },
     {
       "group": "Random bipartite (exact)",
@@ -1527,7 +1527,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0013476000021910295
+      "elapsed_seconds": 0.0130757999868365
     },
     {
       "group": "Random bipartite (exact)",
@@ -1561,7 +1561,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0012005000025965273
+      "elapsed_seconds": 0.013227399991592392
     },
     {
       "group": "Random bipartite (exact)",
@@ -1595,7 +1595,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007356999994954094
+      "elapsed_seconds": 0.016116800004965626
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -1629,7 +1629,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0004963999963365495
+      "elapsed_seconds": 0.015420199997606687
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -1663,7 +1663,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007612999906996265
+      "elapsed_seconds": 0.013159399997675791
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -1697,7 +1697,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011396000045351684
+      "elapsed_seconds": 0.013556100006098859
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -1731,7 +1731,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0019033999997191131
+      "elapsed_seconds": 0.011678399998345412
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -1765,7 +1765,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007581000099889934
+      "elapsed_seconds": 0.014919499997631647
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -1799,7 +1799,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001040499992086552
+      "elapsed_seconds": 0.01712509999924805
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -1833,7 +1833,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0014942999987397343
+      "elapsed_seconds": 0.014194299990776926
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -1867,7 +1867,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.003420699998969212
+      "elapsed_seconds": 0.013869100002921186
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -1901,7 +1901,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0019841000030282885
+      "elapsed_seconds": 0.013298600009875372
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -1935,7 +1935,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001694799997494556
+      "elapsed_seconds": 0.014024000003701076
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -1969,7 +1969,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0022761000000173226
+      "elapsed_seconds": 0.015599899998051114
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -2003,7 +2003,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.003565799997886643
+      "elapsed_seconds": 0.013160999995307066
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -2037,7 +2037,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001793899995391257
+      "elapsed_seconds": 0.01676660000521224
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -2071,7 +2071,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.003422899986617267
+      "elapsed_seconds": 0.012682499989750795
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -2105,7 +2105,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.004959500001859851
+      "elapsed_seconds": 0.012770300003467128
     },
     {
       "group": "Grids, bipartite (exact)",
@@ -2139,7 +2139,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.004378899990115315
+      "elapsed_seconds": 0.014995100005762652
     },
     {
       "group": "Graph atlas n<=7",
@@ -2173,7 +2173,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000597700010985136
+      "elapsed_seconds": 0.010715500000515021
     },
     {
       "group": "Graph atlas n<=7",
@@ -2207,7 +2207,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0005278000026009977
+      "elapsed_seconds": 0.01161359999969136
     },
     {
       "group": "Graph atlas n<=7",
@@ -2241,7 +2241,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0005813000025227666
+      "elapsed_seconds": 0.009567200002493337
     },
     {
       "group": "Graph atlas n<=7",
@@ -2275,7 +2275,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001418899992131628
+      "elapsed_seconds": 0.015533600002527237
     },
     {
       "group": "Graph atlas n<=7",
@@ -2309,7 +2309,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00040889999945648015
+      "elapsed_seconds": 0.012325099989539012
     },
     {
       "group": "Graph atlas n<=7",
@@ -2343,7 +2343,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0004309999931138009
+      "elapsed_seconds": 0.011469500008388422
     },
     {
       "group": "Graph atlas n<=7",
@@ -2377,7 +2377,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00042660000326577574
+      "elapsed_seconds": 0.037747399997897446
     },
     {
       "group": "Graph atlas n<=7",
@@ -2411,7 +2411,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006444000027840957
+      "elapsed_seconds": 0.016061700007412583
     },
     {
       "group": "Graph atlas n<=7",
@@ -2445,7 +2445,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0004334999975981191
+      "elapsed_seconds": 0.008862000002409332
     },
     {
       "group": "Graph atlas n<=7",
@@ -2479,7 +2479,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006269000004976988
+      "elapsed_seconds": 0.018191099996329285
     },
     {
       "group": "Graph atlas n<=7",
@@ -2513,7 +2513,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006763999990653247
+      "elapsed_seconds": 0.016185899992706254
     },
     {
       "group": "Graph atlas n<=7",
@@ -2547,7 +2547,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006094999989727512
+      "elapsed_seconds": 0.015499400004046038
     },
     {
       "group": "Graph atlas n<=7",
@@ -2581,7 +2581,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0028556000033859164
+      "elapsed_seconds": 0.013733200001297519
     },
     {
       "group": "Graph atlas n<=7",
@@ -2615,7 +2615,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001560699995025061
+      "elapsed_seconds": 0.013733500003581867
     },
     {
       "group": "Graph atlas n<=7",
@@ -2649,7 +2649,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0004186999867670238
+      "elapsed_seconds": 0.010878200002480298
     },
     {
       "group": "Graph atlas n<=7",
@@ -2683,7 +2683,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00047119999362621456
+      "elapsed_seconds": 0.007371499988948926
     },
     {
       "group": "Graph atlas n<=7",
@@ -2717,7 +2717,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0004343000036897138
+      "elapsed_seconds": 0.021154000001843087
     },
     {
       "group": "Graph atlas n<=7",
@@ -2751,7 +2751,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0005983000010019168
+      "elapsed_seconds": 0.01749260000360664
     },
     {
       "group": "Graph atlas n<=7",
@@ -2785,7 +2785,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00048550000065006316
+      "elapsed_seconds": 0.009977499998058192
     },
     {
       "group": "Graph atlas n<=7",
@@ -2819,7 +2819,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0005970000056549907
+      "elapsed_seconds": 0.017953200003830716
     },
     {
       "group": "Graph atlas n<=7",
@@ -2853,7 +2853,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00048060000699479133
+      "elapsed_seconds": 0.01806060000672005
     },
     {
       "group": "Graph atlas n<=7",
@@ -2887,7 +2887,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006907000060891733
+      "elapsed_seconds": 0.015682099998230115
     },
     {
       "group": "Graph atlas n<=7",
@@ -2921,7 +2921,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006298999942373484
+      "elapsed_seconds": 0.016054400010034442
     },
     {
       "group": "Graph atlas n<=7",
@@ -2955,7 +2955,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00046270000166259706
+      "elapsed_seconds": 0.009499500010861084
     },
     {
       "group": "Graph atlas n<=7",
@@ -2989,7 +2989,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007104999967850745
+      "elapsed_seconds": 0.016983199995593168
     },
     {
       "group": "Graph atlas n<=7",
@@ -3023,7 +3023,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008298000029753894
+      "elapsed_seconds": 0.01561010000295937
     },
     {
       "group": "Graph atlas n<=7",
@@ -3057,7 +3057,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007030999986454844
+      "elapsed_seconds": 0.01762300000700634
     },
     {
       "group": "Graph atlas n<=7",
@@ -3091,7 +3091,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0018276000046171248
+      "elapsed_seconds": 0.013410599989583716
     },
     {
       "group": "Graph atlas n<=7",
@@ -3125,7 +3125,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000751899991882965
+      "elapsed_seconds": 0.017617100005736575
     },
     {
       "group": "Graph atlas n<=7",
@@ -3159,7 +3159,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010521999938646331
+      "elapsed_seconds": 0.015357800002675503
     },
     {
       "group": "Graph atlas n<=7",
@@ -3193,7 +3193,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008430000016232952
+      "elapsed_seconds": 0.014571699997759424
     },
     {
       "group": "Graph atlas n<=7",
@@ -3227,7 +3227,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009181999921565875
+      "elapsed_seconds": 0.014138099999399856
     },
     {
       "group": "Graph atlas n<=7",
@@ -3261,7 +3261,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008272999984910712
+      "elapsed_seconds": 0.015546299997367896
     },
     {
       "group": "Graph atlas n<=7",
@@ -3295,7 +3295,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007546999986516312
+      "elapsed_seconds": 0.010793199995532632
     },
     {
       "group": "Graph atlas n<=7",
@@ -3329,7 +3329,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0028747000033035874
+      "elapsed_seconds": 0.01376929999969434
     },
     {
       "group": "Graph atlas n<=7",
@@ -3363,7 +3363,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0023348999966401607
+      "elapsed_seconds": 0.013446900004055351
     },
     {
       "group": "Graph atlas n<=7",
@@ -3397,7 +3397,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008473000052617863
+      "elapsed_seconds": 0.013337900003534742
     },
     {
       "group": "Graph atlas n<=7",
@@ -3431,7 +3431,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007900999917183071
+      "elapsed_seconds": 0.013386799997533672
     },
     {
       "group": "Graph atlas n<=7",
@@ -3465,7 +3465,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0004591000033542514
+      "elapsed_seconds": 0.013536300000851043
     },
     {
       "group": "Graph atlas n<=7",
@@ -3499,7 +3499,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007520000071963295
+      "elapsed_seconds": 0.011562999992747791
     },
     {
       "group": "Graph atlas n<=7",
@@ -3533,7 +3533,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000796799999079667
+      "elapsed_seconds": 0.013057599993771873
     },
     {
       "group": "Graph atlas n<=7",
@@ -3567,7 +3567,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00120009999955073
+      "elapsed_seconds": 0.012627500007511117
     },
     {
       "group": "Graph atlas n<=7",
@@ -3601,7 +3601,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0032346999942092225
+      "elapsed_seconds": 0.011638700001640245
     },
     {
       "group": "Graph atlas n<=7",
@@ -3635,7 +3635,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0029999999969732016
+      "elapsed_seconds": 0.011249000002862886
     },
     {
       "group": "Graph atlas n<=7",
@@ -3669,7 +3669,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007880000048317015
+      "elapsed_seconds": 0.011947299994062632
     },
     {
       "group": "Graph atlas n<=7",
@@ -3703,7 +3703,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0013259999977890402
+      "elapsed_seconds": 0.01135729999805335
     },
     {
       "group": "Graph atlas n<=7",
@@ -3737,7 +3737,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009450000070501119
+      "elapsed_seconds": 0.009141799993813038
     },
     {
       "group": "Graph atlas n<=7",
@@ -3771,7 +3771,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00039080000715330243
+      "elapsed_seconds": 0.012725599997793324
     },
     {
       "group": "Graph atlas n<=7",
@@ -3805,7 +3805,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00044180000259075314
+      "elapsed_seconds": 0.022341099989716895
     },
     {
       "group": "Graph atlas n<=7",
@@ -3839,7 +3839,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00042079998820554465
+      "elapsed_seconds": 0.007921900003566407
     },
     {
       "group": "Graph atlas n<=7",
@@ -3873,7 +3873,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006142000056570396
+      "elapsed_seconds": 0.014288200007285923
     },
     {
       "group": "Graph atlas n<=7",
@@ -3907,7 +3907,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00047389999963343143
+      "elapsed_seconds": 0.008328700001584366
     },
     {
       "group": "Graph atlas n<=7",
@@ -3941,7 +3941,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000611299998126924
+      "elapsed_seconds": 0.017509999990579672
     },
     {
       "group": "Graph atlas n<=7",
@@ -3975,7 +3975,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0004324999899836257
+      "elapsed_seconds": 0.016988300005323254
     },
     {
       "group": "Graph atlas n<=7",
@@ -4009,7 +4009,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0005084000003989786
+      "elapsed_seconds": 0.019207899997127242
     },
     {
       "group": "Graph atlas n<=7",
@@ -4043,7 +4043,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007024000078672543
+      "elapsed_seconds": 0.01596969999081921
     },
     {
       "group": "Graph atlas n<=7",
@@ -4077,7 +4077,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0005763000081060454
+      "elapsed_seconds": 0.015829099997063167
     },
     {
       "group": "Graph atlas n<=7",
@@ -4111,7 +4111,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006905000045662746
+      "elapsed_seconds": 0.008376800004043616
     },
     {
       "group": "Graph atlas n<=7",
@@ -4145,7 +4145,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001186299996334128
+      "elapsed_seconds": 0.01590080000460148
     },
     {
       "group": "Graph atlas n<=7",
@@ -4179,7 +4179,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009220999927492812
+      "elapsed_seconds": 0.015219199995044619
     },
     {
       "group": "Graph atlas n<=7",
@@ -4213,7 +4213,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000709100000676699
+      "elapsed_seconds": 0.014600599999539554
     },
     {
       "group": "Graph atlas n<=7",
@@ -4247,7 +4247,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009437999979127198
+      "elapsed_seconds": 0.018044499985990115
     },
     {
       "group": "Graph atlas n<=7",
@@ -4281,7 +4281,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007933000015327707
+      "elapsed_seconds": 0.016577999995206483
     },
     {
       "group": "Graph atlas n<=7",
@@ -4315,7 +4315,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0005457999941427261
+      "elapsed_seconds": 0.016411300006438978
     },
     {
       "group": "Graph atlas n<=7",
@@ -4349,7 +4349,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0021018999977968633
+      "elapsed_seconds": 0.013722499992582016
     },
     {
       "group": "Graph atlas n<=7",
@@ -4383,7 +4383,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007474000012734905
+      "elapsed_seconds": 0.01588340000307653
     },
     {
       "group": "Graph atlas n<=7",
@@ -4417,7 +4417,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008392000017920509
+      "elapsed_seconds": 0.013907399988966063
     },
     {
       "group": "Graph atlas n<=7",
@@ -4451,7 +4451,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008348999981535599
+      "elapsed_seconds": 0.0136796000006143
     },
     {
       "group": "Graph atlas n<=7",
@@ -4485,7 +4485,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006910999945830554
+      "elapsed_seconds": 0.013829600007738918
     },
     {
       "group": "Graph atlas n<=7",
@@ -4519,7 +4519,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008481999975629151
+      "elapsed_seconds": 0.014733499992871657
     },
     {
       "group": "Graph atlas n<=7",
@@ -4553,7 +4553,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0004651000053854659
+      "elapsed_seconds": 0.008598299988079816
     },
     {
       "group": "Graph atlas n<=7",
@@ -4587,7 +4587,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008273999992525205
+      "elapsed_seconds": 0.017027399997459725
     },
     {
       "group": "Graph atlas n<=7",
@@ -4595,17 +4595,17 @@
       "n": 6,
       "m": 5,
       "sizes": {
-        "c0": 3
+        "c0": 2
       },
       "refined_sizes": {
-        "c0": 3
+        "c0": 2
       },
-      "best_base": 3,
+      "best_base": 2,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 3,
+      "final": 2,
       "gains": {},
       "final_from": [
         "c0"
@@ -4621,7 +4621,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010412999981781468
+      "elapsed_seconds": 0.014806199993472546
     },
     {
       "group": "Graph atlas n<=7",
@@ -4655,7 +4655,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010386000067228451
+      "elapsed_seconds": 0.01698190000024624
     },
     {
       "group": "Graph atlas n<=7",
@@ -4689,7 +4689,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001636000000871718
+      "elapsed_seconds": 0.015221200010273606
     },
     {
       "group": "Graph atlas n<=7",
@@ -4723,7 +4723,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010288000048603863
+      "elapsed_seconds": 0.014239900003303774
     },
     {
       "group": "Graph atlas n<=7",
@@ -4757,7 +4757,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0024182000051951036
+      "elapsed_seconds": 0.01486270000168588
     },
     {
       "group": "Graph atlas n<=7",
@@ -4791,7 +4791,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009144000068772584
+      "elapsed_seconds": 0.013449199992464855
     },
     {
       "group": "Graph atlas n<=7",
@@ -4825,7 +4825,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0005440000095404685
+      "elapsed_seconds": 0.016464600004837848
     },
     {
       "group": "Graph atlas n<=7",
@@ -4859,7 +4859,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007647000020369887
+      "elapsed_seconds": 0.011319799988996238
     },
     {
       "group": "Graph atlas n<=7",
@@ -4893,7 +4893,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0028657000075327232
+      "elapsed_seconds": 0.014288099991972558
     },
     {
       "group": "Graph atlas n<=7",
@@ -4927,7 +4927,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.002274099999340251
+      "elapsed_seconds": 0.014037900007679127
     },
     {
       "group": "Graph atlas n<=7",
@@ -4961,7 +4961,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007150000019464642
+      "elapsed_seconds": 0.013287299996591173
     },
     {
       "group": "Graph atlas n<=7",
@@ -4995,7 +4995,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010765999904833734
+      "elapsed_seconds": 0.013391000000410713
     },
     {
       "group": "Graph atlas n<=7",
@@ -5029,7 +5029,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0005836000054841861
+      "elapsed_seconds": 0.013626800006022677
     },
     {
       "group": "Graph atlas n<=7",
@@ -5063,7 +5063,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0015120000025490299
+      "elapsed_seconds": 0.016274100009468384
     },
     {
       "group": "Graph atlas n<=7",
@@ -5071,17 +5071,17 @@
       "n": 6,
       "m": 6,
       "sizes": {
-        "c0": 3
+        "c0": 2
       },
       "refined_sizes": {
-        "c0": 3
+        "c0": 2
       },
-      "best_base": 3,
+      "best_base": 2,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 3,
+      "final": 2,
       "gains": {},
       "final_from": [
         "c0"
@@ -5097,7 +5097,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001388399992720224
+      "elapsed_seconds": 0.015782900009071454
     },
     {
       "group": "Graph atlas n<=7",
@@ -5131,7 +5131,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0013526000111596659
+      "elapsed_seconds": 0.014272399988840334
     },
     {
       "group": "Graph atlas n<=7",
@@ -5165,7 +5165,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011617999989539385
+      "elapsed_seconds": 0.014236899995012209
     },
     {
       "group": "Graph atlas n<=7",
@@ -5199,7 +5199,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007681999995838851
+      "elapsed_seconds": 0.014295699991635047
     },
     {
       "group": "Graph atlas n<=7",
@@ -5233,7 +5233,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001068799989297986
+      "elapsed_seconds": 0.013918099997681566
     },
     {
       "group": "Graph atlas n<=7",
@@ -5267,7 +5267,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000704799997038208
+      "elapsed_seconds": 0.01372619999165181
     },
     {
       "group": "Graph atlas n<=7",
@@ -5301,7 +5301,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007990000012796372
+      "elapsed_seconds": 0.014581100011128001
     },
     {
       "group": "Graph atlas n<=7",
@@ -5335,7 +5335,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009730000019771978
+      "elapsed_seconds": 0.012390200005029328
     },
     {
       "group": "Graph atlas n<=7",
@@ -5369,7 +5369,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0027353999903425574
+      "elapsed_seconds": 0.013428000005660579
     },
     {
       "group": "Graph atlas n<=7",
@@ -5403,7 +5403,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011926000006496906
+      "elapsed_seconds": 0.013378999996348284
     },
     {
       "group": "Graph atlas n<=7",
@@ -5437,7 +5437,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000975800008745864
+      "elapsed_seconds": 0.013559200000599958
     },
     {
       "group": "Graph atlas n<=7",
@@ -5471,7 +5471,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008772000001044944
+      "elapsed_seconds": 0.013538300001528114
     },
     {
       "group": "Graph atlas n<=7",
@@ -5505,7 +5505,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00133119999372866
+      "elapsed_seconds": 0.012861400013207458
     },
     {
       "group": "Graph atlas n<=7",
@@ -5539,7 +5539,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008820000075502321
+      "elapsed_seconds": 0.012412200012477115
     },
     {
       "group": "Graph atlas n<=7",
@@ -5573,7 +5573,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000757400004658848
+      "elapsed_seconds": 0.011430399987148121
     },
     {
       "group": "Graph atlas n<=7",
@@ -5607,7 +5607,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00129640000523068
+      "elapsed_seconds": 0.013949200001661666
     },
     {
       "group": "Graph atlas n<=7",
@@ -5641,7 +5641,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010993000032613054
+      "elapsed_seconds": 0.012675699996179901
     },
     {
       "group": "Graph atlas n<=7",
@@ -5675,7 +5675,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.002164899997296743
+      "elapsed_seconds": 0.01121509999211412
     },
     {
       "group": "Graph atlas n<=7",
@@ -5709,7 +5709,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0035930000012740493
+      "elapsed_seconds": 0.013206599993281998
     },
     {
       "group": "Graph atlas n<=7",
@@ -5743,7 +5743,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.005505299996002577
+      "elapsed_seconds": 0.014595200002077036
     },
     {
       "group": "Graph atlas n<=7",
@@ -5777,7 +5777,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0043329000036465
+      "elapsed_seconds": 0.013840300001902506
     },
     {
       "group": "Graph atlas n<=7",
@@ -5811,7 +5811,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0027589999954216182
+      "elapsed_seconds": 0.01291069999570027
     },
     {
       "group": "Graph atlas n<=7",
@@ -5845,7 +5845,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0024510999937774613
+      "elapsed_seconds": 0.011983600008534268
     },
     {
       "group": "Graph atlas n<=7",
@@ -5879,7 +5879,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009658000053605065
+      "elapsed_seconds": 0.011183499998878688
     },
     {
       "group": "Graph atlas n<=7",
@@ -5913,7 +5913,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009391000057803467
+      "elapsed_seconds": 0.013816000006045215
     },
     {
       "group": "Graph atlas n<=7",
@@ -5947,7 +5947,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00100229999225121
+      "elapsed_seconds": 0.013886100001400337
     },
     {
       "group": "Graph atlas n<=7",
@@ -5981,7 +5981,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008442999969702214
+      "elapsed_seconds": 0.01242410000122618
     },
     {
       "group": "Graph atlas n<=7",
@@ -6015,7 +6015,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.004603099994710647
+      "elapsed_seconds": 0.011750099991331808
     },
     {
       "group": "Graph atlas n<=7",
@@ -6049,7 +6049,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000934600000618957
+      "elapsed_seconds": 0.013808700008667074
     },
     {
       "group": "Graph atlas n<=7",
@@ -6083,7 +6083,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008630999946035445
+      "elapsed_seconds": 0.013298899997607805
     },
     {
       "group": "Graph atlas n<=7",
@@ -6117,7 +6117,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.002579200008767657
+      "elapsed_seconds": 0.01256190000276547
     },
     {
       "group": "Graph atlas n<=7",
@@ -6151,7 +6151,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009491000091657043
+      "elapsed_seconds": 0.012298999994527549
     },
     {
       "group": "Graph atlas n<=7",
@@ -6185,7 +6185,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006970999966142699
+      "elapsed_seconds": 0.013314600000740029
     },
     {
       "group": "Graph atlas n<=7",
@@ -6219,7 +6219,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009587999957147986
+      "elapsed_seconds": 0.014761500002350658
     },
     {
       "group": "Graph atlas n<=7",
@@ -6253,7 +6253,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008688999951118603
+      "elapsed_seconds": 0.01395530000445433
     },
     {
       "group": "Graph atlas n<=7",
@@ -6287,7 +6287,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007913000008556992
+      "elapsed_seconds": 0.012810100000933744
     },
     {
       "group": "Graph atlas n<=7",
@@ -6321,7 +6321,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009240999934263527
+      "elapsed_seconds": 0.013115400011884049
     },
     {
       "group": "Graph atlas n<=7",
@@ -6355,7 +6355,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001098299995646812
+      "elapsed_seconds": 0.0131522000010591
     },
     {
       "group": "Graph atlas n<=7",
@@ -6389,7 +6389,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0034493999992264435
+      "elapsed_seconds": 0.011467599993920885
     },
     {
       "group": "Graph atlas n<=7",
@@ -6423,7 +6423,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00128009999752976
+      "elapsed_seconds": 0.011711500003002584
     },
     {
       "group": "Graph atlas n<=7",
@@ -6457,7 +6457,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009514999983366579
+      "elapsed_seconds": 0.012669200004893355
     },
     {
       "group": "Graph atlas n<=7",
@@ -6491,7 +6491,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008673999982420355
+      "elapsed_seconds": 0.011844000007840805
     },
     {
       "group": "Graph atlas n<=7",
@@ -6525,7 +6525,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000949699999182485
+      "elapsed_seconds": 0.013438200010568835
     },
     {
       "group": "Graph atlas n<=7",
@@ -6559,7 +6559,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009242000087397173
+      "elapsed_seconds": 0.012941199995111674
     },
     {
       "group": "Graph atlas n<=7",
@@ -6593,7 +6593,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009751000034157187
+      "elapsed_seconds": 0.012016599997878075
     },
     {
       "group": "Graph atlas n<=7",
@@ -6627,7 +6627,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009418999979970977
+      "elapsed_seconds": 0.012747100001433864
     },
     {
       "group": "Graph atlas n<=7",
@@ -6661,7 +6661,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010397000005468726
+      "elapsed_seconds": 0.012201899997307919
     },
     {
       "group": "Graph atlas n<=7",
@@ -6695,7 +6695,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.003176399986841716
+      "elapsed_seconds": 0.011235400001169182
     },
     {
       "group": "Graph atlas n<=7",
@@ -6729,7 +6729,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0027381999971112236
+      "elapsed_seconds": 0.012506599989137612
     },
     {
       "group": "Graph atlas n<=7",
@@ -6763,7 +6763,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009955999994417652
+      "elapsed_seconds": 0.011859799997182563
     },
     {
       "group": "Graph atlas n<=7",
@@ -6797,7 +6797,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.002957099990453571
+      "elapsed_seconds": 0.011196399995242245
     },
     {
       "group": "Graph atlas n<=7",
@@ -6831,7 +6831,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0031684999994467944
+      "elapsed_seconds": 0.012271699990378693
     },
     {
       "group": "Graph atlas n<=7",
@@ -6865,7 +6865,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001019800009089522
+      "elapsed_seconds": 0.013534300000173971
     },
     {
       "group": "Graph atlas n<=7",
@@ -6899,7 +6899,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0006927999929757789
+      "elapsed_seconds": 0.013432499996270053
     },
     {
       "group": "Graph atlas n<=7",
@@ -6933,7 +6933,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0023649000067962334
+      "elapsed_seconds": 0.011984900003881194
     },
     {
       "group": "Graph atlas n<=7",
@@ -6967,7 +6967,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011535999947227538
+      "elapsed_seconds": 0.011253799995756708
     },
     {
       "group": "Graph atlas n<=7",
@@ -7001,7 +7001,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009014999959617853
+      "elapsed_seconds": 0.012806799990357831
     },
     {
       "group": "Graph atlas n<=7",
@@ -7035,7 +7035,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0031339999986812472
+      "elapsed_seconds": 0.012086799993994646
     },
     {
       "group": "Graph atlas n<=7",
@@ -7069,7 +7069,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.000930299996980466
+      "elapsed_seconds": 0.01238549999834504
     },
     {
       "group": "Graph atlas n<=7",
@@ -7103,7 +7103,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0018334000051254407
+      "elapsed_seconds": 0.01119509999989532
     },
     {
       "group": "Graph atlas n<=7",
@@ -7137,7 +7137,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011680000025080517
+      "elapsed_seconds": 0.012617800006410107
     },
     {
       "group": "Graph atlas n<=7",
@@ -7171,7 +7171,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007328000065172091
+      "elapsed_seconds": 0.013189899997087196
     },
     {
       "group": "Graph atlas n<=7",
@@ -7205,7 +7205,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009321999968960881
+      "elapsed_seconds": 0.011183900001924485
     },
     {
       "group": "Graph atlas n<=7",
@@ -7239,7 +7239,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.002887800001190044
+      "elapsed_seconds": 0.010398800004622899
     },
     {
       "group": "Graph atlas n<=7",
@@ -7273,7 +7273,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.003216900004190393
+      "elapsed_seconds": 0.01132099999813363
     },
     {
       "group": "Graph atlas n<=7",
@@ -7307,7 +7307,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009584999934304506
+      "elapsed_seconds": 0.01215589999628719
     },
     {
       "group": "Graph atlas n<=7",
@@ -7341,7 +7341,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009905999904731289
+      "elapsed_seconds": 0.011666599995805882
     },
     {
       "group": "Graph atlas n<=7",
@@ -7375,7 +7375,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0034300999977858737
+      "elapsed_seconds": 0.010206799997831695
     },
     {
       "group": "Graph atlas n<=7",
@@ -7409,7 +7409,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008948000031523407
+      "elapsed_seconds": 0.01437370000348892
     },
     {
       "group": "Graph atlas n<=7",
@@ -7443,7 +7443,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010271000064676628
+      "elapsed_seconds": 0.012900700006866828
     },
     {
       "group": "Graph atlas n<=7",
@@ -7451,17 +7451,17 @@
       "n": 6,
       "m": 9,
       "sizes": {
-        "c0": 4
+        "c0": 3
       },
       "refined_sizes": {
-        "c0": 4
+        "c0": 3
       },
-      "best_base": 4,
+      "best_base": 3,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 4,
+      "final": 3,
       "gains": {},
       "final_from": [
         "c0"
@@ -7477,7 +7477,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00490699999500066
+      "elapsed_seconds": 0.011966299993218854
     },
     {
       "group": "Graph atlas n<=7",
@@ -7511,7 +7511,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001001099997665733
+      "elapsed_seconds": 0.011530900010257028
     },
     {
       "group": "Graph atlas n<=7",
@@ -7545,7 +7545,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009239000064553693
+      "elapsed_seconds": 0.011191700003109872
     },
     {
       "group": "Graph atlas n<=7",
@@ -7579,7 +7579,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009061000018846244
+      "elapsed_seconds": 0.0120632000034675
     },
     {
       "group": "Graph atlas n<=7",
@@ -7613,7 +7613,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011257999867666513
+      "elapsed_seconds": 0.010805199999595061
     },
     {
       "group": "Graph atlas n<=7",
@@ -7647,7 +7647,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001560099990456365
+      "elapsed_seconds": 0.012265299999853596
     },
     {
       "group": "Graph atlas n<=7",
@@ -7681,7 +7681,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001602199990884401
+      "elapsed_seconds": 0.011709200000041164
     },
     {
       "group": "Graph atlas n<=7",
@@ -7715,7 +7715,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0029884999967180192
+      "elapsed_seconds": 0.012316000007558614
     },
     {
       "group": "Graph atlas n<=7",
@@ -7749,7 +7749,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010484999947948381
+      "elapsed_seconds": 0.011031300004106015
     },
     {
       "group": "Graph atlas n<=7",
@@ -7783,7 +7783,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0019826000061584637
+      "elapsed_seconds": 0.011923800004296936
     },
     {
       "group": "Graph atlas n<=7",
@@ -7817,7 +7817,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001574499998241663
+      "elapsed_seconds": 0.012138800011598505
     },
     {
       "group": "Graph atlas n<=7",
@@ -7851,7 +7851,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008842999959597364
+      "elapsed_seconds": 0.01155129999096971
     },
     {
       "group": "Graph atlas n<=7",
@@ -7885,7 +7885,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007107999990694225
+      "elapsed_seconds": 0.011641100005363114
     },
     {
       "group": "Graph atlas n<=7",
@@ -7919,7 +7919,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011118999973405153
+      "elapsed_seconds": 0.010232899992843159
     },
     {
       "group": "Graph atlas n<=7",
@@ -7953,7 +7953,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001000199990812689
+      "elapsed_seconds": 0.011180600005900487
     },
     {
       "group": "Graph atlas n<=7",
@@ -7987,7 +7987,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001066299999365583
+      "elapsed_seconds": 0.009556200006045401
     },
     {
       "group": "Graph atlas n<=7",
@@ -8021,7 +8021,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0031209000007947907
+      "elapsed_seconds": 0.012088200004654936
     },
     {
       "group": "Graph atlas n<=7",
@@ -8055,7 +8055,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0017587000038474798
+      "elapsed_seconds": 0.011098500006482936
     },
     {
       "group": "Graph atlas n<=7",
@@ -8089,7 +8089,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010977000056300312
+      "elapsed_seconds": 0.009513199998764321
     },
     {
       "group": "Graph atlas n<=7",
@@ -8123,7 +8123,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010292999941157177
+      "elapsed_seconds": 0.011618999997153878
     },
     {
       "group": "Graph atlas n<=7",
@@ -8157,7 +8157,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0012408999900799245
+      "elapsed_seconds": 0.011753799990401603
     },
     {
       "group": "Graph atlas n<=7",
@@ -8191,7 +8191,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011355999886291102
+      "elapsed_seconds": 0.01044819998787716
     },
     {
       "group": "Graph atlas n<=7",
@@ -8225,7 +8225,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0015568000089842826
+      "elapsed_seconds": 0.011534599994774908
     },
     {
       "group": "Graph atlas n<=7",
@@ -8259,7 +8259,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0007320000004256144
+      "elapsed_seconds": 0.011817900012829341
     },
     {
       "group": "Graph atlas n<=7",
@@ -8293,7 +8293,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011203000030945987
+      "elapsed_seconds": 0.011017400000127964
     },
     {
       "group": "Graph atlas n<=7",
@@ -8327,7 +8327,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010520000068936497
+      "elapsed_seconds": 0.011054400005377829
     },
     {
       "group": "Graph atlas n<=7",
@@ -8361,7 +8361,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008533999935025349
+      "elapsed_seconds": 0.01191800000378862
     },
     {
       "group": "Graph atlas n<=7",
@@ -8395,7 +8395,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.003475100005744025
+      "elapsed_seconds": 0.011130799990496598
     },
     {
       "group": "Graph atlas n<=7",
@@ -8429,7 +8429,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001887999998871237
+      "elapsed_seconds": 0.009949500003131106
     },
     {
       "group": "Graph atlas n<=7",
@@ -8463,7 +8463,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010760000004665926
+      "elapsed_seconds": 0.010833699998329394
     },
     {
       "group": "Graph atlas n<=7",
@@ -8497,7 +8497,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0014358000044012442
+      "elapsed_seconds": 0.010630799995851703
     },
     {
       "group": "Graph atlas n<=7",
@@ -8531,7 +8531,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009811000054469332
+      "elapsed_seconds": 0.010231799999019131
     },
     {
       "group": "Graph atlas n<=7",
@@ -8565,7 +8565,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0027947000053245574
+      "elapsed_seconds": 0.011207999996258877
     },
     {
       "group": "Graph atlas n<=7",
@@ -8599,7 +8599,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011219000007258728
+      "elapsed_seconds": 0.010989200003677979
     },
     {
       "group": "Graph atlas n<=7",
@@ -8633,7 +8633,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0024738999927649274
+      "elapsed_seconds": 0.010298799999873154
     },
     {
       "group": "Graph atlas n<=7",
@@ -8667,7 +8667,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0009603000071365386
+      "elapsed_seconds": 0.011537899990798905
     },
     {
       "group": "Graph atlas n<=7",
@@ -8701,7 +8701,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001558799995109439
+      "elapsed_seconds": 0.010547099998802878
     },
     {
       "group": "Graph atlas n<=7",
@@ -8735,7 +8735,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0012888000055681914
+      "elapsed_seconds": 0.009960300012608059
     },
     {
       "group": "Graph atlas n<=7",
@@ -8769,7 +8769,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.003645899996627122
+      "elapsed_seconds": 0.01073490000271704
     },
     {
       "group": "Graph atlas n<=7",
@@ -8803,7 +8803,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0012009000056423247
+      "elapsed_seconds": 0.009898799995426089
     },
     {
       "group": "Graph atlas n<=7",
@@ -8837,7 +8837,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0026010000001406297
+      "elapsed_seconds": 0.009982900010072626
     },
     {
       "group": "Graph atlas n<=7",
@@ -8871,7 +8871,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011445999989518896
+      "elapsed_seconds": 0.010730100009823218
     },
     {
       "group": "Graph atlas n<=7",
@@ -8905,7 +8905,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0028645000129472464
+      "elapsed_seconds": 0.00880969999707304
     },
     {
       "group": "Graph atlas n<=7",
@@ -8939,7 +8939,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0012082000030204654
+      "elapsed_seconds": 0.010751199995866045
     },
     {
       "group": "Graph atlas n<=7",
@@ -8973,7 +8973,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0016324999887729064
+      "elapsed_seconds": 0.010467300002346747
     },
     {
       "group": "Graph atlas n<=7",
@@ -9007,7 +9007,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0012264999968465418
+      "elapsed_seconds": 0.008060399995883927
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9041,7 +9041,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.005052599997725338
+      "elapsed_seconds": 0.009988300007535145
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9075,7 +9075,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.002789300007862039
+      "elapsed_seconds": 0.008820399991236627
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9109,7 +9109,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0013105999969411641
+      "elapsed_seconds": 0.012816899994504638
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9143,7 +9143,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0020244999905116856
+      "elapsed_seconds": 0.0106311999988975
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9177,7 +9177,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0008416999917244539
+      "elapsed_seconds": 0.012798399999155663
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9211,7 +9211,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.005055099987657741
+      "elapsed_seconds": 0.00841019999643322
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9245,7 +9245,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001828299995395355
+      "elapsed_seconds": 0.010308700002497062
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9279,7 +9279,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.003516600001603365
+      "elapsed_seconds": 0.011762099995394237
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9313,7 +9313,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.001268699998036027
+      "elapsed_seconds": 0.011948800005484372
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9347,7 +9347,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.003080099995713681
+      "elapsed_seconds": 0.009446700001717545
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9381,7 +9381,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.005337599999620579
+      "elapsed_seconds": 0.012414500000886619
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9415,7 +9415,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.002391899994108826
+      "elapsed_seconds": 0.00835769998957403
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9449,7 +9449,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0005262000049697235
+      "elapsed_seconds": 0.017412599991075695
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9483,7 +9483,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0018648000113898888
+      "elapsed_seconds": 0.01005040000018198
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9517,7 +9517,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0024895999958971515
+      "elapsed_seconds": 0.010160400008317083
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9551,7 +9551,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.004203899996355176
+      "elapsed_seconds": 0.00922809999610763
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9585,7 +9585,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0068365000042831525
+      "elapsed_seconds": 0.009848399990005419
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9619,7 +9619,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.004623100001481362
+      "elapsed_seconds": 0.009721299997181632
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9653,7 +9653,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0027960000006714836
+      "elapsed_seconds": 0.010267799996654503
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9661,17 +9661,17 @@
       "n": 11,
       "m": 13,
       "sizes": {
-        "c0": 6
+        "c0": 5
       },
       "refined_sizes": {
-        "c0": 6
+        "c0": 5
       },
-      "best_base": 6,
+      "best_base": 5,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 6,
+      "final": 5,
       "gains": {},
       "final_from": [
         "c0"
@@ -9687,7 +9687,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.007819199992809445
+      "elapsed_seconds": 0.013350900000659749
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9721,7 +9721,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0024502000014763325
+      "elapsed_seconds": 0.009970600003725849
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9755,7 +9755,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.003936299995984882
+      "elapsed_seconds": 0.009837199992034584
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9789,7 +9789,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.002726300008362159
+      "elapsed_seconds": 0.009984999996959232
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9823,7 +9823,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0012898999993922189
+      "elapsed_seconds": 0.01099429999885615
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9857,7 +9857,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0010967999987769872
+      "elapsed_seconds": 0.010762500009150244
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9891,7 +9891,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0011226999922655523
+      "elapsed_seconds": 0.013634899994940497
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9925,7 +9925,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.002520800000638701
+      "elapsed_seconds": 0.009556199991493486
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9959,7 +9959,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0026365999947302043
+      "elapsed_seconds": 0.008004799994523637
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -9993,7 +9993,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0025670000031823292
+      "elapsed_seconds": 0.010835499997483566
     },
     {
       "group": "Random general (exact, n<=12)",
@@ -10027,7 +10027,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.006233899999642745
+      "elapsed_seconds": 0.0098541000043042
     },
     {
       "group": "Crown graph K_{h,h} minus perfect matching (dense, near-regular)",
@@ -10061,7 +10061,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.004372499999590218
+      "elapsed_seconds": 0.019550199998775497
     },
     {
       "group": "Complete bipartite (dense)",
@@ -10095,7 +10095,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.002805099997203797
+      "elapsed_seconds": 0.019945299995015375
     },
     {
       "group": "Crown graph K_{h,h} minus perfect matching (dense, near-regular)",
@@ -10129,7 +10129,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.009531499992590398
+      "elapsed_seconds": 0.07133849999809172
     },
     {
       "group": "Complete bipartite (dense)",
@@ -10163,7 +10163,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.008605399998486973
+      "elapsed_seconds": 0.06896859999687877
     },
     {
       "group": "Double star + bridge (matching-heuristic stress)",
@@ -10171,17 +10171,17 @@
       "n": 52,
       "m": 51,
       "sizes": {
-        "c0": 26
+        "c0": 2
       },
       "refined_sizes": {
-        "c0": 26
+        "c0": 2
       },
-      "best_base": 26,
+      "best_base": 2,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 26,
+      "final": 2,
       "gains": {},
       "final_from": [
         "c0"
@@ -10197,7 +10197,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.025638699997216463
+      "elapsed_seconds": 0.012744899999233894
     },
     {
       "group": "Double star + bridge (matching-heuristic stress)",
@@ -10205,17 +10205,17 @@
       "n": 102,
       "m": 101,
       "sizes": {
-        "c0": 51
+        "c0": 2
       },
       "refined_sizes": {
-        "c0": 51
+        "c0": 2
       },
-      "best_base": 51,
+      "best_base": 2,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 51,
+      "final": 2,
       "gains": {},
       "final_from": [
         "c0"
@@ -10231,7 +10231,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.07879769999999553
+      "elapsed_seconds": 0.013674199988599867
     },
     {
       "group": "Random 3-regular (bounded-degree adversarial)",
@@ -10265,7 +10265,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04040270000405144
+      "elapsed_seconds": 0.01004379999358207
     },
     {
       "group": "Random 6-regular (bounded-degree adversarial)",
@@ -10299,7 +10299,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.057461000003968365
+      "elapsed_seconds": 0.00910660000226926
     },
     {
       "group": "Random 12-regular (bounded-degree adversarial)",
@@ -10307,17 +10307,17 @@
       "n": 50,
       "m": 300,
       "sizes": {
-        "c0": 41
+        "c0": 39
       },
       "refined_sizes": {
-        "c0": 41
+        "c0": 39
       },
-      "best_base": 41,
+      "best_base": 39,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 41,
+      "final": 39,
       "gains": {},
       "final_from": [
         "c0"
@@ -10333,7 +10333,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0525713000097312
+      "elapsed_seconds": 0.013455699998303317
     },
     {
       "group": "Random 3-regular (bounded-degree adversarial)",
@@ -10341,17 +10341,17 @@
       "n": 100,
       "m": 150,
       "sizes": {
-        "c0": 57
+        "c0": 56
       },
       "refined_sizes": {
-        "c0": 57
+        "c0": 56
       },
-      "best_base": 57,
+      "best_base": 56,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 57,
+      "final": 56,
       "gains": {},
       "final_from": [
         "c0"
@@ -10367,7 +10367,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.08786040000268258
+      "elapsed_seconds": 0.01726310000231024
     },
     {
       "group": "Random 6-regular (bounded-degree adversarial)",
@@ -10375,17 +10375,17 @@
       "n": 100,
       "m": 300,
       "sizes": {
-        "c0": 68
+        "c0": 67
       },
       "refined_sizes": {
-        "c0": 68
+        "c0": 67
       },
-      "best_base": 68,
+      "best_base": 67,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 68,
+      "final": 67,
       "gains": {},
       "final_from": [
         "c0"
@@ -10401,7 +10401,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04752799999550916
+      "elapsed_seconds": 0.025045699992915615
     },
     {
       "group": "Random 12-regular (bounded-degree adversarial)",
@@ -10435,285 +10435,13 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1152384000015445
+      "elapsed_seconds": 0.037062300005345605
     },
     {
       "group": "Random 3-regular (bounded-degree adversarial)",
       "name": "regular_n200_d3",
       "n": 200,
       "m": 300,
-      "sizes": {
-        "c0": 113
-      },
-      "refined_sizes": {
-        "c0": 113
-      },
-      "best_base": 113,
-      "winners": [
-        "c0"
-      ],
-      "sole_winner": "c0",
-      "final": 113,
-      "gains": {},
-      "final_from": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c5_rounds_improved": 0,
-      "c6_rounds_run": 0,
-      "c6_forced": 0,
-      "c6_lower_bound": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.3431700000073761
-    },
-    {
-      "group": "Random 6-regular (bounded-degree adversarial)",
-      "name": "regular_n200_d6",
-      "n": 200,
-      "m": 600,
-      "sizes": {
-        "c0": 136
-      },
-      "refined_sizes": {
-        "c0": 136
-      },
-      "best_base": 136,
-      "winners": [
-        "c0"
-      ],
-      "sole_winner": "c0",
-      "final": 136,
-      "gains": {},
-      "final_from": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c5_rounds_improved": 0,
-      "c6_rounds_run": 0,
-      "c6_forced": 0,
-      "c6_lower_bound": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.19872459999169223
-    },
-    {
-      "group": "Random 12-regular (bounded-degree adversarial)",
-      "name": "regular_n200_d12",
-      "n": 200,
-      "m": 1200,
-      "sizes": {
-        "c0": 155
-      },
-      "refined_sizes": {
-        "c0": 155
-      },
-      "best_base": 155,
-      "winners": [
-        "c0"
-      ],
-      "sole_winner": "c0",
-      "final": 155,
-      "gains": {},
-      "final_from": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c5_rounds_improved": 0,
-      "c6_rounds_run": 0,
-      "c6_forced": 0,
-      "c6_lower_bound": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.3176589999930002
-    },
-    {
-      "group": "Barabasi-Albert scale-free hub graph",
-      "name": "barabasi_albert_n50",
-      "n": 50,
-      "m": 141,
-      "sizes": {
-        "c0": 28
-      },
-      "refined_sizes": {
-        "c0": 28
-      },
-      "best_base": 28,
-      "winners": [
-        "c0"
-      ],
-      "sole_winner": "c0",
-      "final": 28,
-      "gains": {},
-      "final_from": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c5_rounds_improved": 0,
-      "c6_rounds_run": 0,
-      "c6_forced": 0,
-      "c6_lower_bound": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.037375799991423264
-    },
-    {
-      "group": "Barabasi-Albert scale-free hub graph",
-      "name": "barabasi_albert_n100",
-      "n": 100,
-      "m": 291,
-      "sizes": {
-        "c0": 61
-      },
-      "refined_sizes": {
-        "c0": 61
-      },
-      "best_base": 61,
-      "winners": [
-        "c0"
-      ],
-      "sole_winner": "c0",
-      "final": 61,
-      "gains": {},
-      "final_from": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c5_rounds_improved": 0,
-      "c6_rounds_run": 0,
-      "c6_forced": 0,
-      "c6_lower_bound": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.06061559999943711
-    },
-    {
-      "group": "Barabasi-Albert scale-free hub graph",
-      "name": "barabasi_albert_n200",
-      "n": 200,
-      "m": 591,
-      "sizes": {
-        "c0": 114
-      },
-      "refined_sizes": {
-        "c0": 114
-      },
-      "best_base": 114,
-      "winners": [
-        "c0"
-      ],
-      "sole_winner": "c0",
-      "final": 114,
-      "gains": {},
-      "final_from": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c5_rounds_improved": 0,
-      "c6_rounds_run": 0,
-      "c6_forced": 0,
-      "c6_lower_bound": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.14284469999256544
-    },
-    {
-      "group": "Sparse Erdos-Renyi, avg degree 4",
-      "name": "gnp_n50",
-      "n": 50,
-      "m": 104,
-      "sizes": {
-        "c0": 29
-      },
-      "refined_sizes": {
-        "c0": 29
-      },
-      "best_base": 29,
-      "winners": [
-        "c0"
-      ],
-      "sole_winner": "c0",
-      "final": 29,
-      "gains": {},
-      "final_from": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c5_rounds_improved": 0,
-      "c6_rounds_run": 0,
-      "c6_forced": 0,
-      "c6_lower_bound": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.023800099996151403
-    },
-    {
-      "group": "Sparse Erdos-Renyi, avg degree 4",
-      "name": "gnp_n100",
-      "n": 100,
-      "m": 197,
-      "sizes": {
-        "c0": 55
-      },
-      "refined_sizes": {
-        "c0": 55
-      },
-      "best_base": 55,
-      "winners": [
-        "c0"
-      ],
-      "sole_winner": "c0",
-      "final": 55,
-      "gains": {},
-      "final_from": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c5_rounds_improved": 0,
-      "c6_rounds_run": 0,
-      "c6_forced": 0,
-      "c6_lower_bound": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.09473939999588765
-    },
-    {
-      "group": "Sparse Erdos-Renyi, avg degree 4",
-      "name": "gnp_n200",
-      "n": 200,
-      "m": 399,
       "sizes": {
         "c0": 111
       },
@@ -10741,7 +10469,279 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.1879956999910064
+      "elapsed_seconds": 0.034890299997641705
+    },
+    {
+      "group": "Random 6-regular (bounded-degree adversarial)",
+      "name": "regular_n200_d6",
+      "n": 200,
+      "m": 600,
+      "sizes": {
+        "c0": 134
+      },
+      "refined_sizes": {
+        "c0": 134
+      },
+      "best_base": 134,
+      "winners": [
+        "c0"
+      ],
+      "sole_winner": "c0",
+      "final": 134,
+      "gains": {},
+      "final_from": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c5_rounds_improved": 0,
+      "c6_rounds_run": 0,
+      "c6_forced": 0,
+      "c6_lower_bound": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.052330299993627705
+    },
+    {
+      "group": "Random 12-regular (bounded-degree adversarial)",
+      "name": "regular_n200_d12",
+      "n": 200,
+      "m": 1200,
+      "sizes": {
+        "c0": 152
+      },
+      "refined_sizes": {
+        "c0": 152
+      },
+      "best_base": 152,
+      "winners": [
+        "c0"
+      ],
+      "sole_winner": "c0",
+      "final": 152,
+      "gains": {},
+      "final_from": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c5_rounds_improved": 0,
+      "c6_rounds_run": 0,
+      "c6_forced": 0,
+      "c6_lower_bound": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.07045189999917056
+    },
+    {
+      "group": "Barabasi-Albert scale-free hub graph",
+      "name": "barabasi_albert_n50",
+      "n": 50,
+      "m": 141,
+      "sizes": {
+        "c0": 27
+      },
+      "refined_sizes": {
+        "c0": 27
+      },
+      "best_base": 27,
+      "winners": [
+        "c0"
+      ],
+      "sole_winner": "c0",
+      "final": 27,
+      "gains": {},
+      "final_from": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c5_rounds_improved": 0,
+      "c6_rounds_run": 0,
+      "c6_forced": 0,
+      "c6_lower_bound": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.010536200003116392
+    },
+    {
+      "group": "Barabasi-Albert scale-free hub graph",
+      "name": "barabasi_albert_n100",
+      "n": 100,
+      "m": 291,
+      "sizes": {
+        "c0": 56
+      },
+      "refined_sizes": {
+        "c0": 56
+      },
+      "best_base": 56,
+      "winners": [
+        "c0"
+      ],
+      "sole_winner": "c0",
+      "final": 56,
+      "gains": {},
+      "final_from": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c5_rounds_improved": 0,
+      "c6_rounds_run": 0,
+      "c6_forced": 0,
+      "c6_lower_bound": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.02583910000976175
+    },
+    {
+      "group": "Barabasi-Albert scale-free hub graph",
+      "name": "barabasi_albert_n200",
+      "n": 200,
+      "m": 591,
+      "sizes": {
+        "c0": 100
+      },
+      "refined_sizes": {
+        "c0": 100
+      },
+      "best_base": 100,
+      "winners": [
+        "c0"
+      ],
+      "sole_winner": "c0",
+      "final": 100,
+      "gains": {},
+      "final_from": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c5_rounds_improved": 0,
+      "c6_rounds_run": 0,
+      "c6_forced": 0,
+      "c6_lower_bound": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.05244450000463985
+    },
+    {
+      "group": "Sparse Erdos-Renyi, avg degree 4",
+      "name": "gnp_n50",
+      "n": 50,
+      "m": 104,
+      "sizes": {
+        "c0": 27
+      },
+      "refined_sizes": {
+        "c0": 27
+      },
+      "best_base": 27,
+      "winners": [
+        "c0"
+      ],
+      "sole_winner": "c0",
+      "final": 27,
+      "gains": {},
+      "final_from": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c5_rounds_improved": 0,
+      "c6_rounds_run": 0,
+      "c6_forced": 0,
+      "c6_lower_bound": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.010375700003351085
+    },
+    {
+      "group": "Sparse Erdos-Renyi, avg degree 4",
+      "name": "gnp_n100",
+      "n": 100,
+      "m": 197,
+      "sizes": {
+        "c0": 50
+      },
+      "refined_sizes": {
+        "c0": 50
+      },
+      "best_base": 50,
+      "winners": [
+        "c0"
+      ],
+      "sole_winner": "c0",
+      "final": 50,
+      "gains": {},
+      "final_from": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c5_rounds_improved": 0,
+      "c6_rounds_run": 0,
+      "c6_forced": 0,
+      "c6_lower_bound": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.014509500004351139
+    },
+    {
+      "group": "Sparse Erdos-Renyi, avg degree 4",
+      "name": "gnp_n200",
+      "n": 200,
+      "m": 399,
+      "sizes": {
+        "c0": 102
+      },
+      "refined_sizes": {
+        "c0": 102
+      },
+      "best_base": 102,
+      "winners": [
+        "c0"
+      ],
+      "sole_winner": "c0",
+      "final": 102,
+      "gains": {},
+      "final_from": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c5_rounds_improved": 0,
+      "c6_rounds_run": 0,
+      "c6_forced": 0,
+      "c6_lower_bound": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.03946820000419393
     },
     {
       "group": "Watts-Strogatz small-world",
@@ -10749,17 +10749,17 @@
       "n": 50,
       "m": 150,
       "sizes": {
-        "c0": 37
+        "c0": 36
       },
       "refined_sizes": {
-        "c0": 37
+        "c0": 36
       },
-      "best_base": 37,
+      "best_base": 36,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 37,
+      "final": 36,
       "gains": {},
       "final_from": [
         "c0"
@@ -10775,7 +10775,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03610189999744762
+      "elapsed_seconds": 0.009101399991777726
     },
     {
       "group": "Watts-Strogatz small-world",
@@ -10783,17 +10783,17 @@
       "n": 100,
       "m": 300,
       "sizes": {
-        "c0": 73
+        "c0": 71
       },
       "refined_sizes": {
-        "c0": 73
+        "c0": 71
       },
-      "best_base": 73,
+      "best_base": 71,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 73,
+      "final": 71,
       "gains": {},
       "final_from": [
         "c0"
@@ -10809,7 +10809,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.13921039999695495
+      "elapsed_seconds": 0.024979800000437535
     },
     {
       "group": "Watts-Strogatz small-world",
@@ -10817,17 +10817,17 @@
       "n": 200,
       "m": 600,
       "sizes": {
-        "c0": 145
+        "c0": 142
       },
       "refined_sizes": {
-        "c0": 145
+        "c0": 142
       },
-      "best_base": 145,
+      "best_base": 142,
       "winners": [
         "c0"
       ],
       "sole_winner": "c0",
-      "final": 145,
+      "final": 142,
       "gains": {},
       "final_from": [
         "c0"
@@ -10843,8 +10843,8 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.20541590001084842
+      "elapsed_seconds": 0.060217499994905666
     }
   ],
-  "elapsed_seconds": 3.8834547996520996
+  "elapsed_seconds": 5.747227907180786
 }

@@ -52,7 +52,12 @@ def _version_tuple(v: str) -> tuple[int, ...]:
 
 
 def _package_version(package_dir: Path) -> str:
-    """Version of the imported varela: VERSION of the clone's setup.py, else the installed metadata."""
+    """Version of the imported varela: version.py, setup.py VERSION, else installed metadata."""
+    version_py = package_dir / "version.py"
+    if version_py.is_file():
+        match = re.search(r'^__version__\s*=\s*"([^"]+)"', version_py.read_text(encoding="utf-8"), re.M)
+        if match:
+            return match.group(1)
     setup_py = package_dir.parent / "setup.py"
     if package_dir.parent == _REPO_ROOT and setup_py.is_file():
         match = re.search(r'^VERSION\s*=\s*"([^"]+)"', setup_py.read_text(encoding="utf-8"), re.M)
@@ -85,9 +90,9 @@ def _select_varela() -> None:
                  "or run the scripts from a clone of the repository (the repository copy is then used).")
     try:
         from varela.algorithm import find_vertex_cover  # noqa: F401
-    except ImportError:  # pragma: no cover
-        sys.exit(f"car/: the varela imported from {Path(varela.__file__).parent} has no "
-                 "varela.algorithm.find_vertex_cover; update it, or run the scripts from a clone of the repository.")
+    except ImportError as error:  # pragma: no cover
+        sys.exit(f"car/: varela.algorithm.find_vertex_cover could not be imported from "
+                 f"{Path(varela.__file__).parent} ({error}); update it, or run the scripts from a clone of the repository.")
 
 
 _select_varela()

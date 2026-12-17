@@ -51,6 +51,11 @@ EXPERIMENTS = {
         "quick": ["--quick", "--max-n", "1000"],
         "medium": ["--medium", "--max-n", "200"],
     },
+    "near_bipartite": {
+        "script": "car_near_bipartite.py", "output": "car_near_bipartite.json",
+        "quick": ["--quick", "--max-n", "1000"],
+        "medium": ["--medium", "--max-n", "200"],
+    },
     "tripartite": {
         "script": "car_tripartite.py", "output": "car_tripartite.json",
         "quick": ["--quick", "--max-n", "300", "--ilp-time", "5"],

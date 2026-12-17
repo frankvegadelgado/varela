@@ -18,7 +18,7 @@
       "certified_two_minus_epsilon": 0,
       "max_ratio_bound_n": 2.0,
       "total_c0_gain": 0,
-      "seconds": 0.037355699998443015
+      "seconds": 0.3990994000050705
     },
     "crown graphs": {
       "instances": 3,
@@ -27,7 +27,7 @@
       "certified_two_minus_epsilon": 0,
       "max_ratio_bound_n": 2.0,
       "total_c0_gain": 0,
-      "seconds": 0.04070729999511968
+      "seconds": 0.40280039999925066
     },
     "even cycles": {
       "instances": 3,
@@ -36,7 +36,7 @@
       "certified_two_minus_epsilon": 0,
       "max_ratio_bound_n": 2.0,
       "total_c0_gain": 0,
-      "seconds": 1.077735400001984
+      "seconds": 0.054275000002235174
     },
     "grids": {
       "instances": 3,
@@ -45,7 +45,7 @@
       "certified_two_minus_epsilon": 0,
       "max_ratio_bound_n": 2.0,
       "total_c0_gain": 0,
-      "seconds": 0.28629890001320746
+      "seconds": 0.06779579998692498
     },
     "hypercubes": {
       "instances": 5,
@@ -54,7 +54,7 @@
       "certified_two_minus_epsilon": 0,
       "max_ratio_bound_n": 2.0,
       "total_c0_gain": 0,
-      "seconds": 0.027232300024479628
+      "seconds": 0.07881120000092778
     },
     "paths": {
       "instances": 3,
@@ -63,7 +63,7 @@
       "certified_two_minus_epsilon": 0,
       "max_ratio_bound_n": 2.0,
       "total_c0_gain": 0,
-      "seconds": 1.1581181999936234
+      "seconds": 0.053297699996619485
     },
     "random dense bipartite": {
       "instances": 2,
@@ -72,25 +72,25 @@
       "certified_two_minus_epsilon": 0,
       "max_ratio_bound_n": 2.0,
       "total_c0_gain": 0,
-      "seconds": 0.013717900015763007
+      "seconds": 0.03547380000236444
     },
     "random sparse bipartite": {
       "instances": 3,
-      "optimal": 1,
-      "max_ratio": 1.0434782608695652,
+      "optimal": 3,
+      "max_ratio": 1.0,
       "certified_two_minus_epsilon": 0,
       "max_ratio_bound_n": 2.0,
       "total_c0_gain": 0,
-      "seconds": 0.0807628000038676
+      "seconds": 0.058512900010100566
     },
     "ALL": {
       "instances": 25,
-      "optimal": 23,
-      "max_ratio": 1.0434782608695652,
+      "optimal": 25,
+      "max_ratio": 1.0,
       "certified_two_minus_epsilon": 0,
       "max_ratio_bound_n": 2.0,
       "total_c0_gain": 0,
-      "seconds": 2.721928500046488
+      "seconds": 1.1500662000034936
     }
   },
   "rows": [
@@ -112,7 +112,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 25,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.15841370000271127
+      "elapsed_seconds": 0.011505100002977997
     },
     {
       "group": "even cycles",
@@ -132,7 +132,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 25,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.0842617999878712
+      "elapsed_seconds": 0.011410299994167872
     },
     {
       "group": "grids",
@@ -152,7 +152,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 24,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.015780500005348586
+      "elapsed_seconds": 0.011844099994050339
     },
     {
       "group": "complete bipartite",
@@ -172,7 +172,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 25,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.002693600006750785
+      "elapsed_seconds": 0.019742499993299134
     },
     {
       "group": "crown graphs",
@@ -192,7 +192,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 25,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.0034296999947400764
+      "elapsed_seconds": 0.019567499999538995
     },
     {
       "group": "random sparse bipartite",
@@ -212,7 +212,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 25,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.011410400009481236
+      "elapsed_seconds": 0.010811200001626275
     },
     {
       "group": "random dense bipartite",
@@ -232,7 +232,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 25,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.005406100011896342
+      "elapsed_seconds": 0.008925800008000806
     },
     {
       "group": "paths",
@@ -252,7 +252,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 50,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.3326750999985961
+      "elapsed_seconds": 0.012456500000553206
     },
     {
       "group": "even cycles",
@@ -272,7 +272,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 50,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.32822480000322685
+      "elapsed_seconds": 0.012559300012071617
     },
     {
       "group": "grids",
@@ -292,7 +292,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 50,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.060369400001945905
+      "elapsed_seconds": 0.015086100000189617
     },
     {
       "group": "complete bipartite",
@@ -312,7 +312,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 50,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.008372099997359328
+      "elapsed_seconds": 0.07001710000622552
     },
     {
       "group": "crown graphs",
@@ -332,7 +332,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 50,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.008279800007585436
+      "elapsed_seconds": 0.07361659999878611
     },
     {
       "group": "random sparse bipartite",
@@ -341,18 +341,18 @@
       "m": 153,
       "tau": 46,
       "sizes": {
-        "c0": 48
+        "c0": 46
       },
-      "final": 48,
-      "ratio": 1.0434782608695652,
-      "optimal": false,
+      "final": 46,
+      "ratio": 1.0,
+      "optimal": true,
       "c0_gain": 0,
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
       "lower_bound": 46,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.024519499987945892
+      "elapsed_seconds": 0.013533899997128174
     },
     {
       "group": "random dense bipartite",
@@ -372,7 +372,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 50,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.008311800003866665
+      "elapsed_seconds": 0.026547999994363636
     },
     {
       "group": "paths",
@@ -392,7 +392,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 100,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.667029399992316
+      "elapsed_seconds": 0.029336099993088283
     },
     {
       "group": "even cycles",
@@ -412,7 +412,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 100,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.665248800010886
+      "elapsed_seconds": 0.030305399995995685
     },
     {
       "group": "grids",
@@ -432,7 +432,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 98,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.21014900000591297
+      "elapsed_seconds": 0.04086559999268502
     },
     {
       "group": "complete bipartite",
@@ -452,7 +452,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 100,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.026289999994332902
+      "elapsed_seconds": 0.30933980000554584
     },
     {
       "group": "crown graphs",
@@ -472,7 +472,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 100,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.02899779999279417
+      "elapsed_seconds": 0.30961630000092555
     },
     {
       "group": "random sparse bipartite",
@@ -481,18 +481,18 @@
       "m": 304,
       "tau": 94,
       "sizes": {
-        "c0": 95
+        "c0": 94
       },
-      "final": 95,
-      "ratio": 1.0106382978723405,
-      "optimal": false,
+      "final": 94,
+      "ratio": 1.0,
+      "optimal": true,
       "c0_gain": 0,
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
       "lower_bound": 94,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.04483290000644047
+      "elapsed_seconds": 0.03416780001134612
     },
     {
       "group": "hypercubes",
@@ -512,7 +512,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 4,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.0013697000104002655
+      "elapsed_seconds": 0.0106511999911163
     },
     {
       "group": "hypercubes",
@@ -532,7 +532,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 8,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.001414899990777485
+      "elapsed_seconds": 0.010494100002688356
     },
     {
       "group": "hypercubes",
@@ -552,7 +552,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 16,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.0028202000103192404
+      "elapsed_seconds": 0.010104100001626648
     },
     {
       "group": "hypercubes",
@@ -572,7 +572,7 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 32,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.006369700000504963
+      "elapsed_seconds": 0.013339600001927465
     },
     {
       "group": "hypercubes",
@@ -592,8 +592,8 @@
       "ratio_bound_n": 2.0,
       "lower_bound": 64,
       "ratio_upper_bound": 1.0,
-      "elapsed_seconds": 0.015257800012477674
+      "elapsed_seconds": 0.034222200003569014
     }
   ],
-  "elapsed_seconds": 3.562974691390991
+  "elapsed_seconds": 2.020859956741333
 }
