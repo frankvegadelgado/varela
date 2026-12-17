@@ -49,13 +49,13 @@ from collections import Counter
 import networkx as nx
 
 import car_common as cc
-from varela.algorithm import CANDIDATE_NAMES, FINAL_NAME, final_candidates
+from car_common import CANDIDATE_NAMES, FINAL_NAME, final_candidates
 
 SEED = cc.SEED
 DEFAULT_DEGREES = (3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 32, 48, 64)
 DEFAULT_SIZES = (200, 1000, 5000)
 FAMILIES = ("general", "bipartite")
-PRE_FINAL = [k for k in CANDIDATE_NAMES if k != FINAL_NAME]  # c0..c6
+PRE_FINAL = [k for k in CANDIDATE_NAMES if k != FINAL_NAME] or [FINAL_NAME]
 
 
 # ----------------------------------------------------------------------------

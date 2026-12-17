@@ -105,7 +105,7 @@ import networkx as nx
 
 import car_common as cc
 import car_yes_instances as kr
-from varela.algorithm import CANDIDATE_NAMES, FINAL_NAME, final_candidates
+from car_common import CANDIDATE_NAMES, FINAL_NAME, final_candidates
 
 SEED = 20261013
 NAMES = list(CANDIDATE_NAMES)  # c0..c7

@@ -1,0 +1,17 @@
+group,instances,strategy,name,wins_or_improved,sole_wins,rate,total_gain,final_source
+"Barabasi-Albert scale-free hub graph",3,c0,"varela.algorithm.find_vertex_cover",3,3,1.0000,,3
+"Bipartite obstruction (exact)",1,c0,"varela.algorithm.find_vertex_cover",1,1,1.0000,,1
+"Complete bipartite (dense)",2,c0,"varela.algorithm.find_vertex_cover",2,2,1.0000,,2
+"Crown graph K_{h,h} minus perfect matching (dense, near-regular)",2,c0,"varela.algorithm.find_vertex_cover",2,2,1.0000,,2
+"Double star + bridge (matching-heuristic stress)",2,c0,"varela.algorithm.find_vertex_cover",2,2,1.0000,,2
+"Graph atlas n<=7",202,c0,"varela.algorithm.find_vertex_cover",202,202,1.0000,,202
+"Grids, bipartite (exact)",16,c0,"varela.algorithm.find_vertex_cover",16,16,1.0000,,16
+"Random 12-regular (bounded-degree adversarial)",3,c0,"varela.algorithm.find_vertex_cover",3,3,1.0000,,3
+"Random 3-regular (bounded-degree adversarial)",3,c0,"varela.algorithm.find_vertex_cover",3,3,1.0000,,3
+"Random 6-regular (bounded-degree adversarial)",3,c0,"varela.algorithm.find_vertex_cover",3,3,1.0000,,3
+"Random bipartite (exact)",25,c0,"varela.algorithm.find_vertex_cover",25,25,1.0000,,25
+"Random general (exact, n<=12)",30,c0,"varela.algorithm.find_vertex_cover",30,30,1.0000,,30
+"Relabel / order stress (exact)",12,c0,"varela.algorithm.find_vertex_cover",12,12,1.0000,,12
+"Sparse Erdos-Renyi, avg degree 4",3,c0,"varela.algorithm.find_vertex_cover",3,3,1.0000,,3
+"Watts-Strogatz small-world",3,c0,"varela.algorithm.find_vertex_cover",3,3,1.0000,,3
+"ALL",310,c0,"varela.algorithm.find_vertex_cover",310,310,1.0000,,310

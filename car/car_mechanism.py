@@ -104,7 +104,7 @@ import networkx as nx
 
 import car_common as cc
 import car_yes_instances as kr
-from varela import algorithm as A
+import car_common as A  # the Varela interface (candidates, final_candidates) lives in car_common
 
 SEED = 20261010
 NAMES = list(A.CANDIDATE_NAMES)

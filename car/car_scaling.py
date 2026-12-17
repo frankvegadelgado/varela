@@ -11,15 +11,15 @@ cache effects), b = 2 quadratic time. The script reports, per family:
 * the slope b over all sizes, and over the larger half of the sizes, with R^2;
 * the time per element, microseconds per (n + m), at every size;
 * the doubling ratios t(2s) / t(s) (2 for a linear algorithm, 4 for quadratic);
-* the same slope for every step of find_vertex_cover separately (reduction to
-  maximum degree 3, bipartite covers by Hopcroft-Karp and Koenig, lifting back,
-  pruning, and the rest), so the step that grows fastest is visible.
+* the same slope for every step of find_vertex_cover separately (the CP-SAT model
+  built and solved by vertex_cover_ortools, and the rest), so the step that grows
+  fastest is visible.
 
 Measuring the steps separately
 ------------------------------
 The breakdown wraps the functions that find_vertex_cover calls (results are
-unchanged; only time is recorded). Everything not wrapped (cleaning the graph,
-the coloring, the pairings, building the uncovered edges) is "rest". The
+unchanged; only time is recorded). Everything not wrapped (cleaning the graph)
+is "rest". The
 breakdown run is a second call on the same graph; the headline total is the
 first, unwrapped call. Use --no-breakdown to skip it.
 
@@ -78,7 +78,7 @@ FAMILIES: dict[str, str] = {
     "tf4": "Random triangle-free process, avg degree 4",
 }
 
-PIECES = ("reduce", "bipartite", "lift", "prune", "rest")
+PIECES = ("solve", "rest")
 
 
 # ----------------------------------------------------------------------------
@@ -162,11 +162,8 @@ def install() -> None:
     global _installed
     if _installed:
         return
-    from varela import algorithm, multisplit
-    multisplit.reduce_to_degree_three = _timed("reduce", multisplit.reduce_to_degree_three)
-    algorithm._cover_bipartite = _timed("bipartite", algorithm._cover_bipartite)
-    multisplit.lift_vertex_cover = _timed("lift", multisplit.lift_vertex_cover)
-    algorithm._prune = _timed("prune", algorithm._prune)
+    from varela import algorithm
+    algorithm.vertex_cover_ortools = _timed("solve", algorithm.vertex_cover_ortools)
     _installed = True
 
 

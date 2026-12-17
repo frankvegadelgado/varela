@@ -80,14 +80,14 @@ def _select_varela() -> None:
     found = _package_version(Path(varela.__file__).resolve().parent)
     if _version_tuple(found) < _version_tuple(REQUIRED_VERSION):
         sys.exit(f"car/: varela {found} was imported from {Path(varela.__file__).parent}, "
-                 f"but these scripts need varela >= {REQUIRED_VERSION} (reduction to maximum degree 3 and color-class pairings).\n"
+                 f"but these scripts need varela >= {REQUIRED_VERSION}.\n"
                  f"    pip install --upgrade varela=={REQUIRED_VERSION}\n"
                  "or run the scripts from a clone of the repository (the repository copy is then used).")
     try:
-        from varela import reduction  # noqa: F401
+        from varela.algorithm import find_vertex_cover  # noqa: F401
     except ImportError:  # pragma: no cover
-        sys.exit(f"car/: the varela imported from {Path(varela.__file__).parent} has no reduction module; "
-                 "update it, or run the scripts from a clone of the repository.")
+        sys.exit(f"car/: the varela imported from {Path(varela.__file__).parent} has no "
+                 "varela.algorithm.find_vertex_cover; update it, or run the scripts from a clone of the repository.")
 
 
 _select_varela()
@@ -97,6 +97,34 @@ VARELA_SOURCE = "repository" if Path(VARELA_PATH).parent == _REPO_ROOT else "ins
 __version__ = _package_version(Path(VARELA_PATH))
 if multiprocessing.current_process().name == "MainProcess":  # not again in the time-limit workers
     print(f"[car] varela ({VARELA_SOURCE}: {VARELA_PATH})", file=sys.stderr, flush=True)
+
+# ----------------------------------------------------------------------------
+# The Varela interface used by every car script.
+# ----------------------------------------------------------------------------
+# ``varela.algorithm.find_vertex_cover`` is the only solver of the package, so the
+# scripts see a single candidate, ``c0``, which is also the final cover. The names
+# below keep the interface the scripts were written against (a dictionary of
+# candidates, a final candidate, an ``info`` dictionary of diagnostics); the
+# diagnostics of the former multi-candidate algorithm are not produced and the
+# scripts read them with defaults.
+FINAL_NAME = "c0"
+CANDIDATE_NAMES = {FINAL_NAME: "varela.algorithm.find_vertex_cover"}
+BASE_NAMES = (FINAL_NAME,)
+IMPROVER_NAMES: tuple = ()
+
+
+def final_candidates(G, info=None, return_refined=False, **_ignored):
+    """Cover of ``G`` from ``varela.algorithm.find_vertex_cover``, as ``{FINAL_NAME: cover}``.
+
+    With ``return_refined=True`` the pair ``(candidates, refined)`` is returned, both being
+    the same single-candidate dictionary. ``info`` is accepted for compatibility and left
+    unchanged. Isolated vertices and self-loops are ignored by the solver, as before.
+    """
+    from varela.algorithm import find_vertex_cover
+    cover = set(find_vertex_cover(G))
+    candidates = {FINAL_NAME: cover}
+    return (candidates, dict(candidates)) if return_refined else candidates
+
 
 SEED = 20260627
 SUB2_TARGET = 7.0 / 4.0  # reference threshold reported by car_ratio.py

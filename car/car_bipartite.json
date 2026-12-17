@@ -1,0 +1,599 @@
+{
+  "varela_version": "0.3.3",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "networkx": "3.7",
+    "varela_source": "repository",
+    "varela_path": "D:\\Work\\NP\\varela\\varela"
+  },
+  "seed": 20260311,
+  "max_n": 200,
+  "skipped_instances": [],
+  "summary": {
+    "complete bipartite": {
+      "instances": 3,
+      "optimal": 3,
+      "max_ratio": 1.0,
+      "certified_two_minus_epsilon": 0,
+      "max_ratio_bound_n": 2.0,
+      "total_c0_gain": 0,
+      "seconds": 0.037355699998443015
+    },
+    "crown graphs": {
+      "instances": 3,
+      "optimal": 3,
+      "max_ratio": 1.0,
+      "certified_two_minus_epsilon": 0,
+      "max_ratio_bound_n": 2.0,
+      "total_c0_gain": 0,
+      "seconds": 0.04070729999511968
+    },
+    "even cycles": {
+      "instances": 3,
+      "optimal": 3,
+      "max_ratio": 1.0,
+      "certified_two_minus_epsilon": 0,
+      "max_ratio_bound_n": 2.0,
+      "total_c0_gain": 0,
+      "seconds": 1.077735400001984
+    },
+    "grids": {
+      "instances": 3,
+      "optimal": 3,
+      "max_ratio": 1.0,
+      "certified_two_minus_epsilon": 0,
+      "max_ratio_bound_n": 2.0,
+      "total_c0_gain": 0,
+      "seconds": 0.28629890001320746
+    },
+    "hypercubes": {
+      "instances": 5,
+      "optimal": 5,
+      "max_ratio": 1.0,
+      "certified_two_minus_epsilon": 0,
+      "max_ratio_bound_n": 2.0,
+      "total_c0_gain": 0,
+      "seconds": 0.027232300024479628
+    },
+    "paths": {
+      "instances": 3,
+      "optimal": 3,
+      "max_ratio": 1.0,
+      "certified_two_minus_epsilon": 0,
+      "max_ratio_bound_n": 2.0,
+      "total_c0_gain": 0,
+      "seconds": 1.1581181999936234
+    },
+    "random dense bipartite": {
+      "instances": 2,
+      "optimal": 2,
+      "max_ratio": 1.0,
+      "certified_two_minus_epsilon": 0,
+      "max_ratio_bound_n": 2.0,
+      "total_c0_gain": 0,
+      "seconds": 0.013717900015763007
+    },
+    "random sparse bipartite": {
+      "instances": 3,
+      "optimal": 1,
+      "max_ratio": 1.0434782608695652,
+      "certified_two_minus_epsilon": 0,
+      "max_ratio_bound_n": 2.0,
+      "total_c0_gain": 0,
+      "seconds": 0.0807628000038676
+    },
+    "ALL": {
+      "instances": 25,
+      "optimal": 23,
+      "max_ratio": 1.0434782608695652,
+      "certified_two_minus_epsilon": 0,
+      "max_ratio_bound_n": 2.0,
+      "total_c0_gain": 0,
+      "seconds": 2.721928500046488
+    }
+  },
+  "rows": [
+    {
+      "group": "paths",
+      "name": "path_50",
+      "n": 50,
+      "m": 49,
+      "tau": 25,
+      "sizes": {
+        "c0": 25
+      },
+      "final": 25,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 25,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.15841370000271127
+    },
+    {
+      "group": "even cycles",
+      "name": "cycle_50",
+      "n": 50,
+      "m": 50,
+      "tau": 25,
+      "sizes": {
+        "c0": 25
+      },
+      "final": 25,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 25,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.0842617999878712
+    },
+    {
+      "group": "grids",
+      "name": "grid_7x7",
+      "n": 49,
+      "m": 84,
+      "tau": 24,
+      "sizes": {
+        "c0": 24
+      },
+      "final": 24,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 24,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.015780500005348586
+    },
+    {
+      "group": "complete bipartite",
+      "name": "complete_bipartite_25",
+      "n": 50,
+      "m": 625,
+      "tau": 25,
+      "sizes": {
+        "c0": 25
+      },
+      "final": 25,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 25,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.002693600006750785
+    },
+    {
+      "group": "crown graphs",
+      "name": "crown_25",
+      "n": 50,
+      "m": 600,
+      "tau": 25,
+      "sizes": {
+        "c0": 25
+      },
+      "final": 25,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 25,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.0034296999947400764
+    },
+    {
+      "group": "random sparse bipartite",
+      "name": "random_sparse_50_0",
+      "n": 50,
+      "m": 75,
+      "tau": 25,
+      "sizes": {
+        "c0": 25
+      },
+      "final": 25,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 25,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.011410400009481236
+    },
+    {
+      "group": "random dense bipartite",
+      "name": "random_dense_50_0",
+      "n": 50,
+      "m": 146,
+      "tau": 25,
+      "sizes": {
+        "c0": 25
+      },
+      "final": 25,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 25,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.005406100011896342
+    },
+    {
+      "group": "paths",
+      "name": "path_100",
+      "n": 100,
+      "m": 99,
+      "tau": 50,
+      "sizes": {
+        "c0": 50
+      },
+      "final": 50,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 50,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.3326750999985961
+    },
+    {
+      "group": "even cycles",
+      "name": "cycle_100",
+      "n": 100,
+      "m": 100,
+      "tau": 50,
+      "sizes": {
+        "c0": 50
+      },
+      "final": 50,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 50,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.32822480000322685
+    },
+    {
+      "group": "grids",
+      "name": "grid_10x10",
+      "n": 100,
+      "m": 180,
+      "tau": 50,
+      "sizes": {
+        "c0": 50
+      },
+      "final": 50,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 50,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.060369400001945905
+    },
+    {
+      "group": "complete bipartite",
+      "name": "complete_bipartite_50",
+      "n": 100,
+      "m": 2500,
+      "tau": 50,
+      "sizes": {
+        "c0": 50
+      },
+      "final": 50,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 50,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.008372099997359328
+    },
+    {
+      "group": "crown graphs",
+      "name": "crown_50",
+      "n": 100,
+      "m": 2450,
+      "tau": 50,
+      "sizes": {
+        "c0": 50
+      },
+      "final": 50,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 50,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.008279800007585436
+    },
+    {
+      "group": "random sparse bipartite",
+      "name": "random_sparse_100_0",
+      "n": 97,
+      "m": 153,
+      "tau": 46,
+      "sizes": {
+        "c0": 48
+      },
+      "final": 48,
+      "ratio": 1.0434782608695652,
+      "optimal": false,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 46,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.024519499987945892
+    },
+    {
+      "group": "random dense bipartite",
+      "name": "random_dense_100_0",
+      "n": 100,
+      "m": 648,
+      "tau": 50,
+      "sizes": {
+        "c0": 50
+      },
+      "final": 50,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 50,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.008311800003866665
+    },
+    {
+      "group": "paths",
+      "name": "path_200",
+      "n": 200,
+      "m": 199,
+      "tau": 100,
+      "sizes": {
+        "c0": 100
+      },
+      "final": 100,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 100,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.667029399992316
+    },
+    {
+      "group": "even cycles",
+      "name": "cycle_200",
+      "n": 200,
+      "m": 200,
+      "tau": 100,
+      "sizes": {
+        "c0": 100
+      },
+      "final": 100,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 100,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.665248800010886
+    },
+    {
+      "group": "grids",
+      "name": "grid_14x14",
+      "n": 196,
+      "m": 364,
+      "tau": 98,
+      "sizes": {
+        "c0": 98
+      },
+      "final": 98,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 98,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.21014900000591297
+    },
+    {
+      "group": "complete bipartite",
+      "name": "complete_bipartite_100",
+      "n": 200,
+      "m": 10000,
+      "tau": 100,
+      "sizes": {
+        "c0": 100
+      },
+      "final": 100,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 100,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.026289999994332902
+    },
+    {
+      "group": "crown graphs",
+      "name": "crown_100",
+      "n": 200,
+      "m": 9900,
+      "tau": 100,
+      "sizes": {
+        "c0": 100
+      },
+      "final": 100,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 100,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.02899779999279417
+    },
+    {
+      "group": "random sparse bipartite",
+      "name": "random_sparse_200_0",
+      "n": 190,
+      "m": 304,
+      "tau": 94,
+      "sizes": {
+        "c0": 95
+      },
+      "final": 95,
+      "ratio": 1.0106382978723405,
+      "optimal": false,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 94,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.04483290000644047
+    },
+    {
+      "group": "hypercubes",
+      "name": "hypercube_3",
+      "n": 8,
+      "m": 12,
+      "tau": 4,
+      "sizes": {
+        "c0": 4
+      },
+      "final": 4,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 4,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.0013697000104002655
+    },
+    {
+      "group": "hypercubes",
+      "name": "hypercube_4",
+      "n": 16,
+      "m": 32,
+      "tau": 8,
+      "sizes": {
+        "c0": 8
+      },
+      "final": 8,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 8,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.001414899990777485
+    },
+    {
+      "group": "hypercubes",
+      "name": "hypercube_5",
+      "n": 32,
+      "m": 80,
+      "tau": 16,
+      "sizes": {
+        "c0": 16
+      },
+      "final": 16,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 16,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.0028202000103192404
+    },
+    {
+      "group": "hypercubes",
+      "name": "hypercube_6",
+      "n": 64,
+      "m": 192,
+      "tau": 32,
+      "sizes": {
+        "c0": 32
+      },
+      "final": 32,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 32,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.006369700000504963
+    },
+    {
+      "group": "hypercubes",
+      "name": "hypercube_7",
+      "n": 128,
+      "m": 448,
+      "tau": 64,
+      "sizes": {
+        "c0": 64
+      },
+      "final": 64,
+      "ratio": 1.0,
+      "optimal": true,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "lower_bound": 64,
+      "ratio_upper_bound": 1.0,
+      "elapsed_seconds": 0.015257800012477674
+    }
+  ],
+  "elapsed_seconds": 3.562974691390991
+}

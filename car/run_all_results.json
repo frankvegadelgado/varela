@@ -1,0 +1,192 @@
+{
+  "profile": "medium",
+  "per_instance_timeout_seconds": 120.0,
+  "started_unix": 1797542782.5760896,
+  "elapsed_seconds": 262.12888193130493,
+  "python": "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "records": [
+    {
+      "name": "ratio",
+      "status": "ok",
+      "seconds": 7.739749193191528,
+      "command": [
+        "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Work\\NP\\varela\\car\\car_ratio.py",
+        "--quick",
+        "--max-n",
+        "200",
+        "--timeout",
+        "120.0"
+      ],
+      "output": "car_ratio.json",
+      "output_exists": true
+    },
+    {
+      "name": "scaling",
+      "status": "ok",
+      "seconds": 6.571991205215454,
+      "command": [
+        "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Work\\NP\\varela\\car\\car_scaling.py",
+        "--quick",
+        "--min-n",
+        "50",
+        "--max-n",
+        "200",
+        "--reps",
+        "1",
+        "--no-breakdown",
+        "--timeout",
+        "120.0"
+      ],
+      "output": "car_scaling.json",
+      "output_exists": true
+    },
+    {
+      "name": "strategies",
+      "status": "ok",
+      "seconds": 4.678516149520874,
+      "command": [
+        "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Work\\NP\\varela\\car\\car_strategies.py",
+        "--quick",
+        "--max-n",
+        "200",
+        "--timeout",
+        "120.0"
+      ],
+      "output": "car_strategies.json",
+      "output_exists": true
+    },
+    {
+      "name": "regular",
+      "status": "ok",
+      "seconds": 3.324206590652466,
+      "command": [
+        "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Work\\NP\\varela\\car\\car_regular.py",
+        "--sizes",
+        "50",
+        "100",
+        "200",
+        "--degrees",
+        "3",
+        "4",
+        "6",
+        "8",
+        "--reps",
+        "1",
+        "--exact-n",
+        "0",
+        "--timeout",
+        "120.0"
+      ],
+      "output": "car_regular.json",
+      "output_exists": true
+    },
+    {
+      "name": "bipartite",
+      "status": "ok",
+      "seconds": 4.2912917137146,
+      "command": [
+        "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Work\\NP\\varela\\car\\car_bipartite.py",
+        "--medium",
+        "--max-n",
+        "200",
+        "--timeout",
+        "120.0"
+      ],
+      "output": "car_bipartite.json",
+      "output_exists": true
+    },
+    {
+      "name": "tripartite",
+      "status": "ok",
+      "seconds": 124.44746732711792,
+      "command": [
+        "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Work\\NP\\varela\\car\\car_tripartite.py",
+        "--max-n",
+        "150",
+        "--ilp-time",
+        "10",
+        "--timeout",
+        "120.0"
+      ],
+      "output": "car_tripartite.json",
+      "output_exists": true
+    },
+    {
+      "name": "triangle_free",
+      "status": "ok",
+      "seconds": 86.40734243392944,
+      "command": [
+        "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Work\\NP\\varela\\car\\car_triangle_free.py",
+        "--quick",
+        "--max-n",
+        "200",
+        "--max-m",
+        "10000",
+        "--hill-restarts",
+        "4",
+        "--hill-steps",
+        "50",
+        "--exact-max-n",
+        "150",
+        "--exact-time",
+        "15",
+        "--lp-max-m",
+        "10000",
+        "--no-spectral",
+        "--timeout",
+        "120.0"
+      ],
+      "output": "car_triangle_free.json",
+      "output_exists": true
+    },
+    {
+      "name": "yes_instances",
+      "status": "ok",
+      "seconds": 3.55779767036438,
+      "command": [
+        "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Work\\NP\\varela\\car\\car_yes_instances.py",
+        "--quick",
+        "--max-n",
+        "200",
+        "--exact-max-n",
+        "150",
+        "--exact-time",
+        "15",
+        "--timeout",
+        "120.0"
+      ],
+      "output": "car_yes_instances.json",
+      "output_exists": true
+    },
+    {
+      "name": "mechanism",
+      "status": "ok",
+      "seconds": 21.104149103164673,
+      "command": [
+        "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Work\\NP\\varela\\car\\car_mechanism.py",
+        "--sizes",
+        "5,10",
+        "--exact-max-n",
+        "80",
+        "--exact-time",
+        "15",
+        "--matching-max-m",
+        "10000",
+        "--timeout",
+        "120.0"
+      ],
+      "output": "car_mechanism.json",
+      "output_exists": true
+    }
+  ],
+  "failures": []
+}

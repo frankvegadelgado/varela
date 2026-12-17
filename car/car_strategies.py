@@ -1,18 +1,9 @@
-"""Strategy comparison of Varela: which of its seven candidates wins, and what the improvers gain.
+"""Strategy report of Varela: the candidates of ``car_common.CANDIDATE_NAMES`` on every instance.
 
-``varela.algorithm.find_vertex_cover`` returns ``c7``; every other candidate is a
-valid vertex cover too:
-
-    c0  Varela's pruned approximate-minimum-maximal-matching baseline
-    c1  color-class pairing I1 I2 | I3 I4
-    c2  color-class pairing I1 I3 | I2 I4
-    c3  color-class pairing I1 I4 | I2 I3
-    c4  (1,2)-swap local search, from the best of c0..c3
-    c5  reduce-and-search, from the best of c0..c4
-    c6  consensus forcing (votes of c0..c5)
-    c7  swap-maximize refinement of c0..c6 (final)
-
-For every instance the script reports
+``varela.algorithm.find_vertex_cover`` is the only solver of the package, so there is one
+candidate, ``c0`` (see ``car_common.final_candidates``); it is also the final cover, and
+its validity as a vertex cover is checked on every instance. With several candidates the
+script would report, for every instance,
 
 * the **winners among the base candidates** c0..c3 (every candidate attaining the
   smallest size; ties credit every tied candidate, the sole winner is counted
@@ -31,8 +22,6 @@ Examples, from the repository root (the installed package is not required):
 
     python car/car_strategies.py --quick --max-n 5000
     python car/car_strategies.py                       # full
-    python car/car_strategies.py --refine-budget -1    # unbounded c7 refinement
-    python car/car_strategies.py --search-rounds 5 --search-budget 200
     python car/car_strategies.py --dimacs path/to/edge_lists
 
 Outputs (next to the script): car_strategies.csv, car_strategies_summary.csv,
@@ -51,41 +40,24 @@ from pathlib import Path
 import networkx as nx
 
 import car_common as cc
-from varela.algorithm import (BASE_NAMES, CANDIDATE_NAMES, DEFAULT_REFINE_BUDGET, DEFAULT_SEARCH_BUDGET,
-                              DEFAULT_SEARCH_ROUNDS, FINAL_NAME, IMPROVER_NAMES, final_candidates)
+from car_common import BASE_NAMES, CANDIDATE_NAMES, FINAL_NAME, IMPROVER_NAMES, final_candidates
 
-BASE = list(BASE_NAMES)                                      # c0..c3
-PRE_FINAL = [k for k in CANDIDATE_NAMES if k != FINAL_NAME]  # c0..c6 (input of c7)
+BASE = list(BASE_NAMES)                                      # the base candidates
+PRE_FINAL = [k for k in CANDIDATE_NAMES if k != FINAL_NAME] or [FINAL_NAME]  # candidates the final cover comes from
 #: Every improver, with the candidates it is compared with (all those before it).
 REFERENCE: dict[str, list[str]] = {k: [f"c{i}" for i in range(0, int(k[1:]))] for k in IMPROVER_NAMES}
 IMPROVERS = list(REFERENCE)
 
-# Set from the command line in main().
-REFINE_BUDGET: float | None = DEFAULT_REFINE_BUDGET
-SEARCH_ROUNDS: int = DEFAULT_SEARCH_ROUNDS
-SEARCH_BUDGET: float = DEFAULT_SEARCH_BUDGET
-
-
-def _set_limits(limits: dict) -> None:
-    """Apply the command-line limits (the worker process starts with the module defaults)."""
-    global REFINE_BUDGET, SEARCH_ROUNDS, SEARCH_BUDGET
-    REFINE_BUDGET = limits["refine_budget"]
-    SEARCH_ROUNDS = limits["search_rounds"]
-    SEARCH_BUDGET = limits["search_budget"]
-
-
-def _large_job(name: str, max_n: int, limits: dict) -> dict:
+def _large_job(name: str, max_n: int) -> dict:
     """Build Part B instance ``name`` and evaluate it; runs in the worker process."""
-    _set_limits(limits)
     for nm, group, build in cc.large_instances(max_n):
         if nm == name:
             return run_instance(name, group, build())
     raise KeyError(name)
 
 
-def _dimacs_job(path: str, limits: dict) -> dict:
+def _dimacs_job(path: str) -> dict:
     """Load an edge-list file and evaluate it (an empty dict for a file without edges)."""
-    _set_limits(limits)
     G = cc.load_edge_list(Path(path))
     if not G.number_of_edges():
         return {}
@@ -96,8 +68,7 @@ def run_instance(name: str, group: str, G: nx.Graph) -> dict:
     G = nx.convert_node_labels_to_integers(G)
     t0 = time.perf_counter()
     info: dict = {}
-    cands, refined = final_candidates(G, refine_budget=REFINE_BUDGET, return_refined=True, info=info,
-                                      search_rounds=SEARCH_ROUNDS, search_budget=SEARCH_BUDGET)
+    cands, refined = final_candidates(G, return_refined=True, info=info)
     elapsed = time.perf_counter() - t0
     sizes = {k: len(cands[k]) for k in CANDIDATE_NAMES}
     for k in CANDIDATE_NAMES:
@@ -197,25 +168,14 @@ def print_table(summary: dict) -> None:
 
 
 def main() -> None:
-    global REFINE_BUDGET, SEARCH_ROUNDS, SEARCH_BUDGET
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--quick", action="store_true", help="smaller small-graph sweep")
     ap.add_argument("--skip-small", action="store_true", help="skip the small Part A graphs")
     ap.add_argument("--skip-large", action="store_true", help="skip the Part B families")
     ap.add_argument("--max-n", type=int, default=50_000, help="largest Part B instance (default 50000)")
     ap.add_argument("--dimacs", type=str, default=None, help="directory of edge-list files to include")
-    ap.add_argument("--refine-budget", type=float, default=DEFAULT_REFINE_BUDGET,
-                    help="work budget of the c7 refinement in units of (n + m) per cover "
-                         f"(default {DEFAULT_REFINE_BUDGET}; -1 = unbounded)")
-    ap.add_argument("--search-rounds", type=int, default=DEFAULT_SEARCH_ROUNDS,
-                    help=f"c5: search + reduction rounds (default {DEFAULT_SEARCH_ROUNDS})")
-    ap.add_argument("--search-budget", type=float, default=DEFAULT_SEARCH_BUDGET,
-                    help=f"c5: local-search work per round in units of (n + m) (default {DEFAULT_SEARCH_BUDGET})")
     cc.add_timeout_argument(ap)
     args = ap.parse_args()
-    REFINE_BUDGET = None if args.refine_budget < 0 else args.refine_budget
-    SEARCH_ROUNDS = args.search_rounds
-    SEARCH_BUDGET = args.search_budget
 
     started = time.time()
     rows: list[dict] = []
@@ -223,12 +183,11 @@ def main() -> None:
         rng = random.Random(cc.SEED)
         for name, group, G in cc.small_instances(rng, big=not args.quick):
             rows.append(run_instance(name, group, G))
-    limits = {"refine_budget": REFINE_BUDGET, "search_rounds": SEARCH_ROUNDS, "search_budget": SEARCH_BUDGET}
     skipped: list[str] = []
     with cc.InstanceRunner(args.timeout) as runner:
         if not args.skip_large:
             for name, group, _ in cc.large_instances(args.max_n):
-                row = runner.run(_large_job, name, args.max_n, limits)
+                row = runner.run(_large_job, name, args.max_n)
                 if row is None:
                     print(f"  [strategies] {group[:28]:28} {name:28} skipped (more than {args.timeout:g} s)", flush=True)
                     skipped.append(name)
@@ -238,7 +197,7 @@ def main() -> None:
         if args.dimacs:
             for path in sorted(Path(args.dimacs).iterdir()):
                 if path.is_file():
-                    row = runner.run(_dimacs_job, str(path), limits)
+                    row = runner.run(_dimacs_job, str(path))
                     if row is None:
                         print(f"  [strategies] {path.name}: skipped (more than {args.timeout:g} s)", flush=True)
                         skipped.append(path.name)
@@ -274,7 +233,6 @@ def main() -> None:
     (out / "car_strategies.json").write_text(json.dumps(
         {"environment": cc.environment(),
          "candidates": CANDIDATE_NAMES, "base_strategies": BASE,
-         "refine_budget": REFINE_BUDGET, "search_rounds": SEARCH_ROUNDS, "search_budget": SEARCH_BUDGET,
          "timeout": args.timeout, "skipped_instances": skipped,
          "summary": summary, "rows": rows,
          "elapsed_seconds": time.time() - started}, indent=2, default=str), encoding="utf-8")

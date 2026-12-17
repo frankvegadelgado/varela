@@ -51,7 +51,7 @@ import time
 import networkx as nx
 
 import car_common as cc
-from varela.algorithm import FINAL_NAME, final_candidates
+from car_common import FINAL_NAME, final_candidates
 
 
 # ----------------------------------------------------------------------------

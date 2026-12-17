@@ -9,8 +9,7 @@ NAME = "varela"
 INSTALL_REQUIRES = [
     "numpy>=2.2.1",
     "scipy>=1.15.0",
-    "networkx[default]>=3.7",
-    "ortools>=9.15.6755"
+    "networkx[default]>=3.7"
 ]
 
 setuptools.setup(

@@ -17,7 +17,7 @@ from pathlib import Path
 import networkx as nx
 
 import car_common as cc
-from varela.algorithm import CANDIDATE_NAMES, FINAL_NAME, final_candidates
+from car_common import CANDIDATE_NAMES, FINAL_NAME, final_candidates
 
 SEED = 20260311
 NAMES = list(CANDIDATE_NAMES)

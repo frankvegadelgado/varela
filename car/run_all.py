@@ -39,7 +39,7 @@ EXPERIMENTS = {
     "strategies": {
         "script": "car_strategies.py", "output": "car_strategies.json",
         "quick": ["--quick", "--max-n", "5000"],
-        "medium": ["--quick", "--max-n", "200", "--refine-budget", "20", "--search-rounds", "2", "--search-budget", "20"],
+        "medium": ["--quick", "--max-n", "200"],
     },
     "regular": {
         "script": "car_regular.py", "output": "car_regular.json",
@@ -108,8 +108,10 @@ def main() -> None:
         experiment = EXPERIMENTS[name]
         output = HERE / experiment["output"]
         command = command_for(name, args.profile, args.timeout)
-        freshness_inputs = [Path(__file__), HERE / experiment["script"], HERE.parent / "varela" / "algorithm.py", HERE.parent / "varela" / "multisplit.py"]
-        fresh_after = max(path.stat().st_mtime for path in freshness_inputs)
+        freshness_inputs = [Path(__file__), HERE / "car_common.py", HERE / experiment["script"],
+                            HERE.parent / "varela" / "algorithm.py"]
+        # Only files that exist count (the car folder may be used without the repository's package).
+        fresh_after = max((path.stat().st_mtime for path in freshness_inputs if path.is_file()), default=0.0)
         resumable = output.exists() and output.stat().st_mtime >= fresh_after
         if args.resume and not args.force and resumable:
             print(f"=== {name}: resumed (existing {output.name})", flush=True)
