@@ -34,31 +34,31 @@
       "best_by_strategy": {
         "c0": 2
       },
-      "ilp_seconds": 1.783502199992654,
-      "seconds": 0.2637290999991819
+      "ilp_seconds": 3.039413599995896,
+      "seconds": 0.41636139999172883
     },
     "Latin-square edge-disjoint triangles": {
       "instances": 18,
       "proven": 18,
-      "matches_best": 17,
-      "optimal": 17,
-      "matches_best_rate": 0.9444444444444444,
-      "max_ratio_lb": 1.0204081632653061,
-      "max_ratio_ub": 1.0204081632653061,
-      "mean_ratio_lb": 1.0011337868480725,
-      "mean_ratio_ub": 1.0011337868480725,
-      "total_excess_lb": 2,
-      "total_excess_ub": 2,
+      "matches_best": 18,
+      "optimal": 18,
+      "matches_best_rate": 1.0,
+      "max_ratio_lb": 1.0,
+      "max_ratio_ub": 1.0,
+      "mean_ratio_lb": 1.0,
+      "mean_ratio_ub": 1.0,
+      "total_excess_lb": 0,
+      "total_excess_ub": 0,
       "total_tau_best": 1224,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 17
+        "c0": 18
       },
-      "ilp_seconds": 1.1656580999697326,
-      "seconds": 0.4248888000001898
+      "ilp_seconds": 2.042412900009367,
+      "seconds": 0.6231405999787967
     },
     "complete tripartite": {
       "instances": 2,
@@ -80,8 +80,8 @@
       "best_by_strategy": {
         "c0": 2
       },
-      "ilp_seconds": 0.14619249998941086,
-      "seconds": 0.26552849999279715
+      "ilp_seconds": 0.2347144000013941,
+      "seconds": 0.3784196999986307
     },
     "hidden triangle factor + random edges": {
       "instances": 12,
@@ -103,8 +103,8 @@
       "best_by_strategy": {
         "c0": 12
       },
-      "ilp_seconds": 0.36555489999591373,
-      "seconds": 0.25040889995580073
+      "ilp_seconds": 0.729370499997458,
+      "seconds": 0.4554437000042526
     },
     "planted independent set": {
       "instances": 6,
@@ -126,8 +126,8 @@
       "best_by_strategy": {
         "c0": 6
       },
-      "ilp_seconds": 2.1042785000026925,
-      "seconds": 0.22957890000543557
+      "ilp_seconds": 2.9781135000012,
+      "seconds": 0.23575069999787956
     },
     "power-law tripartite": {
       "instances": 6,
@@ -149,31 +149,31 @@
       "best_by_strategy": {
         "c0": 6
       },
-      "ilp_seconds": 0.06057060002058279,
-      "seconds": 0.16521610002382658
+      "ilp_seconds": 0.09233800000947667,
+      "seconds": 0.2461892000064836
     },
     "random regular-like tripartite (k matchings per pair)": {
       "instances": 18,
-      "proven": 13,
-      "matches_best": 15,
-      "optimal": 12,
-      "matches_best_rate": 0.8333333333333334,
-      "max_ratio_lb": 1.04,
-      "max_ratio_ub": 1.1111111111111112,
-      "mean_ratio_lb": 1.0047805104947962,
-      "mean_ratio_ub": 1.0221262561553517,
-      "total_excess_lb": 7,
-      "total_excess_ub": 35,
-      "total_tau_best": 1208,
+      "proven": 12,
+      "matches_best": 14,
+      "optimal": 11,
+      "matches_best_rate": 0.7777777777777778,
+      "max_ratio_lb": 1.0256410256410255,
+      "max_ratio_ub": 1.098901098901099,
+      "mean_ratio_lb": 1.0037436752257511,
+      "mean_ratio_ub": 1.0238461998180748,
+      "total_excess_lb": 5,
+      "total_excess_ub": 38,
+      "total_tau_best": 1206,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
       "max_certified_ratio": 0.0,
       "best_by_strategy": {
-        "c0": 15
+        "c0": 14
       },
-      "ilp_seconds": 70.5773011000274,
-      "seconds": 0.5057041999971261
+      "ilp_seconds": 76.8539307999963,
+      "seconds": 0.6596672000014223
     },
     "random tripartite (1:2:3)": {
       "instances": 18,
@@ -195,8 +195,8 @@
       "best_by_strategy": {
         "c0": 18
       },
-      "ilp_seconds": 0.19962869999289978,
-      "seconds": 0.5079826000001049
+      "ilp_seconds": 0.31840709999232786,
+      "seconds": 0.6175036999920849
     },
     "random tripartite (balanced)": {
       "instances": 18,
@@ -218,8 +218,8 @@
       "best_by_strategy": {
         "c0": 18
       },
-      "ilp_seconds": 18.194864799981588,
-      "seconds": 0.501251899971976
+      "ilp_seconds": 23.256523899995955,
+      "seconds": 0.6271293000172591
     },
     "sparse odd-cycle blow-up": {
       "instances": 15,
@@ -241,8 +241,8 @@
       "best_by_strategy": {
         "c0": 15
       },
-      "ilp_seconds": 20.818890500013367,
-      "seconds": 0.41881169997213874
+      "ilp_seconds": 25.618605400006345,
+      "seconds": 0.5516074999977718
     },
     "triangular lattice": {
       "instances": 2,
@@ -264,8 +264,8 @@
       "best_by_strategy": {
         "c0": 2
       },
-      "ilp_seconds": 0.11485559999709949,
-      "seconds": 0.040033600002061576
+      "ilp_seconds": 0.23173019999376265,
+      "seconds": 0.05332849999831524
     },
     "triangular lattice, 80% edges kept": {
       "instances": 6,
@@ -287,22 +287,22 @@
       "best_by_strategy": {
         "c0": 6
       },
-      "ilp_seconds": 0.34190439998928923,
-      "seconds": 0.1432697999989614
+      "ilp_seconds": 0.4996265999870957,
+      "seconds": 0.21934359999431763
     },
     "ALL": {
       "instances": 123,
-      "proven": 118,
+      "proven": 117,
       "matches_best": 119,
       "optimal": 116,
       "matches_best_rate": 0.967479674796748,
-      "max_ratio_lb": 1.04,
-      "max_ratio_ub": 1.1111111111111112,
-      "mean_ratio_lb": 1.0008655069282246,
-      "mean_ratio_ub": 1.0034039087322084,
-      "total_excess_lb": 9,
-      "total_excess_ub": 37,
-      "total_tau_best": 7501,
+      "max_ratio_lb": 1.0256410256410255,
+      "max_ratio_ub": 1.098901098901099,
+      "mean_ratio_lb": 1.0005478549110856,
+      "mean_ratio_ub": 1.0034896877782549,
+      "total_excess_lb": 5,
+      "total_excess_ub": 38,
+      "total_tau_best": 7499,
       "bipartite_instances": 0,
       "c5_search_gain": 0,
       "c5_reduce_gain": 0,
@@ -310,8 +310,8 @@
       "best_by_strategy": {
         "c0": 119
       },
-      "ilp_seconds": 115.87320189997263,
-      "seconds": 3.7164040999196004
+      "ilp_seconds": 135.89518689998658,
+      "seconds": 5.083885099978943
     }
   },
   "rows": [
@@ -326,7 +326,7 @@
       "tau_best": 29,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.2908432999975048,
+      "ilp_seconds": 0.3253973000028054,
       "sizes": {
         "c0": 29
       },
@@ -347,7 +347,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011869599999045022
+      "elapsed_seconds": 0.010565100004896522
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -360,7 +360,7 @@
       "tau_best": 27,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008727400010684505,
+      "ilp_seconds": 0.00858929999958491,
       "sizes": {
         "c0": 27
       },
@@ -381,7 +381,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011460699999588542
+      "elapsed_seconds": 0.010958600003505126
     },
     {
       "group": "random tripartite (balanced)",
@@ -394,7 +394,7 @@
       "tau_best": 33,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.029398099999525584,
+      "ilp_seconds": 0.027982700004940853,
       "sizes": {
         "c0": 33
       },
@@ -415,7 +415,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01302410000062082
+      "elapsed_seconds": 0.01125540000066394
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -428,7 +428,7 @@
       "tau_best": 29,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008209699997678399,
+      "ilp_seconds": 0.007400800001050811,
       "sizes": {
         "c0": 29
       },
@@ -449,7 +449,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01097509999817703
+      "elapsed_seconds": 0.010867699995287694
     },
     {
       "group": "random tripartite (balanced)",
@@ -462,7 +462,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.13517189999402035,
+      "ilp_seconds": 0.13676609999674838,
       "sizes": {
         "c0": 38
       },
@@ -483,7 +483,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.013454100000672042
+      "elapsed_seconds": 0.013177300003007986
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -496,7 +496,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.01168169999436941,
+      "ilp_seconds": 0.01045239999803016,
       "sizes": {
         "c0": 30
       },
@@ -517,7 +517,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.018264099999214523
+      "elapsed_seconds": 0.01283279999915976
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -530,7 +530,7 @@
       "tau_best": 36,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.10146700000041164,
+      "ilp_seconds": 0.0997542000040994,
       "sizes": {
         "c0": 36
       },
@@ -551,7 +551,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010101899999426678
+      "elapsed_seconds": 0.010248200000205543
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -564,7 +564,7 @@
       "tau_best": 39,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.3458511000062572,
+      "ilp_seconds": 0.3558945999975549,
       "sizes": {
         "c0": 39
       },
@@ -585,7 +585,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01035190001130104
+      "elapsed_seconds": 0.010905200004344806
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -598,7 +598,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.16556049999780953,
+      "ilp_seconds": 0.1737827999968431,
       "sizes": {
         "c0": 40
       },
@@ -619,7 +619,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01379659998929128
+      "elapsed_seconds": 0.013292800002091099
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -632,7 +632,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.007998300003237091,
+      "ilp_seconds": 0.00801060000230791,
       "sizes": {
         "c0": 40
       },
@@ -653,7 +653,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010434199997689575
+      "elapsed_seconds": 0.010461300000315532
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -666,7 +666,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.02000820000830572,
+      "ilp_seconds": 0.018832699999620672,
       "sizes": {
         "c0": 40
       },
@@ -687,7 +687,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011756199994124472
+      "elapsed_seconds": 0.011088600003859028
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -700,7 +700,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.018109499986167066,
+      "ilp_seconds": 0.017317600002570543,
       "sizes": {
         "c0": 38
       },
@@ -721,7 +721,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.009424899995792657
+      "elapsed_seconds": 0.009614799993869383
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -734,7 +734,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.02549540001200512,
+      "ilp_seconds": 0.02391150000039488,
       "sizes": {
         "c0": 38
       },
@@ -755,7 +755,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010970800009090453
+      "elapsed_seconds": 0.01104009999835398
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -768,7 +768,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.0454881000041496,
+      "ilp_seconds": 0.04124510000110604,
       "sizes": {
         "c0": 38
       },
@@ -789,7 +789,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01247519999742508
+      "elapsed_seconds": 0.012502799996582326
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -802,7 +802,7 @@
       "tau_best": 36,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.14595590000681113,
+      "ilp_seconds": 0.14009680000162916,
       "sizes": {
         "c0": 36
       },
@@ -823,7 +823,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010421600003610365
+      "elapsed_seconds": 0.010498499999812339
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -836,7 +836,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.04833050000888761,
+      "ilp_seconds": 0.047633800000767224,
       "sizes": {
         "c0": 30
       },
@@ -857,7 +857,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.009658900002250448
+      "elapsed_seconds": 0.010399699996924028
     },
     {
       "group": "planted independent set",
@@ -870,7 +870,7 @@
       "tau_best": 34,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.021674799994798377,
+      "ilp_seconds": 0.022168200004671235,
       "sizes": {
         "c0": 34
       },
@@ -891,7 +891,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.012497699994128197
+      "elapsed_seconds": 0.013459499998134561
     },
     {
       "group": "power-law tripartite",
@@ -904,7 +904,7 @@
       "tau_best": 28,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.007165500006522052,
+      "ilp_seconds": 0.007488300005206838,
       "sizes": {
         "c0": 28
       },
@@ -925,7 +925,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01224039999942761
+      "elapsed_seconds": 0.01177099999767961
     },
     {
       "group": "triangular lattice, 80% edges kept",
@@ -938,7 +938,7 @@
       "tau_best": 28,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.01043109998863656,
+      "ilp_seconds": 0.010653899997123517,
       "sizes": {
         "c0": 28
       },
@@ -959,7 +959,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010581599999568425
+      "elapsed_seconds": 0.009804899993469007
     },
     {
       "group": "random tripartite (balanced)",
@@ -972,7 +972,7 @@
       "tau_best": 26,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008290500001749024,
+      "ilp_seconds": 0.007281599995621946,
       "sizes": {
         "c0": 26
       },
@@ -993,7 +993,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011396400004741736
+      "elapsed_seconds": 0.010480700002517551
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -1006,7 +1006,7 @@
       "tau_best": 27,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.009122400006162934,
+      "ilp_seconds": 0.009315100003732368,
       "sizes": {
         "c0": 27
       },
@@ -1027,7 +1027,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011678299997583963
+      "elapsed_seconds": 0.01044450000335928
     },
     {
       "group": "random tripartite (balanced)",
@@ -1040,7 +1040,7 @@
       "tau_best": 34,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.08849870000267401,
+      "ilp_seconds": 0.0858827999982168,
       "sizes": {
         "c0": 34
       },
@@ -1061,7 +1061,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010792899993248284
+      "elapsed_seconds": 0.01138840000203345
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -1074,7 +1074,7 @@
       "tau_best": 29,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.0075262999889673665,
+      "ilp_seconds": 0.009814600001845974,
       "sizes": {
         "c0": 29
       },
@@ -1095,7 +1095,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010915500010014512
+      "elapsed_seconds": 0.009814799996092916
     },
     {
       "group": "random tripartite (balanced)",
@@ -1108,7 +1108,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.196703499997966,
+      "ilp_seconds": 0.19383820000075502,
       "sizes": {
         "c0": 38
       },
@@ -1129,7 +1129,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.013282899992191233
+      "elapsed_seconds": 0.013270600000396371
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -1142,7 +1142,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.011161899994476698,
+      "ilp_seconds": 0.014298699999926612,
       "sizes": {
         "c0": 30
       },
@@ -1163,7 +1163,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.013149299993528984
+      "elapsed_seconds": 0.017038999998476356
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -1176,7 +1176,7 @@
       "tau_best": 35,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.06513709999853745,
+      "ilp_seconds": 0.10855910000100266,
       "sizes": {
         "c0": 35
       },
@@ -1197,7 +1197,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01097779998963233
+      "elapsed_seconds": 0.02594719999615336
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -1210,7 +1210,7 @@
       "tau_best": 39,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.2324539000110235,
+      "ilp_seconds": 0.30312440000125207,
       "sizes": {
         "c0": 39
       },
@@ -1231,7 +1231,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011068099993281066
+      "elapsed_seconds": 0.013645300001371652
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -1244,7 +1244,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.12382019999495242,
+      "ilp_seconds": 0.1649330000000191,
       "sizes": {
         "c0": 40
       },
@@ -1265,7 +1265,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0132175000035204
+      "elapsed_seconds": 0.016978599996946286
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -1278,7 +1278,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008789300001808442,
+      "ilp_seconds": 0.009862599996267818,
       "sizes": {
         "c0": 40
       },
@@ -1299,7 +1299,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010428800000227056
+      "elapsed_seconds": 0.022862999998324085
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -1312,7 +1312,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.013816699996823445,
+      "ilp_seconds": 0.033027299999957904,
       "sizes": {
         "c0": 40
       },
@@ -1333,7 +1333,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00950679999368731
+      "elapsed_seconds": 0.012756599993736017
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -1346,7 +1346,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.014711399999214336,
+      "ilp_seconds": 0.021464500001457054,
       "sizes": {
         "c0": 38
       },
@@ -1367,7 +1367,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.00966830000106711
+      "elapsed_seconds": 0.023102899998775683
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -1380,7 +1380,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.03885330000775866,
+      "ilp_seconds": 0.07769959999859566,
       "sizes": {
         "c0": 38
       },
@@ -1401,7 +1401,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011175599996931851
+      "elapsed_seconds": 0.015394599999126513
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -1414,7 +1414,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.042618399995262735,
+      "ilp_seconds": 0.07712910000554984,
       "sizes": {
         "c0": 38
       },
@@ -1435,7 +1435,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.013238700004876591
+      "elapsed_seconds": 0.01711050000449177
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -1448,7 +1448,7 @@
       "tau_best": 36,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.10585300000093412,
+      "ilp_seconds": 0.2008849999983795,
       "sizes": {
         "c0": 36
       },
@@ -1469,7 +1469,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010308699987945147
+      "elapsed_seconds": 0.02241840000351658
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -1482,7 +1482,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.06949900000472553,
+      "ilp_seconds": 0.10643770000024233,
       "sizes": {
         "c0": 30
       },
@@ -1503,7 +1503,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011543700005859137
+      "elapsed_seconds": 0.012869799997133669
     },
     {
       "group": "planted independent set",
@@ -1516,7 +1516,7 @@
       "tau_best": 34,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.07587390000117011,
+      "ilp_seconds": 0.14030459999776212,
       "sizes": {
         "c0": 34
       },
@@ -1537,7 +1537,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.012512000001152046
+      "elapsed_seconds": 0.01718550000077812
     },
     {
       "group": "power-law tripartite",
@@ -1550,7 +1550,7 @@
       "tau_best": 28,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008833700005197898,
+      "ilp_seconds": 0.01363860000128625,
       "sizes": {
         "c0": 28
       },
@@ -1571,7 +1571,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011478600004920736
+      "elapsed_seconds": 0.024370200000703335
     },
     {
       "group": "triangular lattice, 80% edges kept",
@@ -1584,7 +1584,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.022251000002142973,
+      "ilp_seconds": 0.06319770000118297,
       "sizes": {
         "c0": 30
       },
@@ -1605,7 +1605,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.009444399998756126
+      "elapsed_seconds": 0.016434500001196284
     },
     {
       "group": "random tripartite (balanced)",
@@ -1618,7 +1618,7 @@
       "tau_best": 29,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008589899996877648,
+      "ilp_seconds": 0.010554899999988265,
       "sizes": {
         "c0": 29
       },
@@ -1639,7 +1639,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010739999997895211
+      "elapsed_seconds": 0.024638200004119426
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -1652,7 +1652,7 @@
       "tau_best": 27,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.01094100000045728,
+      "ilp_seconds": 0.026951400002872106,
       "sizes": {
         "c0": 27
       },
@@ -1673,7 +1673,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0113742999965325
+      "elapsed_seconds": 0.014574199994967785
     },
     {
       "group": "random tripartite (balanced)",
@@ -1686,7 +1686,7 @@
       "tau_best": 34,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.046416600001975894,
+      "ilp_seconds": 0.08187339999858523,
       "sizes": {
         "c0": 34
       },
@@ -1707,7 +1707,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.009955799992894754
+      "elapsed_seconds": 0.013204899994889274
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -1720,7 +1720,7 @@
       "tau_best": 29,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.00835170000209473,
+      "ilp_seconds": 0.01263670000480488,
       "sizes": {
         "c0": 29
       },
@@ -1741,7 +1741,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011627999992924742
+      "elapsed_seconds": 0.013396800000919029
     },
     {
       "group": "random tripartite (balanced)",
@@ -1754,7 +1754,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.11223299999255687,
+      "ilp_seconds": 0.2094230000002426,
       "sizes": {
         "c0": 38
       },
@@ -1775,7 +1775,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01334849999693688
+      "elapsed_seconds": 0.01730900000256952
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -1788,7 +1788,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.023914999997941777,
+      "ilp_seconds": 0.05914969999867026,
       "sizes": {
         "c0": 30
       },
@@ -1809,7 +1809,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.014101900000241585
+      "elapsed_seconds": 0.01757940000243252
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -1822,7 +1822,7 @@
       "tau_best": 36,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.044070900010410696,
+      "ilp_seconds": 0.10015700000076322,
       "sizes": {
         "c0": 36
       },
@@ -1843,7 +1843,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010186300001805648
+      "elapsed_seconds": 0.023780600000463892
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -1856,7 +1856,7 @@
       "tau_best": 39,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.3229443000018364,
+      "ilp_seconds": 0.43072279999614693,
       "sizes": {
         "c0": 40
       },
@@ -1875,7 +1875,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.012746899999910966
+      "elapsed_seconds": 0.015398000003187917
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -1888,7 +1888,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.1102307999972254,
+      "ilp_seconds": 0.18762849999620812,
       "sizes": {
         "c0": 40
       },
@@ -1909,7 +1909,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.013281999999890104
+      "elapsed_seconds": 0.017288999995798804
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -1922,7 +1922,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.00901710000471212,
+      "ilp_seconds": 0.01337220000277739,
       "sizes": {
         "c0": 40
       },
@@ -1943,7 +1943,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010750799992820248
+      "elapsed_seconds": 0.013774300001387019
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -1956,7 +1956,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.05010789999505505,
+      "ilp_seconds": 0.11942489999637473,
       "sizes": {
         "c0": 40
       },
@@ -1977,7 +1977,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.009959999995771796
+      "elapsed_seconds": 0.020510599999397527
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -1990,7 +1990,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.01587439999275375,
+      "ilp_seconds": 0.022010500004398637,
       "sizes": {
         "c0": 38
       },
@@ -2011,7 +2011,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.009665900011896156
+      "elapsed_seconds": 0.012960599997313693
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -2024,7 +2024,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.03298789999098517,
+      "ilp_seconds": 0.08307069999864325,
       "sizes": {
         "c0": 38
       },
@@ -2045,7 +2045,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01129429999855347
+      "elapsed_seconds": 0.014631899997766595
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -2058,7 +2058,7 @@
       "tau_best": 38,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.04717250000976492,
+      "ilp_seconds": 0.08827770000061719,
       "sizes": {
         "c0": 38
       },
@@ -2079,7 +2079,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.013425199998891912
+      "elapsed_seconds": 0.01648679999925662
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -2092,7 +2092,7 @@
       "tau_best": 36,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.1733799000066938,
+      "ilp_seconds": 0.2958426999975927,
       "sizes": {
         "c0": 36
       },
@@ -2113,7 +2113,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.010566400000243448
+      "elapsed_seconds": 0.026966199999151286
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -2126,7 +2126,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.06080870000005234,
+      "ilp_seconds": 0.10629209999751765,
       "sizes": {
         "c0": 30
       },
@@ -2147,7 +2147,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.009651399988797493
+      "elapsed_seconds": 0.012595599997439422
     },
     {
       "group": "planted independent set",
@@ -2160,7 +2160,7 @@
       "tau_best": 33,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.018295200003194623,
+      "ilp_seconds": 0.024454699996567797,
       "sizes": {
         "c0": 33
       },
@@ -2181,7 +2181,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.025156899995636195
+      "elapsed_seconds": 0.015913999995973427
     },
     {
       "group": "power-law tripartite",
@@ -2194,7 +2194,7 @@
       "tau_best": 27,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.010256800000206567,
+      "ilp_seconds": 0.031640200002584606,
       "sizes": {
         "c0": 27
       },
@@ -2215,7 +2215,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.011412300009396859
+      "elapsed_seconds": 0.03746940000564791
     },
     {
       "group": "triangular lattice, 80% edges kept",
@@ -2228,7 +2228,7 @@
       "tau_best": 28,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.010051699995528907,
+      "ilp_seconds": 0.02998729999671923,
       "sizes": {
         "c0": 28
       },
@@ -2249,7 +2249,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.01099640000029467
+      "elapsed_seconds": 0.017576500002178364
     },
     {
       "group": "triangular lattice",
@@ -2262,7 +2262,7 @@
       "tau_best": 32,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.019822799993562512,
+      "ilp_seconds": 0.04757399999652989,
       "sizes": {
         "c0": 32
       },
@@ -2283,7 +2283,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.009151600010227412
+      "elapsed_seconds": 0.012735899996187072
     },
     {
       "group": "complete tripartite",
@@ -2296,7 +2296,7 @@
       "tau_best": 30,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.03147579998767469,
+      "ilp_seconds": 0.062481900000420865,
       "sizes": {
         "c0": 30
       },
@@ -2317,7 +2317,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03741689999878872
+      "elapsed_seconds": 0.046160199999576434
     },
     {
       "group": "K_{a,a,a} minus triangle factor",
@@ -2330,7 +2330,7 @@
       "tau_best": 40,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.16276649999781512,
+      "ilp_seconds": 0.263329800000065,
       "sizes": {
         "c0": 40
       },
@@ -2351,7 +2351,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.034360100005869754
+      "elapsed_seconds": 0.06902019999688491
     },
     {
       "group": "random tripartite (balanced)",
@@ -2364,7 +2364,7 @@
       "tau_best": 72,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008557299996027723,
+      "ilp_seconds": 0.018958100001327693,
       "sizes": {
         "c0": 72
       },
@@ -2385,7 +2385,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.027612300007604063
+      "elapsed_seconds": 0.0623942000020179
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -2398,7 +2398,7 @@
       "tau_best": 68,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.01583030000620056,
+      "ilp_seconds": 0.04648999999335501,
       "sizes": {
         "c0": 68
       },
@@ -2419,7 +2419,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.02534880000166595
+      "elapsed_seconds": 0.03366870000172639
     },
     {
       "group": "random tripartite (balanced)",
@@ -2432,7 +2432,7 @@
       "tau_best": 83,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 1.5245002000010572,
+      "ilp_seconds": 2.3488773999997647,
       "sizes": {
         "c0": 83
       },
@@ -2453,7 +2453,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03488140000263229
+      "elapsed_seconds": 0.05712169999605976
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -2466,7 +2466,7 @@
       "tau_best": 73,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.007860199999413453,
+      "ilp_seconds": 0.009909599997627083,
       "sizes": {
         "c0": 73
       },
@@ -2487,7 +2487,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.031621200003428385
+      "elapsed_seconds": 0.07657689999905415
     },
     {
       "group": "random tripartite (balanced)",
@@ -2500,7 +2500,7 @@
       "tau_best": 94,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 4.038590299998759,
+      "ilp_seconds": 6.26516800000536,
       "sizes": {
         "c0": 94
       },
@@ -2521,7 +2521,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0403154999949038
+      "elapsed_seconds": 0.052349300000059884
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -2534,7 +2534,7 @@
       "tau_best": 75,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.009607200001482852,
+      "ilp_seconds": 0.012308400000620168,
       "sizes": {
         "c0": 75
       },
@@ -2555,7 +2555,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.043056299997260794
+      "elapsed_seconds": 0.07848250000097323
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -2568,7 +2568,7 @@
       "tau_best": 89,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 3.0713287999969907,
+      "ilp_seconds": 4.573289700005262,
       "sizes": {
         "c0": 89
       },
@@ -2589,7 +2589,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.031722800005809404
+      "elapsed_seconds": 0.03705980000086129
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -2602,7 +2602,7 @@
       "tau_best": 98,
       "proven": false,
       "ilp_status": "time-limit",
-      "ilp_seconds": 10.005683000010322,
+      "ilp_seconds": 10.005505000000994,
       "sizes": {
         "c0": 98
       },
@@ -2623,7 +2623,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03933759999927133
+      "elapsed_seconds": 0.07605080000212183
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -2636,7 +2636,7 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 4.304548100000829,
+      "ilp_seconds": 6.2916139000008116,
       "sizes": {
         "c0": 100
       },
@@ -2657,7 +2657,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.042342100001405925
+      "elapsed_seconds": 0.05397829999856185
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -2670,7 +2670,7 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.010085799993248656,
+      "ilp_seconds": 0.023063799999363255,
       "sizes": {
         "c0": 100
       },
@@ -2691,7 +2691,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.02616429999761749
+      "elapsed_seconds": 0.035196900003938936
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -2704,7 +2704,7 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.12183799999183975,
+      "ilp_seconds": 0.27406330000667367,
       "sizes": {
         "c0": 100
       },
@@ -2725,7 +2725,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0359007999941241
+      "elapsed_seconds": 0.08512850000261096
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -2738,7 +2738,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.017813099999330007,
+      "ilp_seconds": 0.046348500000021886,
       "sizes": {
         "c0": 98
       },
@@ -2759,7 +2759,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.027984400003333576
+      "elapsed_seconds": 0.035472900002787355
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -2772,7 +2772,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.11520929999824148,
+      "ilp_seconds": 0.24424139999609906,
       "sizes": {
         "c0": 98
       },
@@ -2793,7 +2793,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.037475099990842864
+      "elapsed_seconds": 0.05208879999554483
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -2806,7 +2806,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.14774949999991804,
+      "ilp_seconds": 0.23305809999874327,
       "sizes": {
         "c0": 98
       },
@@ -2827,7 +2827,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04052219999721274
+      "elapsed_seconds": 0.05171499999414664
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -2840,7 +2840,7 @@
       "tau_best": 90,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 4.417823900002986,
+      "ilp_seconds": 6.485499200003687,
       "sizes": {
         "c0": 90
       },
@@ -2861,7 +2861,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03575549999368377
+      "elapsed_seconds": 0.04369730000325944
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -2874,7 +2874,7 @@
       "tau_best": 78,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.4362925999885192,
+      "ilp_seconds": 0.651812099997187,
       "sizes": {
         "c0": 78
       },
@@ -2895,7 +2895,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03131069999653846
+      "elapsed_seconds": 0.045448400000168476
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -2908,7 +2908,7 @@
       "tau_best": 78,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.48884540000290144,
+      "ilp_seconds": 0.7086127000002307,
       "sizes": {
         "c0": 78
       },
@@ -2929,7 +2929,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03272319999814499
+      "elapsed_seconds": 0.04197360000398476
     },
     {
       "group": "planted independent set",
@@ -2942,7 +2942,7 @@
       "tau_best": 87,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 1.276840300008189,
+      "ilp_seconds": 1.9373692000008305,
       "sizes": {
         "c0": 87
       },
@@ -2963,7 +2963,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.041831100010313094
+      "elapsed_seconds": 0.07916549999936251
     },
     {
       "group": "power-law tripartite",
@@ -2976,7 +2976,7 @@
       "tau_best": 71,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.013475300002028234,
+      "ilp_seconds": 0.017351900001813192,
       "sizes": {
         "c0": 71
       },
@@ -2997,7 +2997,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.030505500006256625
+      "elapsed_seconds": 0.03958000000420725
     },
     {
       "group": "triangular lattice, 80% edges kept",
@@ -3010,7 +3010,7 @@
       "tau_best": 87,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.043329599997377954,
+      "ilp_seconds": 0.0783274999994319,
       "sizes": {
         "c0": 87
       },
@@ -3031,7 +3031,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.028413599997293204
+      "elapsed_seconds": 0.0864272999970126
     },
     {
       "group": "random tripartite (balanced)",
@@ -3044,7 +3044,7 @@
       "tau_best": 70,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.009049800006323494,
+      "ilp_seconds": 0.022829400004411582,
       "sizes": {
         "c0": 70
       },
@@ -3065,7 +3065,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.027329399992595427
+      "elapsed_seconds": 0.07431950000318466
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -3078,7 +3078,7 @@
       "tau_best": 69,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008797200003755279,
+      "ilp_seconds": 0.015532299999904353,
       "sizes": {
         "c0": 69
       },
@@ -3099,7 +3099,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.02702520000457298
+      "elapsed_seconds": 0.034144800003559794
     },
     {
       "group": "random tripartite (balanced)",
@@ -3112,7 +3112,7 @@
       "tau_best": 82,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.2544573999912245,
+      "ilp_seconds": 0.39255229999980656,
       "sizes": {
         "c0": 82
       },
@@ -3133,7 +3133,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0352736999921035
+      "elapsed_seconds": 0.04785789999732515
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -3146,7 +3146,7 @@
       "tau_best": 72,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.008365699992282316,
+      "ilp_seconds": 0.009852100003627129,
       "sizes": {
         "c0": 72
       },
@@ -3167,7 +3167,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03471429999626707
+      "elapsed_seconds": 0.04851990000315709
     },
     {
       "group": "random tripartite (balanced)",
@@ -3180,7 +3180,7 @@
       "tau_best": 94,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 4.833187399999588,
+      "ilp_seconds": 7.563984299995354,
       "sizes": {
         "c0": 94
       },
@@ -3201,7 +3201,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.043420500005595386
+      "elapsed_seconds": 0.0790253999948618
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -3214,7 +3214,7 @@
       "tau_best": 75,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.014331800004583783,
+      "ilp_seconds": 0.02870769999572076,
       "sizes": {
         "c0": 75
       },
@@ -3235,7 +3235,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.042726700005005114
+      "elapsed_seconds": 0.08663079999678303
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -3248,7 +3248,7 @@
       "tau_best": 89,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 2.7041716999956407,
+      "ilp_seconds": 3.9873574000012013,
       "sizes": {
         "c0": 89
       },
@@ -3269,7 +3269,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03397709999990184
+      "elapsed_seconds": 0.04100499999913154
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -3277,20 +3277,20 @@
       "n": 150,
       "m": 444,
       "bipartite": false,
-      "tau_lb": 93,
+      "tau_lb": 92,
       "tau_lb_method": "ilp-dual-bound",
       "tau_best": 98,
       "proven": false,
       "ilp_status": "time-limit",
-      "ilp_seconds": 10.004564800008666,
+      "ilp_seconds": 10.01691060000303,
       "sizes": {
         "c0": 100
       },
       "final": 100,
       "ratio_lb": 1.0204081632653061,
-      "ratio_ub": 1.075268817204301,
+      "ratio_ub": 1.0869565217391304,
       "excess_lb": 2,
-      "excess_ub": 7,
+      "excess_ub": 8,
       "matches_best": false,
       "optimal": false,
       "optimal_strategies": [],
@@ -3301,7 +3301,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05147289999877103
+      "elapsed_seconds": 0.0766109999967739
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -3309,22 +3309,22 @@
       "n": 150,
       "m": 586,
       "bipartite": false,
-      "tau_lb": 100,
+      "tau_lb": 95,
       "tau_lb_method": "ilp-dual-bound",
       "tau_best": 100,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 8.95219100000395,
+      "proven": false,
+      "ilp_status": "time-limit",
+      "ilp_seconds": 10.034190300000773,
       "sizes": {
         "c0": 100
       },
       "final": 100,
       "ratio_lb": 1.0,
-      "ratio_ub": 1.0,
+      "ratio_ub": 1.0526315789473684,
       "excess_lb": 0,
-      "excess_ub": 0,
+      "excess_ub": 5,
       "matches_best": true,
-      "optimal": true,
+      "optimal": false,
       "optimal_strategies": [
         "c0"
       ],
@@ -3335,7 +3335,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.042017600004328415
+      "elapsed_seconds": 0.053629000001819804
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -3348,7 +3348,7 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.009969999999157153,
+      "ilp_seconds": 0.011502199995447882,
       "sizes": {
         "c0": 100
       },
@@ -3369,7 +3369,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.025646199996117502
+      "elapsed_seconds": 0.07148500000039348
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -3382,7 +3382,7 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.034541200002422556,
+      "ilp_seconds": 0.05760379999992438,
       "sizes": {
         "c0": 100
       },
@@ -3403,7 +3403,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03781449999951292
+      "elapsed_seconds": 0.041601999997510575
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -3416,7 +3416,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.02257909999752883,
+      "ilp_seconds": 0.025664799999503884,
       "sizes": {
         "c0": 98
       },
@@ -3437,7 +3437,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03227779999724589
+      "elapsed_seconds": 0.036066000000573695
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -3450,39 +3450,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.21479459998954553,
-      "sizes": {
-        "c0": 100
-      },
-      "final": 100,
-      "ratio_lb": 1.0204081632653061,
-      "ratio_ub": 1.0204081632653061,
-      "excess_lb": 2,
-      "excess_ub": 2,
-      "matches_best": false,
-      "optimal": false,
-      "optimal_strategies": [],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03654790000291541
-    },
-    {
-      "group": "Latin-square edge-disjoint triangles",
-      "name": "latin_triangles_n150_t4_r1",
-      "n": 147,
-      "m": 588,
-      "bipartite": false,
-      "tau_lb": 98,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 98,
-      "proven": true,
-      "ilp_status": "optimal",
-      "ilp_seconds": 0.10925359999237116,
+      "ilp_seconds": 0.33137169999827165,
       "sizes": {
         "c0": 98
       },
@@ -3503,7 +3471,41 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04275900000357069
+      "elapsed_seconds": 0.06787089999852469
+    },
+    {
+      "group": "Latin-square edge-disjoint triangles",
+      "name": "latin_triangles_n150_t4_r1",
+      "n": 147,
+      "m": 588,
+      "bipartite": false,
+      "tau_lb": 98,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 98,
+      "proven": true,
+      "ilp_status": "optimal",
+      "ilp_seconds": 0.24562280000100145,
+      "sizes": {
+        "c0": 98
+      },
+      "final": 98,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0,
+      "excess_lb": 0,
+      "excess_ub": 0,
+      "matches_best": true,
+      "optimal": true,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.053526900002907496
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -3516,7 +3518,7 @@
       "tau_best": 90,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 6.0734405999974115,
+      "ilp_seconds": 6.2946306000012555,
       "sizes": {
         "c0": 90
       },
@@ -3537,7 +3539,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04745830000319984
+      "elapsed_seconds": 0.047638500000175554
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -3550,7 +3552,7 @@
       "tau_best": 78,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 2.749964099988574,
+      "ilp_seconds": 2.043903199999477,
       "sizes": {
         "c0": 78
       },
@@ -3571,7 +3573,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05404449999332428
+      "elapsed_seconds": 0.05073919999995269
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -3584,7 +3586,7 @@
       "tau_best": 78,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.8400235000008252,
+      "ilp_seconds": 0.6558644000033382,
       "sizes": {
         "c0": 78
       },
@@ -3605,7 +3607,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.054628400001092814
+      "elapsed_seconds": 0.0878523999999743
     },
     {
       "group": "planted independent set",
@@ -3618,7 +3620,7 @@
       "tau_best": 85,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.28149959999427665,
+      "ilp_seconds": 0.17215810000197962,
       "sizes": {
         "c0": 85
       },
@@ -3639,7 +3641,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0964051000046311
+      "elapsed_seconds": 0.051352599999518134
     },
     {
       "group": "power-law tripartite",
@@ -3652,7 +3654,7 @@
       "tau_best": 58,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.012888800003565848,
+      "ilp_seconds": 0.009238699996785726,
       "sizes": {
         "c0": 58
       },
@@ -3673,7 +3675,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0617430999991484
+      "elapsed_seconds": 0.05656240000098478
     },
     {
       "group": "triangular lattice, 80% edges kept",
@@ -3686,7 +3688,7 @@
       "tau_best": 86,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.06523940000624862,
+      "ilp_seconds": 0.033046799995645415,
       "sizes": {
         "c0": 86
       },
@@ -3707,7 +3709,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05535819999931846
+      "elapsed_seconds": 0.05234280000149738
     },
     {
       "group": "random tripartite (balanced)",
@@ -3720,7 +3722,7 @@
       "tau_best": 71,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.01832760000252165,
+      "ilp_seconds": 0.03602339999633841,
       "sizes": {
         "c0": 71
       },
@@ -3741,7 +3743,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.061405200001900084
+      "elapsed_seconds": 0.03497110000171233
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -3754,7 +3756,7 @@
       "tau_best": 66,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.011176799991517328,
+      "ilp_seconds": 0.008646099995530676,
       "sizes": {
         "c0": 66
       },
@@ -3775,7 +3777,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03444030000537168
+      "elapsed_seconds": 0.03394579999439884
     },
     {
       "group": "random tripartite (balanced)",
@@ -3788,7 +3790,7 @@
       "tau_best": 82,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 1.152251499996055,
+      "ilp_seconds": 0.9509569000001648,
       "sizes": {
         "c0": 82
       },
@@ -3809,7 +3811,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.07104830000025686
+      "elapsed_seconds": 0.04098270000395132
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -3822,7 +3824,7 @@
       "tau_best": 72,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.011967099999310449,
+      "ilp_seconds": 0.009897399999317713,
       "sizes": {
         "c0": 72
       },
@@ -3843,7 +3845,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05133159999968484
+      "elapsed_seconds": 0.055915299999469426
     },
     {
       "group": "random tripartite (balanced)",
@@ -3856,7 +3858,7 @@
       "tau_best": 94,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 5.439797800005181,
+      "ilp_seconds": 4.578174099995522,
       "sizes": {
         "c0": 94
       },
@@ -3877,7 +3879,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.05210129999613855
+      "elapsed_seconds": 0.052817900002992246
     },
     {
       "group": "random tripartite (1:2:3)",
@@ -3890,7 +3892,7 @@
       "tau_best": 75,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.012055300001520663,
+      "ilp_seconds": 0.018454799996106885,
       "sizes": {
         "c0": 75
       },
@@ -3911,7 +3913,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.10417099999904167
+      "elapsed_seconds": 0.05211119999876246
     },
     {
       "group": "random regular-like tripartite (k matchings per pair)",
@@ -3919,88 +3921,20 @@
       "n": 150,
       "m": 296,
       "bipartite": false,
-      "tau_lb": 85,
+      "tau_lb": 86,
       "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 90,
+      "tau_best": 89,
       "proven": false,
       "ilp_status": "time-limit",
-      "ilp_seconds": 10.011225599999307,
+      "ilp_seconds": 10.0061321999965,
       "sizes": {
         "c0": 90
       },
       "final": 90,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.0588235294117647,
-      "excess_lb": 0,
-      "excess_ub": 5,
-      "matches_best": true,
-      "optimal": false,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.07470509999257047
-    },
-    {
-      "group": "random regular-like tripartite (k matchings per pair)",
-      "name": "reg_tri_n150_k3_r2",
-      "n": 150,
-      "m": 444,
-      "bipartite": false,
-      "tau_lb": 90,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 100,
-      "proven": false,
-      "ilp_status": "time-limit",
-      "ilp_seconds": 10.006930299990927,
-      "sizes": {
-        "c0": 100
-      },
-      "final": 100,
-      "ratio_lb": 1.0,
-      "ratio_ub": 1.1111111111111112,
-      "excess_lb": 0,
-      "excess_ub": 10,
-      "matches_best": true,
-      "optimal": false,
-      "optimal_strategies": [
-        "c0"
-      ],
-      "c5_search_gain": 0,
-      "c5_reduce_gain": 0,
-      "c6_certified_ratio": 0.0,
-      "c0_gain": 0,
-      "two_minus_epsilon_certified": false,
-      "epsilon_n": 0.0,
-      "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04111580000608228
-    },
-    {
-      "group": "random regular-like tripartite (k matchings per pair)",
-      "name": "reg_tri_n150_k4_r2",
-      "n": 150,
-      "m": 584,
-      "bipartite": false,
-      "tau_lb": 99,
-      "tau_lb_method": "ilp-dual-bound",
-      "tau_best": 100,
-      "proven": false,
-      "ilp_status": "time-limit",
-      "ilp_seconds": 10.005122000002302,
-      "sizes": {
-        "c0": 104
-      },
-      "final": 104,
-      "ratio_lb": 1.04,
-      "ratio_ub": 1.0505050505050506,
-      "excess_lb": 4,
-      "excess_ub": 5,
+      "ratio_lb": 1.0112359550561798,
+      "ratio_ub": 1.0465116279069768,
+      "excess_lb": 1,
+      "excess_ub": 4,
       "matches_best": false,
       "optimal": false,
       "optimal_strategies": [],
@@ -4011,7 +3945,73 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04328420000092592
+      "elapsed_seconds": 0.03708360000018729
+    },
+    {
+      "group": "random regular-like tripartite (k matchings per pair)",
+      "name": "reg_tri_n150_k3_r2",
+      "n": 150,
+      "m": 444,
+      "bipartite": false,
+      "tau_lb": 91,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 99,
+      "proven": false,
+      "ilp_status": "time-limit",
+      "ilp_seconds": 10.007057899994834,
+      "sizes": {
+        "c0": 100
+      },
+      "final": 100,
+      "ratio_lb": 1.0101010101010102,
+      "ratio_ub": 1.098901098901099,
+      "excess_lb": 1,
+      "excess_ub": 9,
+      "matches_best": false,
+      "optimal": false,
+      "optimal_strategies": [],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.07640359999641078
+    },
+    {
+      "group": "random regular-like tripartite (k matchings per pair)",
+      "name": "reg_tri_n150_k4_r2",
+      "n": 150,
+      "m": 584,
+      "bipartite": false,
+      "tau_lb": 96,
+      "tau_lb_method": "ilp-dual-bound",
+      "tau_best": 100,
+      "proven": false,
+      "ilp_status": "time-limit",
+      "ilp_seconds": 10.00731739999901,
+      "sizes": {
+        "c0": 100
+      },
+      "final": 100,
+      "ratio_lb": 1.0,
+      "ratio_ub": 1.0416666666666667,
+      "excess_lb": 0,
+      "excess_ub": 4,
+      "matches_best": true,
+      "optimal": false,
+      "optimal_strategies": [
+        "c0"
+      ],
+      "c5_search_gain": 0,
+      "c5_reduce_gain": 0,
+      "c6_certified_ratio": 0.0,
+      "c0_gain": 0,
+      "two_minus_epsilon_certified": false,
+      "epsilon_n": 0.0,
+      "ratio_bound_n": 2.0,
+      "elapsed_seconds": 0.06036120000499068
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -4024,7 +4024,7 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.010126900000614114,
+      "ilp_seconds": 0.02434450000146171,
       "sizes": {
         "c0": 100
       },
@@ -4045,7 +4045,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.026389199992991053
+      "elapsed_seconds": 0.05410709999705432
     },
     {
       "group": "hidden triangle factor + random edges",
@@ -4058,7 +4058,7 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.06925549999868963,
+      "ilp_seconds": 0.13626259999728063,
       "sizes": {
         "c0": 100
       },
@@ -4079,7 +4079,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.035657100001117215
+      "elapsed_seconds": 0.07646980000572512
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -4092,7 +4092,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.021341699990443885,
+      "ilp_seconds": 0.05072840000502765,
       "sizes": {
         "c0": 98
       },
@@ -4113,7 +4113,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.02690949999669101
+      "elapsed_seconds": 0.09656600000016624
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -4126,7 +4126,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.1124781999969855,
+      "ilp_seconds": 0.19735470000159694,
       "sizes": {
         "c0": 98
       },
@@ -4147,7 +4147,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.0378093000035733
+      "elapsed_seconds": 0.044171000001369976
     },
     {
       "group": "Latin-square edge-disjoint triangles",
@@ -4160,7 +4160,7 @@
       "tau_best": 98,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.12312810000730678,
+      "ilp_seconds": 0.21589619999576826,
       "sizes": {
         "c0": 98
       },
@@ -4181,7 +4181,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.04126469999027904
+      "elapsed_seconds": 0.05281809999723919
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -4194,7 +4194,7 @@
       "tau_best": 90,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 4.260653300007107,
+      "ilp_seconds": 6.47400860000198,
       "sizes": {
         "c0": 90
       },
@@ -4215,7 +4215,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03301780000037979
+      "elapsed_seconds": 0.0554134999983944
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -4228,7 +4228,7 @@
       "tau_best": 78,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.45610799999849405,
+      "ilp_seconds": 0.7385789000036311,
       "sizes": {
         "c0": 78
       },
@@ -4249,7 +4249,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03289289999520406
+      "elapsed_seconds": 0.041006899999047164
     },
     {
       "group": "sparse odd-cycle blow-up",
@@ -4262,7 +4262,7 @@
       "tau_best": 78,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.4919120999984443,
+      "ilp_seconds": 0.6685075999994297,
       "sizes": {
         "c0": 78
       },
@@ -4283,7 +4283,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.034829700001864694
+      "elapsed_seconds": 0.04208949999883771
     },
     {
       "group": "planted independent set",
@@ -4296,7 +4296,7 @@
       "tau_best": 84,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.43009470000106376,
+      "ilp_seconds": 0.6816586999993888,
       "sizes": {
         "c0": 84
       },
@@ -4317,7 +4317,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.041176099999574944
+      "elapsed_seconds": 0.058673600004112814
     },
     {
       "group": "power-law tripartite",
@@ -4330,7 +4330,7 @@
       "tau_best": 58,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.007950500003062189,
+      "ilp_seconds": 0.01298030000180006,
       "sizes": {
         "c0": 58
       },
@@ -4351,7 +4351,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.03783620000467636
+      "elapsed_seconds": 0.0764361999972607
     },
     {
       "group": "triangular lattice, 80% edges kept",
@@ -4364,7 +4364,7 @@
       "tau_best": 90,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.19060159999935422,
+      "ilp_seconds": 0.28441339999699267,
       "sizes": {
         "c0": 90
       },
@@ -4385,7 +4385,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.028475600003730506
+      "elapsed_seconds": 0.036757599998964
     },
     {
       "group": "triangular lattice",
@@ -4398,7 +4398,7 @@
       "tau_best": 96,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.09503280000353698,
+      "ilp_seconds": 0.18415619999723276,
       "sizes": {
         "c0": 96
       },
@@ -4419,7 +4419,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.030881999991834164
+      "elapsed_seconds": 0.040592600002128165
     },
     {
       "group": "complete tripartite",
@@ -4432,7 +4432,7 @@
       "tau_best": 75,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 0.11471670000173617,
+      "ilp_seconds": 0.17223250000097323,
       "sizes": {
         "c0": 75
       },
@@ -4453,7 +4453,7 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.22811159999400843
+      "elapsed_seconds": 0.33225949999905424
     },
     {
       "group": "K_{a,a,a} minus triangle factor",
@@ -4466,7 +4466,7 @@
       "tau_best": 100,
       "proven": true,
       "ilp_status": "optimal",
-      "ilp_seconds": 1.6207356999948388,
+      "ilp_seconds": 2.776083799995831,
       "sizes": {
         "c0": 100
       },
@@ -4487,8 +4487,8 @@
       "two_minus_epsilon_certified": false,
       "epsilon_n": 0.0,
       "ratio_bound_n": 2.0,
-      "elapsed_seconds": 0.22936899999331217
+      "elapsed_seconds": 0.3473411999948439
     }
   ],
-  "elapsed_seconds": 121.64935541152954
+  "elapsed_seconds": 143.55283999443054
 }

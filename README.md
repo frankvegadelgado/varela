@@ -14,6 +14,17 @@ The **Minimum Vertex Cover (MVC)** problem is a classic optimization problem in 
 
 Given an undirected graph $G = (V, E)$, a **vertex cover** is a subset $V' \subseteq V$ such that for every edge $(u, v) \in E$, at least one of $u$ or $v$ belongs to $V'$. The MVC problem seeks the vertex cover with the smallest cardinality.
 
+## Matching certificate in 0.3.8
+
+Varela keeps the smaller of the improved c9 cover and the pruned maximal-matching cover. It keeps c9's result on ties. Pass an optional dictionary to retrieve the certificate without changing the normal set return value.
+
+```python
+info = {}
+cover = find_vertex_cover(graph, info=info)
+```
+
+Import `find_vertex_cover` from `varela.algorithm`. The fields are `matching_size`, `matching_cover_size`, `r` (components with an edge), `z` (components where pruning retained all matching endpoints), `lower_bound` (`matching_size + z`), and `ratio_certified` (an exact integer check for the factor `1.999999999`). For the cleaned graph with optimum `tau`, the bounds are `lower_bound <= tau` and `len(cover) + r + z <= 2 * tau`.
+
 ## Importance and Applications
 
 - **Theoretical Significance:** MVC is a well-known NP-hard problem, central to complexity theory.

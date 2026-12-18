@@ -1,14 +1,14 @@
 {
   "profile": "medium",
   "per_instance_timeout_seconds": 120.0,
-  "started_unix": 1797549868.0629666,
-  "elapsed_seconds": 252.2237548828125,
+  "started_unix": 1797623571.873356,
+  "elapsed_seconds": 295.0191249847412,
   "python": "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
   "records": [
     {
       "name": "ratio",
       "status": "ok",
-      "seconds": 8.504904985427856,
+      "seconds": 8.506280899047852,
       "command": [
         "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
         "D:\\Work\\NP\\varela\\car\\car_ratio.py",
@@ -24,7 +24,7 @@
     {
       "name": "scaling",
       "status": "ok",
-      "seconds": 3.495354652404785,
+      "seconds": 3.482895851135254,
       "command": [
         "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
         "D:\\Work\\NP\\varela\\car\\car_scaling.py",
@@ -45,7 +45,7 @@
     {
       "name": "strategies",
       "status": "ok",
-      "seconds": 6.594714164733887,
+      "seconds": 6.333088636398315,
       "command": [
         "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
         "D:\\Work\\NP\\varela\\car\\car_strategies.py",
@@ -61,7 +61,7 @@
     {
       "name": "regular",
       "status": "ok",
-      "seconds": 2.2716479301452637,
+      "seconds": 2.441333532333374,
       "command": [
         "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
         "D:\\Work\\NP\\varela\\car\\car_regular.py",
@@ -87,7 +87,7 @@
     {
       "name": "bipartite",
       "status": "ok",
-      "seconds": 2.79683518409729,
+      "seconds": 2.810025691986084,
       "command": [
         "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
         "D:\\Work\\NP\\varela\\car\\car_bipartite.py",
@@ -103,7 +103,7 @@
     {
       "name": "near_bipartite",
       "status": "ok",
-      "seconds": 6.286704063415527,
+      "seconds": 8.306195497512817,
       "command": [
         "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
         "D:\\Work\\NP\\varela\\car\\car_near_bipartite.py",
@@ -119,7 +119,7 @@
     {
       "name": "tripartite",
       "status": "ok",
-      "seconds": 122.42307591438293,
+      "seconds": 144.35209822654724,
       "command": [
         "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
         "D:\\Work\\NP\\varela\\car\\car_tripartite.py",
@@ -136,7 +136,7 @@
     {
       "name": "triangle_free",
       "status": "ok",
-      "seconds": 83.89469337463379,
+      "seconds": 103.56184601783752,
       "command": [
         "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
         "D:\\Work\\NP\\varela\\car\\car_triangle_free.py",
@@ -165,7 +165,7 @@
     {
       "name": "yes_instances",
       "status": "ok",
-      "seconds": 3.8988382816314697,
+      "seconds": 3.826876163482666,
       "command": [
         "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
         "D:\\Work\\NP\\varela\\car\\car_yes_instances.py",
@@ -185,7 +185,7 @@
     {
       "name": "mechanism",
       "status": "ok",
-      "seconds": 12.055959463119507,
+      "seconds": 11.382742166519165,
       "command": [
         "C:\\Users\\vegaf\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
         "D:\\Work\\NP\\varela\\car\\car_mechanism.py",

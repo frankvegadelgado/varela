@@ -1,8 +1,9 @@
 from pathlib import Path
+from runpy import run_path
 
 import setuptools
 
-VERSION = "0.3.7"
+VERSION = run_path(str(Path(__file__).parent / "varela" / "version.py"))["__version__"]
 
 NAME = "varela"
 

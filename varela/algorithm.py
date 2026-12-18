@@ -1,10 +1,11 @@
 # Created on 26/07/2025
 # Author: Frank Vega
-"""Varela: strategy c9 (bipartite layers) plus the Salvador improver chain."""
+"""Varela: improved bipartite layers with a pruned matching candidate."""
 
 from __future__ import annotations
 
 import itertools
+from collections.abc import Iterable, Mapping
 from typing import Any
 
 import networkx as nx
@@ -21,7 +22,7 @@ DEFAULT_LAYER_PHASES = bipartite_peel.DEFAULT_PHASES
 DEFAULT_LAYER_ORDERS = bipartite_peel.DEFAULT_MAX_ORDERS
 
 
-def _prune_adj(adj: dict[Any, set[Any]], cover: set[Any]) -> set[Any]:
+def _prune_adj(adj: Mapping[Any, Iterable[Any]], cover: set[Any]) -> set[Any]:
     """Drop cover vertices whose neighbours are all in the cover (one pass)."""
     out = set(cover)
     for v in list(out):
@@ -39,22 +40,18 @@ def _remove_redundant(graph: nx.Graph, cover: set[Any]) -> set[Any]:
     return cover
 
 
-def _matching_cover_adj(adj: dict[Any, set[Any]]) -> set[Any]:
-    """Both endpoints of a NetworkX minimum maximal matching."""
-    G = nx.Graph()
-    G.add_edges_from((u, v) for u, nb in adj.items() for v in nb if v != u)
-    cover: set[Any] = set()
-    for u, v in nx.approximation.min_maximal_matching(G):
-        cover.add(u)
-        cover.add(v)
-    return cover
+def _matching_endpoints(matching: Iterable[tuple[Any, Any]]) -> set[Any]:
+    return {vertex for edge in matching for vertex in edge}
 
 
 def _consensus_inner(adj: dict[Any, set[Any]]) -> set[Any]:
     """Residual solver for consensus forcing: best of matching cover and subdivision reduction."""
     if not adj:
         return set()
-    matched = _prune_adj(adj, _matching_cover_adj(adj))
+    residual = nx.Graph()
+    residual.add_edges_from((u, v) for u, nb in adj.items() for v in nb if v != u)
+    matching = nx.approximation.min_maximal_matching(residual)
+    matched = _prune_adj(adj, _matching_endpoints(matching))
     reduced = _prune_adj(
         adj,
         subdivision_reduction.subdivision_vertex_cover(adj, None, "max", True),
@@ -103,39 +100,55 @@ def _improve(graph: nx.Graph, cover: set[Any]) -> set[Any]:
     return _remove_redundant(graph, current)
 
 
-def find_vertex_cover(graph: nx.Graph) -> set[Any]:
+def find_vertex_cover(graph: nx.Graph, *, info: dict[str, int | bool] | None = None) -> set[Any]:
     """
-    Approximate vertex cover: strategy c9 (bipartite layers), then the improver chain.
-
-    A vertex cover is a set of vertices such that every edge is incident to at least
-    one vertex in the set. This function computes the bipartite-layers cover of
-    strategy c9 and passes it through local search, reduce-and-search and consensus
-    forcing (after Salvador).
+    Keep the smaller of the improved c9 cover and the pruned maximal-matching cover.
 
     Args:
         graph: Input undirected NetworkX graph.
+        info: Optional dictionary populated with matching_size, matching_cover_size,
+            r (components with an edge), z (those that retain every matching
+            endpoint after pruning), lower_bound (matching_size + z), and
+            ratio_certified (whether the lower bound certifies factor 1.999999999).
+            All counts refer to the graph after removing loops and isolates.
 
     Returns:
         A set of vertices forming an approximate vertex cover (empty if no edges).
 
     Raises:
-        ValueError: If input is not a NetworkX Graph.
+        ValueError: If input is not an undirected NetworkX graph.
     """
-    if not isinstance(graph, nx.Graph):
+    if not isinstance(graph, nx.Graph) or graph.is_directed():
         raise ValueError("Input must be an undirected NetworkX Graph.")
 
-    if graph.number_of_nodes() == 0 or graph.number_of_edges() == 0:
-        return set()
-
-    working = graph.copy()
+    working = graph.copy() if graph.number_of_edges() else nx.Graph()
     working.remove_edges_from(list(nx.selfloop_edges(working)))
     working.remove_nodes_from(list(nx.isolates(working)))
 
-    if working.number_of_nodes() == 0 or working.number_of_edges() == 0:
-        return set()
+    improved = _improve(working, c9_cover(working)) if working else set()
+    # Parallel edges impose the same cover constraint as a single edge.
+    matching_graph = nx.Graph(working) if working.is_multigraph() else working
+    matching = nx.approximation.min_maximal_matching(matching_graph)
+    endpoints = _matching_endpoints(matching)
+    matched = _prune_adj(matching_graph.adj, endpoints)
+    cover = min(improved, matched, key=len)
 
-    cover = c9_cover(working)
-    return _improve(working, cover)
+    if info is not None:
+        removed = endpoints - matched
+        r = z = 0
+        for component in nx.connected_components(matching_graph):
+            r += 1
+            z += removed.isdisjoint(component)
+        lower_bound = len(matching) + z
+        info.update(
+            matching_size=len(matching),
+            matching_cover_size=len(matched),
+            r=r,
+            z=z,
+            lower_bound=lower_bound,
+            ratio_certified=1_000_000_000 * len(cover) <= 1_999_999_999 * lower_bound,
+        )
+    return cover
 
 
 def find_vertex_cover_brute_force(graph: nx.Graph):

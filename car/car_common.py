@@ -32,14 +32,14 @@ import networkx as nx
 # * car/ inside a clone of the repository: the repository copy of the package
 #   (../varela) is used, even when another varela is pip-installed, so the
 #   scripts always match the code next to them;
-# * car/ copied anywhere with ``pip install varela==0.3.7``: the installed
+# * car/ copied anywhere with ``pip install varela==0.3.9``: the installed
 #   package is used.
 #
 # Set the environment variable VARELA_CAR_USE_INSTALLED=1 to force the
 # installed package inside a clone. An installed package older than
 # REQUIRED_VERSION stops the script with an explicit message instead of an
 # obscure ImportError.
-REQUIRED_VERSION = "0.3.7"
+REQUIRED_VERSION = "0.3.9"
 _REPO_ROOT = Path(__file__).resolve().parents[1]
 
 

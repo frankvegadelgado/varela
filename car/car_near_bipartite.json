@@ -1,5 +1,5 @@
 {
-  "varela_version": "0.3.7",
+  "varela_version": "0.3.8",
   "environment": {
     "python": "3.12.3",
     "platform": "Windows-11-10.0.26200-SP0",
@@ -20,7 +20,7 @@
       "min_independent_fraction": 0.405,
       "max_ratio_upper_bound": 1.0530973451327434,
       "max_exact_ratio": 1.0,
-      "seconds": 0.3985557999985758,
+      "seconds": 0.5648203999880934,
       "T1_cover_violations": 0,
       "T2_minimal_violations": 0,
       "T3_tau_violations": 0,
@@ -36,7 +36,7 @@
       "min_independent_fraction": 0.42000000000000004,
       "max_ratio_upper_bound": 1.0425531914893618,
       "max_exact_ratio": 1.0,
-      "seconds": 0.7578309000236914,
+      "seconds": 0.9134309000219218,
       "T1_cover_violations": 0,
       "T2_minimal_violations": 0,
       "T3_tau_violations": 0,
@@ -52,7 +52,7 @@
       "min_independent_fraction": 0.43999999999999995,
       "max_ratio_upper_bound": 1.0980392156862746,
       "max_exact_ratio": 1.0,
-      "seconds": 0.32225859999016393,
+      "seconds": 0.6014016999979503,
       "T1_cover_violations": 0,
       "T2_minimal_violations": 0,
       "T3_tau_violations": 0,
@@ -68,7 +68,7 @@
       "min_independent_fraction": 0.6521739130434783,
       "max_ratio_upper_bound": 1.0,
       "max_exact_ratio": 1.0,
-      "seconds": 0.20952879995456897,
+      "seconds": 0.35167680000449764,
       "T1_cover_violations": 0,
       "T2_minimal_violations": 0,
       "T3_tau_violations": 0,
@@ -84,7 +84,7 @@
       "min_independent_fraction": 0.4,
       "max_ratio_upper_bound": 1.0810810810810811,
       "max_exact_ratio": 1.0,
-      "seconds": 0.6139431000192417,
+      "seconds": 0.8845748000094318,
       "T1_cover_violations": 0,
       "T2_minimal_violations": 0,
       "T3_tau_violations": 0,
@@ -100,7 +100,7 @@
       "min_independent_fraction": 0.4,
       "max_ratio_upper_bound": 1.02,
       "max_exact_ratio": 1.0,
-      "seconds": 0.7198786000080872,
+      "seconds": 1.1069186000022455,
       "T1_cover_violations": 0,
       "T2_minimal_violations": 0,
       "T3_tau_violations": 0,
@@ -116,7 +116,7 @@
       "min_independent_fraction": 0.4736842105263158,
       "max_ratio_upper_bound": 1.0638297872340425,
       "max_exact_ratio": 1.0,
-      "seconds": 0.24378349997277837,
+      "seconds": 0.3499730000112322,
       "T1_cover_violations": 0,
       "T2_minimal_violations": 0,
       "T3_tau_violations": 0,
@@ -132,7 +132,7 @@
       "min_independent_fraction": 0.41000000000000003,
       "max_ratio_upper_bound": 1.1683168316831682,
       "max_exact_ratio": 1.037037037037037,
-      "seconds": 0.3317368000280112,
+      "seconds": 0.49960969999665394,
       "T1_cover_violations": 0,
       "T2_minimal_violations": 0,
       "T3_tau_violations": 0,
@@ -148,7 +148,7 @@
       "min_independent_fraction": 0.4,
       "max_ratio_upper_bound": 1.1683168316831682,
       "max_exact_ratio": 1.037037037037037,
-      "seconds": 3.5975160999951186,
+      "seconds": 5.272405900032027,
       "T1_cover_violations": 0,
       "T2_minimal_violations": 0,
       "T3_tau_violations": 0,
@@ -188,7 +188,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.010846099990885705
+      "elapsed_seconds": 0.01092649999918649
     },
     {
       "group": "planted sparse, degree 6",
@@ -219,7 +219,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.011941599994315766
+      "elapsed_seconds": 0.011740599999029655
     },
     {
       "group": "planted dense, p = 0.25",
@@ -250,7 +250,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.009514599994872697
+      "elapsed_seconds": 0.01179029999912018
     },
     {
       "group": "X is a clique, degree 6",
@@ -281,7 +281,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.009242500003892928
+      "elapsed_seconds": 0.010314500003005378
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -312,7 +312,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.012887100005173124
+      "elapsed_seconds": 0.00975760000437731
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -343,7 +343,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.011244199995417148
+      "elapsed_seconds": 0.011030399997252971
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -374,7 +374,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.013173400002415292
+      "elapsed_seconds": 0.012087399998563342
     },
     {
       "group": "planted sparse, degree 3",
@@ -405,7 +405,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.011835899989819154
+      "elapsed_seconds": 0.012185799998405855
     },
     {
       "group": "planted sparse, degree 6",
@@ -436,7 +436,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.010341100001824088
+      "elapsed_seconds": 0.011300000005576294
     },
     {
       "group": "planted dense, p = 0.25",
@@ -467,7 +467,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.010345100003178231
+      "elapsed_seconds": 0.011268800000834744
     },
     {
       "group": "X is a clique, degree 6",
@@ -498,7 +498,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.010332599995308556
+      "elapsed_seconds": 0.010811800006194972
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -529,7 +529,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.010738400000263937
+      "elapsed_seconds": 0.011103500000899658
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -560,7 +560,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.009775899990927428
+      "elapsed_seconds": 0.017723700002534315
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -591,7 +591,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.012430199989466928
+      "elapsed_seconds": 0.029175499999837484
     },
     {
       "group": "planted sparse, degree 3",
@@ -622,7 +622,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.010669199997209944
+      "elapsed_seconds": 0.026092700005392544
     },
     {
       "group": "planted sparse, degree 6",
@@ -653,7 +653,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.009466200004681014
+      "elapsed_seconds": 0.013923099999374244
     },
     {
       "group": "planted dense, p = 0.25",
@@ -684,7 +684,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.012567999991006218
+      "elapsed_seconds": 0.01671370000258321
     },
     {
       "group": "X is a clique, degree 6",
@@ -715,7 +715,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.012181300000520423
+      "elapsed_seconds": 0.015013899996120017
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -746,7 +746,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.014462999999523163
+      "elapsed_seconds": 0.014022100003785454
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -777,7 +777,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.009689999991678633
+      "elapsed_seconds": 0.011293600000499282
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -808,7 +808,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.012063399990438484
+      "elapsed_seconds": 0.012293100000533741
     },
     {
       "group": "planted sparse, degree 3",
@@ -839,7 +839,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.011129599995911121
+      "elapsed_seconds": 0.012770900000759866
     },
     {
       "group": "planted sparse, degree 6",
@@ -870,7 +870,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.010668700007954612
+      "elapsed_seconds": 0.014813900001172442
     },
     {
       "group": "planted dense, p = 0.25",
@@ -901,7 +901,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.012871099999756552
+      "elapsed_seconds": 0.014921599999070168
     },
     {
       "group": "X is a clique, degree 6",
@@ -932,7 +932,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.013259300001664087
+      "elapsed_seconds": 0.014192299997375812
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -963,7 +963,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.01622710000083316
+      "elapsed_seconds": 0.024512800002412405
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -994,7 +994,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.009323699996457435
+      "elapsed_seconds": 0.01632919999974547
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -1025,7 +1025,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.012672400000155903
+      "elapsed_seconds": 0.02091900000232272
     },
     {
       "group": "odd cycle blow-up",
@@ -1056,7 +1056,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.018895100001827814
+      "elapsed_seconds": 0.026575099996989593
     },
     {
       "group": "odd cycle blow-up",
@@ -1087,7 +1087,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.009198400002787821
+      "elapsed_seconds": 0.011326100000587758
     },
     {
       "group": "odd cycle blow-up",
@@ -1118,7 +1118,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.010066799994092435
+      "elapsed_seconds": 0.015164399999775924
     },
     {
       "group": "planted sparse, degree 3",
@@ -1149,7 +1149,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.014340000008814968
+      "elapsed_seconds": 0.01809200000570854
     },
     {
       "group": "planted sparse, degree 6",
@@ -1180,7 +1180,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.019111700006760657
+      "elapsed_seconds": 0.0249065999960294
     },
     {
       "group": "planted dense, p = 0.25",
@@ -1211,7 +1211,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.028802600005292334
+      "elapsed_seconds": 0.033818299998529255
     },
     {
       "group": "X is a clique, degree 6",
@@ -1242,7 +1242,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.01791909999155905
+      "elapsed_seconds": 0.02254959999845596
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -1273,7 +1273,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.0195780000067316
+      "elapsed_seconds": 0.024584600003436208
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -1304,7 +1304,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.017378499993355945
+      "elapsed_seconds": 0.023370700000668876
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -1335,7 +1335,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.014293199987150729
+      "elapsed_seconds": 0.016695900005288422
     },
     {
       "group": "planted sparse, degree 3",
@@ -1366,7 +1366,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.013556899997638538
+      "elapsed_seconds": 0.015776100000948645
     },
     {
       "group": "planted sparse, degree 6",
@@ -1397,7 +1397,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.023591299992403947
+      "elapsed_seconds": 0.02796229999512434
     },
     {
       "group": "planted dense, p = 0.25",
@@ -1428,7 +1428,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.03822539999964647
+      "elapsed_seconds": 0.04486960000213003
     },
     {
       "group": "X is a clique, degree 6",
@@ -1459,7 +1459,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.026974499996867962
+      "elapsed_seconds": 0.03212290000374196
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -1490,7 +1490,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.02427519999037031
+      "elapsed_seconds": 0.026254600001266226
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -1521,7 +1521,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.023047399998176843
+      "elapsed_seconds": 0.027615300001343712
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -1552,7 +1552,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.013007200002903119
+      "elapsed_seconds": 0.014036599997780286
     },
     {
       "group": "planted sparse, degree 3",
@@ -1583,7 +1583,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.014314700005343184
+      "elapsed_seconds": 0.016730000003008172
     },
     {
       "group": "planted sparse, degree 6",
@@ -1614,7 +1614,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.02446810000401456
+      "elapsed_seconds": 0.026301799996872433
     },
     {
       "group": "planted dense, p = 0.25",
@@ -1645,7 +1645,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.04164520000631455
+      "elapsed_seconds": 0.04303619999700459
     },
     {
       "group": "X is a clique, degree 6",
@@ -1676,7 +1676,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.02925199999299366
+      "elapsed_seconds": 0.03041980000125477
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -1707,7 +1707,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.04625160001160111
+      "elapsed_seconds": 0.047715799999423325
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -1738,7 +1738,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.02441440000256989
+      "elapsed_seconds": 0.024666499994054902
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -1769,7 +1769,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.012488499996834435
+      "elapsed_seconds": 0.013900799996918067
     },
     {
       "group": "planted sparse, degree 3",
@@ -1800,7 +1800,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.014798699994571507
+      "elapsed_seconds": 0.01673080000182381
     },
     {
       "group": "planted sparse, degree 6",
@@ -1831,7 +1831,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.02516950000426732
+      "elapsed_seconds": 0.026196999999228865
     },
     {
       "group": "planted dense, p = 0.25",
@@ -1862,7 +1862,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.04418570001143962
+      "elapsed_seconds": 0.04381699999794364
     },
     {
       "group": "X is a clique, degree 6",
@@ -1893,7 +1893,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.033015499997418374
+      "elapsed_seconds": 0.031077299994649366
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -1924,7 +1924,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.07681769999908283
+      "elapsed_seconds": 0.06313049999880604
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -1955,7 +1955,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.026070300009450875
+      "elapsed_seconds": 0.025553899999067653
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -1986,7 +1986,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.012991299998247996
+      "elapsed_seconds": 0.012221700002555735
     },
     {
       "group": "odd cycle blow-up",
@@ -2017,7 +2017,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.06855289998929948
+      "elapsed_seconds": 0.07864820000395412
     },
     {
       "group": "odd cycle blow-up",
@@ -2048,7 +2048,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.039807700013625436
+      "elapsed_seconds": 0.040711300003749784
     },
     {
       "group": "odd cycle blow-up",
@@ -2079,7 +2079,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.01755099999718368
+      "elapsed_seconds": 0.019617600002675317
     },
     {
       "group": "planted sparse, degree 3",
@@ -2110,7 +2110,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.03707120000035502
+      "elapsed_seconds": 0.045392100000754
     },
     {
       "group": "planted sparse, degree 6",
@@ -2141,7 +2141,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.04738950000319164
+      "elapsed_seconds": 0.08060459999978775
     },
     {
       "group": "planted dense, p = 0.25",
@@ -2172,7 +2172,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.11754069999733474
+      "elapsed_seconds": 0.17800410000199918
     },
     {
       "group": "X is a clique, degree 6",
@@ -2203,7 +2203,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.058682700007921085
+      "elapsed_seconds": 0.09323429999494692
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -2234,7 +2234,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.06163650000235066
+      "elapsed_seconds": 0.08506710000074236
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -2265,7 +2265,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.04561410000314936
+      "elapsed_seconds": 0.12961180000274908
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -2296,7 +2296,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.02399380000133533
+      "elapsed_seconds": 0.044945800000277814
     },
     {
       "group": "planted sparse, degree 3",
@@ -2327,7 +2327,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.033462100007454865
+      "elapsed_seconds": 0.04784249999647727
     },
     {
       "group": "planted sparse, degree 6",
@@ -2358,7 +2358,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.04566220000560861
+      "elapsed_seconds": 0.0818991999985883
     },
     {
       "group": "planted dense, p = 0.25",
@@ -2389,7 +2389,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.11981699999887496
+      "elapsed_seconds": 0.22009110000362853
     },
     {
       "group": "X is a clique, degree 6",
@@ -2420,7 +2420,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.05314689999795519
+      "elapsed_seconds": 0.0716787999990629
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -2451,7 +2451,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.10174850000475999
+      "elapsed_seconds": 0.13171990000410005
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -2482,7 +2482,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.0462307999987388
+      "elapsed_seconds": 0.11830210000334773
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -2513,7 +2513,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.024101899995002896
+      "elapsed_seconds": 0.06839659999968717
     },
     {
       "group": "planted sparse, degree 3",
@@ -2544,7 +2544,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.03538839999237098
+      "elapsed_seconds": 0.05405880000034813
     },
     {
       "group": "planted sparse, degree 6",
@@ -2575,7 +2575,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.04932140000164509
+      "elapsed_seconds": 0.06820010000228649
     },
     {
       "group": "planted dense, p = 0.25",
@@ -2606,7 +2606,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.12633259998983704
+      "elapsed_seconds": 0.25826519999827724
     },
     {
       "group": "X is a clique, degree 6",
@@ -2637,7 +2637,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.05911980000382755
+      "elapsed_seconds": 0.10778889999346575
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -2668,7 +2668,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.14757090000784956
+      "elapsed_seconds": 0.1808482000051299
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -2699,7 +2699,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.05146190000232309
+      "elapsed_seconds": 0.13381020000088029
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -2730,7 +2730,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.024853800001437776
+      "elapsed_seconds": 0.05513459999929182
     },
     {
       "group": "planted sparse, degree 3",
@@ -2761,7 +2761,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.03637069999240339
+      "elapsed_seconds": 0.0733747999984189
     },
     {
       "group": "planted sparse, degree 6",
@@ -2792,7 +2792,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.0546055000013439
+      "elapsed_seconds": 0.11176050000358373
     },
     {
       "group": "planted dense, p = 0.25",
@@ -2823,7 +2823,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.15803060001053382
+      "elapsed_seconds": 0.23032270000112476
     },
     {
       "group": "X is a clique, degree 6",
@@ -2854,7 +2854,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.07542960000864696
+      "elapsed_seconds": 0.1256162999998196
     },
     {
       "group": "X joined to A and B, degree 3",
@@ -2885,7 +2885,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.2256368999951519
+      "elapsed_seconds": 0.2947141999975429
     },
     {
       "group": "bipartite plus edges inside the sides, degree 6",
@@ -2916,7 +2916,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.04800740000791848
+      "elapsed_seconds": 0.06209429999580607
     },
     {
       "group": "disjoint double stars with a bridge plus X",
@@ -2947,7 +2947,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.03345969998918008
+      "elapsed_seconds": 0.051869800001441035
     },
     {
       "group": "odd cycle blow-up",
@@ -2978,7 +2978,7 @@
         "P3_cover": true,
         "P4_fraction": null
       },
-      "elapsed_seconds": 0.24345910000556614
+      "elapsed_seconds": 0.35354390000429703
     },
     {
       "group": "odd cycle blow-up",
@@ -3009,7 +3009,7 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.12888640000892337
+      "elapsed_seconds": 0.19781769999826793
     },
     {
       "group": "odd cycle blow-up",
@@ -3040,8 +3040,8 @@
         "P3_cover": true,
         "P4_fraction": true
       },
-      "elapsed_seconds": 0.0775257000059355
+      "elapsed_seconds": 0.14117049999913434
     }
   ],
-  "elapsed_seconds": 5.507590293884277
+  "elapsed_seconds": 7.555373907089233
 }
